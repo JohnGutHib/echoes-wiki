@@ -35,8 +35,8 @@
   <tr>
     <td><strong>Affiliation</strong></td>
     <td>
-      <a href="../org/metropolitan-peoples-tribune.md">Metropolitan People's Tribune</a> (2012–S2, S4–Present)<br>
-      <a href="../org/echoes.md">Echoes</a> (S1–Present)
+      <a href="../org/metropolitan-peoples-tribune.md">Metropolitan People's Tribune</a> (2012–<a href="../media/echoes/season-2.md">S2</a>, <a href="../media/echoes/season-4.md">S4</a>–Present)<br>
+      <a href="../org/echoes.md">Echoes</a> (<a href="../media/echoes/season-1.md">S1</a>–Present)
     </td>
   </tr>
   <tr>
@@ -60,12 +60,12 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td>"<a href="../echoes/season-10.md">Happy Ending</a>"</td>
+    <td>"<a href="../media/echoes/season-10.md">Happy Ending</a>"</td>
   </tr>
 </table>
 
 > *"I need to update my resume. Would you put vigilantism under experience or special skills?"*  
-> — Nicole Chambers to [Jennifer Lawson](../echoes/season-10.md), *Old Souls*
+> — Nicole Chambers to [Jennifer Lawson](./jennifer-lawson.md), *<a href="../media/echoes/season-10.md">Old Souls</a>*
 
 **Nicole Parker Chambers** is an intrepid reporter at the [Metropolitan People's Tribune](../org/metropolitan-peoples-tribune.md) and later the vigilante known as the **Outsider**.
 
@@ -115,7 +115,7 @@ As the Echoes celebrated their victory, they were suddenly ambushed by a mysteri
 * **Flight**: While initially relying on her flight suit to levitate in the air, a second injection of a more refined Icarus Serum by [David Milk](./david-milk.md) bestowed Chambers the ability of flight. However, according to herself, the flight is much more of a "guided gliding" and she remains dependent on the flight suit to alter her trajectory.
 
 ### Equipment
-* **[Weapon Master](./weapon-master.md) Prototype Flight Suit**: In *[Fear Among Us](../echoes/season-1.md)*, Chambers decided to step up as a masked vigilante. Since she did not possess a suit, [Knightwatcher](./knightwatcher.md) searched through the storage and found one of Weapon Master's prototype flight suit, allowing Chambers to get from the [Precinct](../locations/precinct.md) to Grand Central Station in minutes. After the defeat of the [Illuminati](../org/illuminati.md), [Champion](./leon-chandler.md) upgraded all of the [Echoes](../org/echoes.md)' gadgets, introducing additional features to the flight suit, including a GPS tracker, a heads-up display and the ability to collapse as a shield. This suit was severely damaged in *[Lazarus](../echoes/season-5.md)* and subsequently retired from action.
-* **[National Bureau of Mysteries](../org/nbm.md) (NBM) Flight Suit**: In 2020, Chambers acquired a similar flight suit from the National Bureau of Mysteries. After the Fifty Project Disaster and as part of the [Housekeeping Bill](../concepts/housekeeping-bill.md), as depicted in *[Your Mission](../echoes/season-9.md)*, the Echoes were ordered by the United States Congress to surrender all equipment provided by the bureau.
-* **[Origami Designs](../org/origami-designs.md) Flight Suit**: In *[Fallout](../echoes/season-9.md)*, as a congratulatory gift for their victory in the Fifty Project Disaster, [Rubberband](./rubberband.md) gifted Chambers a brand new flight suit designed by Origami Designs.
+* **[Weapon Master](./weapon-master.md) Prototype Flight Suit**: In *[Fear Among Us](../media/echoes/season-1.md)*, Chambers decided to step up as a masked vigilante. Since she did not possess a suit, [Knightwatcher](./knightwatcher.md) searched through the storage and found one of Weapon Master's prototype flight suit, allowing Chambers to get from the [Precinct](../locations/precinct.md) to Grand Central Station in minutes. After the defeat of the [Illuminati](../org/illuminati.md), [Champion](./leon-chandler.md) upgraded all of the [Echoes](../org/echoes.md)' gadgets, introducing additional features to the flight suit, including a GPS tracker, a heads-up display and the ability to collapse as a shield. This suit was severely damaged in *[Lazarus](../media/echoes/season-5.md)* and subsequently retired from action.
+* **[National Bureau of Mysteries](../org/nbm.md) (NBM) Flight Suit**: In 2020, Chambers acquired a similar flight suit from the National Bureau of Mysteries. After the Fifty Project Disaster and as part of the [Housekeeping Bill](../concepts/housekeeping-bill.md), as depicted in *[Your Mission](../media/echoes/season-9.md)*, the Echoes were ordered by the United States Congress to surrender all equipment provided by the bureau.
+* **[Origami Designs](../org/origami-designs.md) Flight Suit**: In *[Fallout](../media/echoes/season-9.md)*, as a congratulatory gift for their victory in the Fifty Project Disaster, [Rubberband](./rubberband.md) gifted Chambers a brand new flight suit designed by Origami Designs.
 * **Wrist Combat Light**: As Outsider, Chambers' weapon of choice is her own fists and her wing shields. However, Chambers occasionally makes use of a high lumen combat light mounted on her gloves to stun her enemies.
