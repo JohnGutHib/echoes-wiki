@@ -65,7 +65,7 @@
 </table>
 
 > *"I need to update my resume. Would you put vigilantism under experience or special skills?"*  
-> — Nicole Chambers to [Jennifer Lawson](./jennifer-lawson.md), *<a href="../media/echoes/season-10.md">Old Souls</a>*
+> — Nicole Chambers to [Jennifer Lawson](./jennifer-lawson.md), *[Old Souls](../media/echoes/season-10.md)*
 
 **Nicole Parker Chambers** is an intrepid reporter at the [Metropolitan People's Tribune](../org/metropolitan-peoples-tribune.md) and later the vigilante known as the **Outsider**.
 
