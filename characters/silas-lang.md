@@ -1,4 +1,4 @@
-# Silas Lang
+# Stranger
 
 <table align="right" width="300" cellspacing="0" cellpadding="6">
   <tr>
