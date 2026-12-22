@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td><strong>Citizenship</strong></td>
-    <td>American</td>
+    <td>Canadian<br>American</td>
   </tr>
   <tr>
     <td><strong>Gender</strong></td>
@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <td><strong>Born</strong></td>
-    <td>1986<br><a href="https://en.wikipedia.org/wiki/Queens">Queens</a>, <a href="https://en.wikipedia.org/wiki/New_York_City">New York City</a></td>
+    <td>1986<br><a href="https://en.wikipedia.org/wiki/Thunder Bay">Thunder Bay</a>, <a href="https://en.wikipedia.org/wiki/Ontario">Ontario</a></td>
   </tr>
   <tr>
     <td><strong>Died</strong></td>
