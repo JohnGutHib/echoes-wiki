@@ -67,7 +67,7 @@
   </tr>
 </table>
 
-> *"Changing the past doesn't necessarily change the present. You can't risk everything that we have left for a* perhaps.*<br>Sounds to me like you're scared.<br>I never said I'm not. Doesn't mean I'm wrong."*  
+> *"Changing the past doesn't necessarily change the present. You can't risk everything that we have left for a* perhaps."*<br>"Sounds to me like you're scared."<br>"I never said I'm not. Doesn't mean I'm wrong."*  
 > — Wyatt Locke and [Harlow Spector](./harlow-spector.md), *[6 Years, 3 Months, 13 Days](../media/the-squad/season-8.md)*
 
 **Wyatt Benjamin Locke** is a former [New York City Police Department](https://en.wikipedia.org/wiki/New_York_City_Police_Department) CSU officer who secretly worked alongside the vigilante [Red Bullet](./iain-starr.md). Locke later became a member of the [Custodians of Canonicity](../org/custodians-of-canonicity.md) under the codename **Snapshot**.
