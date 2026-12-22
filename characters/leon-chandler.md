@@ -59,7 +59,7 @@
 </table>
 
 > *"This job, we try to save as many people as we can. Sometimes that doesn't mean everybody. But if we can't find a way to live with that, then next time maybe nobody gets saved."*  
-> — The Champion to his [younger self](./echo.md), *Curse of a Soldier*
+> — The Champion to his [younger self](./echo.md), *[Curse of a Soldier](../media/echoes/season-10.md)*
 
 **Leon Owen Chandler** is a founding member of the [Echoes](../org/echoes.md) known as the **Champion**.
 
