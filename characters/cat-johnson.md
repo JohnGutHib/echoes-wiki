@@ -68,7 +68,6 @@
     <td><strong>Last Appearance</strong></td>
     <td>
       "<a href="../media/echoes/season-10.md">Happy Ending</a>"<br>
-      "Parting Is Such Sweet Sorrow"
     </td>
   </tr>
 </table>
