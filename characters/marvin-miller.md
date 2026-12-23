@@ -46,7 +46,7 @@
   <tr>
     <td><strong>Family</strong></td>
     <td>
-      <a href="./kay.md">Kay</a> (wife)<br>
+      <a href="./kay-of-ferrux.md">Kay</a> (wife)<br>
       <a href="./bernice-miller.md">Bernice Miller</a> (daughter)
     </td>
   </tr>
