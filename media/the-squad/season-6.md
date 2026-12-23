@@ -66,7 +66,7 @@ With [Legion](../../org/legion.md)'s defeat, the [Custodians of Canonicity](../.
 * **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md)
 
 **Special Appearance By**
-* Ciara Bravo as [Icecrawler (Harlow Spector)](../../characters/harlow-spector.md)
+* Ciara Bravo as [Harlow Spector](../../characters/harlow-spector.md)
 
 ### Recurring Cast
 **Special Appearance By**
