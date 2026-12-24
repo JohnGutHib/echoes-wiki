@@ -1,0 +1,1 @@
+The **Cloud Warship** is a mobile component of [1 Palmer Avenue](../locations/1-palmer-avenue.md) that the [Patriot](../characters/elias-palmer.md) brought to [Dimension-4](../locations/dimension-4.md). After their defeat on Dimension-4, remaining forces on the warship retreated to [Dimension-6](../locations/dimension-6.md).
