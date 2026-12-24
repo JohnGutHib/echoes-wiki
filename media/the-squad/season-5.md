@@ -83,7 +83,7 @@ After last season's heart-wrenching finale, the [Custodians of Canonicity](../..
 
 ### In-Universe Guest Cast
 **Special Guest Star**
-* Sarah Desjardins as [Eunice Lynn](../../characters/eunice-lynn.md) (S5)
+* Sarah Desjardins as [Eunice Lynn](../../characters/eunice-lynn.md)
 
 ### Notes
 1. <span id="anote1">Rodriguez and Vidovic are only credited for respective episode appearances.</span>
