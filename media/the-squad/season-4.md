@@ -98,9 +98,9 @@ Even imprisoned in a galactic prison, the [Custodians of Canonicity](../../org/c
 | | Jack, Starr, Marvin and Wyatt learn the truth of Ferrux. All goes wrong when Jack's overprotectiveness, Starr's focus on Eunice, Marvin's anger issues and Wyatt's fear become a crutch to the princess' mission. | | | |
 | 4 | **The Good Samaritan** | [Hermes](../../characters/hermes.md) | Event of the Month: The Siege in the Fridge; Rescue of Marvin Miller | [Fridge](../../locations/fridge.md), [Cuprum-5](../../locations/cuprum-5.md) 2019 (D-86) |
 | | Ava helps a fellow prisoner in peril and gets herself in a sticky situation. On Ferrux, Jack has to make a decision for the quartet. | | | |
-| 5 | **Time's Up** | [Brigadier Keyul](../../characters/brigadier-keyul.md) | Capture of Tadbavny Dew and Eunice Lynn | [Fridge](../../locations/fridge.md), [Cuprum-5](../../locations/cuprum-5.md) 2019 (D-86) |
+| 5 | **Time's Up** | [Brigadier Keyul](../../characters/keyul.md) | Capture of Tadbavny Dew and Eunice Lynn | [Fridge](../../locations/fridge.md), [Cuprum-5](../../locations/cuprum-5.md) 2019 (D-86) |
 | | When their escape attempt fails, Tad and Eunice face the challenge of their lives. Meanwhile, Skip tries to reason with Warburton. The Quartet helps Marvin face a series of hallucinations. | | | |
-| 6 | **Window of Opportunity** | [Brigadier Keyul](../../characters/brigadier-keyul.md) | Escape from the Fridge | [Fridge](../../locations/fridge.md), [Cuprum-5](../../locations/cuprum-5.md) 2019 (D-86) |
+| 6 | **Window of Opportunity** | [Brigadier Keyul](../../characters/keyul.md) | Escape from the Fridge | [Fridge](../../locations/fridge.md), [Cuprum-5](../../locations/cuprum-5.md) 2019 (D-86) |
 | | As Volt distracts Warburton, Tad takes their plan into motion and finds one final chance to escape from the Fridge, with the help of some unexpected allies. The Quartet breaks into the prison. | | | |
 | 7 | **Uprising** | [Prince Andromen](../../characters/andromen.md) | Battle for Ferrux | [Stentley](../../locations/stentley.md), [Ferrux](../../locations/ferrux.md) 2019 (D-86) |
 | | The Custodians are reunited. But before they can leave, they must free Ferrux from the rule of an iron fist. | | | |
