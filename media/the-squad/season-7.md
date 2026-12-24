@@ -13,8 +13,6 @@
     <td>
       Anthony Ramos<br>
       Ryan Potter<br>
-      Antonia Gentry<br>
-      Tru Valentino<br>
       David Castañeda<br>
       Elliot Fletcher<br>
       Nikki Rodriguez<br>
@@ -60,7 +58,7 @@
 * Nikki Rodriguez as [Glitch (Autumn Young)](../../characters/autumn-young.md)
 * Izabela Vidovic as [Rose Blannissca](../../characters/rose-blannissca.md)
 * Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
-* **with** Elizabeth Henstridge as 
+* **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md)
 * **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md)
 
 **Special Appearance By**
@@ -71,7 +69,6 @@
 
 ### Recurring Cast
 **Guest Starring**
-* as [Jasmine Blannissca](../../characters/jasmine-blannissca.md)
 * Havana Rose Liu as [Nomad (Zallis-Fron)](../../characters/zallis-fron.md)
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md)
 * Danielle Rose Russell as [Layla Cooper](../../characters/layla-cooper.md)
