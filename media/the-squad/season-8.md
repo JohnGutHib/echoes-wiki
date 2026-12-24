@@ -58,7 +58,7 @@
 * Jonathan Daviss as [Red Bullet (Carl McKenzie)](../../characters/carl-mckenzie.md) [\*](#anote1)
 * Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md) [\*](#anote1)
-* **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md)
+* **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md) / [Cassie Rainn](../../characters/cassie-rainn.md) / [Maxine Zyromak](../../characters/maxine-zyromak.md) / [Endless](../../characters/endless.md) / [Mercer Rainn](../../characters/mercer-rainn.md) / [Lady Cassandra](../../characters/lady-cassandra.md)
 * **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md)
 
 **Special Appearance By**
@@ -102,34 +102,34 @@
 | | Skip tries to put out fires before it's too late. Jasmine and Carl decides to work together. | | | |
 | 5 | **Battle of Central Station** | [Jasmine Blannissca](../../characters/jasmine-blannissca.md) <br> [Scout (Noah Mitchell)](../../characters/noah-mitchell.md) | Destruction of Dimension-86 <br> Battle of Central Station | [Central Station](../../locations/central-station.md) |
 | | Skip and Specs refuse to trust Jasmine. The Scout attacks Central Station in search of the key. | | | |
-| 6 | **Temptation Sensation** | — | Evacuation of the Multiverse |  |
+| 6 | **Temptation Sensation** | — | Evacuation of the Multiverse | — |
 | | Jasmine and Skip witness tragedies. At the meantime, the Custodians needs to decide on what to do with the key. | | | |
 | 7 | **Life Goes On** | [Jamie Lynch](../../characters/jamie-lynch.md) | Evacuation of the Multiverse | [Retcon Zone](../../locations/retcon-zone.md) |
 | | When the Division is stretched thin handling displacements, Specs and Wyatt prepares for the worst, and receives help from unexpected places. | | | |
-| 8 | **Worlds Will Live** |  | Skirmish at Echoes Tower | [Ether](../../locations/ether) 1967 (D-0) <br> [New York City](https://en.wikipedia.org/wiki/New_York_City) 2023 (D-4) <br> [New York City](https://en.wikipedia.org/wiki/New_York_City) 2011 (D-45) |
+| 8 | **Worlds Will Live** | [Echoes (D-45)](../../org/echoes-45.md) | Skirmish at Echoes Tower | [Ether](../../locations/ether) 1967 (D-0) <br> [New York City](https://en.wikipedia.org/wiki/New_York_City) 2023 (D-4) <br> [New York City](https://en.wikipedia.org/wiki/New_York_City) 2011 (D-45) |
 | | Three is left. Starr, Marvin and Jasmine try to get the heroes of their worlds to work together. | | | |
 | 9 | **Roots** | [Alan Smithee](../../alan-smithee.md) | [Big Bang](https://en.wikipedia.org/wiki/Big_Bang) | 13.8 billion years ago |
 | | Autumn has a plan to salvage what's left of the multiverse, but that involves breaking the first rule of time travel. | | | |
-| 10 | **Dearly Beloved** |  |  | [New York City](https://en.wikipedia.org/wiki/New_York_City) 2023 (D-4) |
+| 10 | **Dearly Beloved** | — | Clash | [New York City](https://en.wikipedia.org/wiki/New_York_City) 2023 (D-4) |
 | | Marvin and Kay try to salvage the best day of their lives. The end is near. | | | |
 | — |  | — | — | — |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
-| 1 | **Episode Title** |  |  |  |
-| |  | | | |
+| 11 | **6 Years, 3 Months, 13 Days** | — | Clash (Flashback) | [Timmins](https://en.wikipedia.org/wiki/Timmins) 2030 (G-0) <br> [San Diego](https://en.wikipedia.org/wiki/San_Diego) 2030 (G-0) <br> [Temps](../../locations/temps.md) 2030 (G-0) |
+| | After the Clash birthed a new reality, the Custodians had gone their separate ways. Starr goes down a path of isolation. Marvin and Kay retire with their family, with Wyatt tagging along. Specs, Hood and surviving agents join the NBM. As for Skip, no one has seen him ever since Earth cracked apart. | | | |
+| 12 | **Cup of Coffee** | — | Skirmish at Wendy's | [Timmins](https://en.wikipedia.org/wiki/Timmins) 2030 (G-0) <br> [San Diego](https://en.wikipedia.org/wiki/San_Diego) 2030 (G-0) <br> [Temps](../../locations/temps.md) 2030 (G-0) |
+| | With some old friends, Specs and Hood convince Starr to get back in the game. In San Diego, Wyatt finds clues to Skip's whereabouts, but Marvin and Kay fear of losing what they have. | | | |
+| 13 | **Fury Road Trip, Part 1** | [Robotmen](../../org/robotmen.md) <br> [Ozymandias (Oz Bane)](../../characters/oz-bane.md) | Escape from the [Robotmen](../../org/robotmen.md) | [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) 2030 (G-0) |
+| | The Custodians reunite for one last mission. | | | |
+| 14 | **Fury Road Trip, Part 2** | [Ozymandias (Oz Bane)](../../characters/oz-bane.md) | Rescue of Donald Skippers | [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) 2030 (G-0) |
+| | Starr and Specs risk everything for the Custodians. Marvin and Kay rescue their former enemies from the wrath of Ozymandias. | | | |
+| 15 | **Klaxon** | [Ozymandias (Oz Bane)](../../characters/oz-bane.md) | Battle of Las Vegas | [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) 2030 (G-0) |
+| | Skip's rage is untethered. Starr mourns those that he has lost. | | | |
+| 16 | **The Enemy of My Enemy is My Friend** | [Ozymandias (Oz Bane)](../../characters/oz-bane.md) <br> [Jamie Lynch](../../characters/jamie-lynch.md) | Resurrection of Ozymandias | [San Diego](https://en.wikipedia.org/wiki/San_Diego) 2030 (G-0) |
+| | While rotting away in his husk of a body, Ozymandias is given a second chance from someone with great power. Custodians begin their work restoring the multiverse, but tensions rise when they realize they are on a ticking clock. | | | |
+| 17 | **Worlds Will Die** | — | — | [San Diego](https://en.wikipedia.org/wiki/San_Diego) 2030 (G-0) |
+| | With time running out, both Wyatt and Lynch speed their plans up. | | | |
+| 18 | **Blow Up the Outside World** | [Ozymandias (Oz Bane)](../../characters/oz-bane.md) <br> [Robotmen](../../org/robotmen.md) | Attack on San Diego | [San Diego](https://en.wikipedia.org/wiki/San_Diego) 2030 (G-0) |
+| | Starr fights for his life. Specs fights for the team. | | | |
+| 19 | **Back to the Pilot** | [Jamie Lynch](../../characters/jamie-lynch.md) | Skirmish at Retcon Zone <br> Restoration of the Multiverse | [Retcon Zone](../../locations/retcon-zone.md) |
+| | Starr remembers why he joined the Custodians in the first place. Skip understands what he needs to do to save the Multiverse. Meanwhile, under Specs' leadership, the rest of the Squad must do everything in their power to restore the retcon and stop Lynch from wiping them from existence in the process. | | | |
+| 20 | **Parting Is Such Sweet Sorrow** | [Jamie Lynch](../../characters/jamie-lynch.md) | Battle for Earth | [San Diego](https://en.wikipedia.org/wiki/San_Diego) 2024 (D-4) |
+| | Everything must come to an end... or the beginning? | | | |
