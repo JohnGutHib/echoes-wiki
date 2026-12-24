@@ -81,7 +81,7 @@
 | # | Title | Villain(s) | Key Events |
 |---|---|---|---|
 | 1 | *Pilot* | [Titan (Amadeus Hamilton)](../../characters/amadeus-hamilton.md), [Rhapsody](../../characters/cat-johnson.md) | Raid on the Demon Souls; Attack on Nicole Chambers |
-| | \multicolumn{3}{l}{*Nicole Chambers never thought she would become a hero and defender of New York City. Five years after the Echoes faded from the public eye, a sinister conspiracy brings the heroes back together.*} |
+| | *Nicole Chambers never thought she would become a hero and defender of New York City. Five years after the Echoes faded from the public eye, a sinister conspiracy brings the heroes back together.* | | |
 | 2 | *Shutter* | [Rhapsody](../../characters/cat-johnson.md) | Rhapsody Serial Robberies |
 | | *Nicole begins to train her newfound powers. Leon asks an old ally to help get Icarus off the streets. Jennifer reflects on a recent decision.* | | |
 | 3 | *Shadow and the Light* | [Oswald Bane](../../characters/oswald-bane.md), [Lucas Singer](../../characters/lucas-singer.md) | Infiltration into LS Enterprises |
