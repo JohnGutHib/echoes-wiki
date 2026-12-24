@@ -1,0 +1,1 @@
+The **Echo Wagon II** is a 1960 Cadillac Eureka Hearse modified by [Silas Lang](../characters/silas-lang.md) to replace the original [Echo Wagon](./echo-wagon). The [National Bureau of Mysteries](../org/national-bureau-of-mysteries.md) later upgraded the vehicle with hidden weapons throughout.
