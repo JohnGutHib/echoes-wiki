@@ -20,7 +20,7 @@ This page lists all credited actors across *Echoes* Seasons 1–10, along with t
 | [Maude Apatow](https://www.imdb.com/name/nm2654829/) | [Zenith Jensen](./characters/zenith-jensen.md) |
 | [Brianna Hildebrand](https://www.imdb.com/name/nm6552202/) | [Techno (Jennifer Lawson)](./characters/jennifer-lawson.md) |
 | [Jalen Thomas Brooks](https://www.imdb.com/name/nm9780469/) | [Champion (Leon Chandler)](./characters/leon-chandler.md) |
-| [Ryan Potter]([https://en.wikipedia.org/wiki/Ryan_Potter](https://www.imdb.com/name/nm3994407/)) | [Red Bullet (Iain Starr)](./characters/iain-starr.md) |
+| [Ryan Potter](https://www.imdb.com/name/nm3994407/) | [Red Bullet (Iain Starr)](./characters/iain-starr.md) |
 | [Ash Santos](https://www.imdb.com/name/nm6737315/) | [Night Knight / Rhapsody (Cat Johnson)](./characters/cat-johnson.md) |
 | [Tim Meadows](https://www.imdb.com/name/nm0005218/) | [Ed Austin](./characters/ed-austin.md) <br> [Keith Palmer](./characters/keith-palmer.md) |
 | [Matt Wood](https://www.imdb.com/name/nm5419434/) | [Stranger (Silas Lang)](./characters/silas-lang.md) |
