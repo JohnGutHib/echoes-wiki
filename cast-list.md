@@ -62,23 +62,24 @@ This page lists all credited actors across *The Squad* Seasons 1–8, along with
 
 | Actor | Character(s) |
 |---|---|
-| [Anthony Ramos](https://www.imdb.com/name/nmTODO/) | [Deadline (Jack Johnson)](../characters/jack-johnson.md) <br> [Legion](../org/legion.md) <br> [Robo-Deadline](../org/robotmen.md) |
-| [Ryan Potter](https://www.imdb.com/name/nmTODO/) | [Legion](../org/legion.md) <br> [Red Bullet (D-777)](../characters/iain-starr-777.md) <br> [Red Bullet (Iain Starr)](../characters/iain-starr.md) <br> [Robo-Red Bullet](../org/robotmen.md) |
-| [Antonia Gentry](https://www.imdb.com/name/nmTODO/) | [Facsimile (Ava Lohail)](../characters/ava-lohail.md) |
-| [Morgan Kohan](https://www.imdb.com/name/nmTODO/) | [Volt Master (Nina Christensen)](../characters/nina-christensen.md) <br> [Robo-Nina Christensen](../org/robotmen.md) |
-| [Julie Tao](https://www.imdb.com/name/nmTODO/) | [Gwen Cameron](../characters/gwen-cameron.md) <br> [Robo-Gwen Cameron](../org/robotmen.md) |
-| [Elizabeth Henstridge](https://www.imdb.com/name/nmTODO/) | [Cassie Rainn](../characters/cassie-rainn.md) <br> [Robo-Cassie Rainn](../org/robotmen.md) <br> [Endless](../characters/endless.md) <br> [Endless (Antoinette)](../characters/endless.md) <br> [Lady Cassandra](../characters/lady-cassandra.md) <br> [Maxine Zyromak](../characters/maxine-zyromak.md) <br> [Mercer Rainn](../characters/mercer-rainn.md) |
-| [Mason Gooding](https://www.imdb.com/name/nmTODO/) | [Rewind (Albert Turner)](../characters/albert-turner.md) |
-| [Nick Zano](https://www.imdb.com/name/nmTODO/) | [Donald Skippers](../characters/donald-skippers.md) <br> [Donnie Skippers](../characters/donald-skippers.md) |
-| [Sarah Desjardins](https://www.imdb.com/name/nmTODO/) | [Eunice Lynn](../characters/eunice-lynn.md) |
-| [Tru Valentino](https://www.imdb.com/name/nmTODO/) | [Tadbavny Dew](../characters/tadbavny-dew.md) |
-| [David Castañeda](https://www.imdb.com/name/nmTODO/) | [Champion (Marvin Miller)](../characters/marvin-miller.md) <br> [Marvin Miller (D-777)](../characters/marvin-miller-777.md) |
-| [Elliot Fletcher](https://www.imdb.com/name/nmTODO/) | [Snapshot (Wyatt Locke)](../characters/wyatt-locke.md) |
-| [Nikki Rodriguez](https://www.imdb.com/name/nmTODO/) | [Glitch (Autumn Young)](../characters/autumn-young.md) |
-| [Izabela Vidovic](https://www.imdb.com/name/nmTODO/) | [Rose Blannissca](../characters/rose-blannissca.md) |
-| [Ciara Bravo](https://www.imdb.com/name/nmTODO/) | [Snowpiercer (Harlow Spector)](../characters/harlow-spector.md) |
-| [Jonathan Daviss](https://www.imdb.com/name/nmTODO/) | [Carl McKenzie](../characters/carl-mckenzie.md) <br> [Robo-Carl McKenzie](../org/robotmen.md) |
-| [Kristine Froseth](https://www.imdb.com/name/nmTODO/) | [Harbinger (Liv Bjørlo)](../characters/liv-bjorlo.md) |
+| [Anthony Ramos](https://www.imdb.com/name/nm6588867/) | [Deadline (Jack Johnson)](../characters/jack-johnson.md) |
+| [Ryan Potter](https://www.imdb.com/name/nm3994407/) | [Red Bullet (Iain Starr)](../characters/iain-starr.md) <br> [Red Bullet (D-777)](../characters/iain-starr-777.md) |
+| [Antonia Gentry](https://www.imdb.com/name/nm7228705/) | [Facsimile (Ava Lohail)](../characters/ava-lohail.md) <br> [Ava Lohail (D-23)](../characters/ava-lohail-23.md) |
+| [Morgan Kohan](https://www.imdb.com/name/nm6974139/) | [Volt Master (Nina Christensen)](../characters/nina-christensen.md) |
+| [Julie Tao](https://www.imdb.com/name/nm9276012/) | [Gwen Cameron](../characters/gwen-cameron.md) <br> [Robo-Gwen Cameron](../org/robotmen.md) |
+| [Elizabeth Henstridge](https://www.imdb.com/name/nm4464857/) | [Cassie Rainn](../characters/cassie-rainn.md) <br> [Endless (Antoinette)](../characters/endless.md) <br> [Lady Cassandra](../characters/lady-cassandra.md) <br> [Maxine Zyromak](../characters/maxine-zyromak.md) <br> [Mercer Rainn](../characters/mercer-rainn.md) |
+| [Mason Gooding](https://www.imdb.com/name/nm2864252/) | [Rewind (Albert Turner)](../characters/albert-turner.md) |
+| [Nick Zano](https://www.imdb.com/name/nm1214657/) | [Donald Skippers](../characters/donald-skippers.md) <br> [Donnie Skippers](../characters/donald-skippers.md) |
+| [Sarah Desjardins](https://www.imdb.com/name/nm4480988/) | [Eunice Lynn](../characters/eunice-lynn.md) |
+| [Tru Valentino](https://www.imdb.com/name/nm8337399/) | [Tadbavny Dew](../characters/tadbavny-dew.md) |
+| [David Castañeda](https://www.imdb.com/name/nm3244078/) | [Champion (Marvin Miller)](../characters/marvin-miller.md) <br> [Marvin Miller (D-777)](../characters/marvin-miller-777.md) |
+| [Elliot Fletcher](https://www.imdb.com/name/nm7893886/) | [Snapshot (Wyatt Locke)](../characters/wyatt-locke.md) |
+| [Nikki Rodriguez](https://www.imdb.com/name/nm9058135/) | [Glitch (Autumn Young)](../characters/autumn-young.md) |
+| [Izabela Vidovic](https://www.imdb.com/name/nm4207679/) | [Rose Blannissca](../characters/rose-blannissca.md) |
+| [Ciara Bravo](https://www.imdb.com/name/nm2731980/) | [Snowpiercer (Harlow Spector)](../characters/harlow-spector.md) |
+| [Jonathan Daviss](https://www.imdb.com/name/nm6043149/) | [Red Bullet (Carl McKenzie)](../characters/carl-mckenzie.md) |
+| [Kristine Froseth](https://www.imdb.com/name/nm8109082/) | [Harbinger (Liv Bjørlo)](../characters/liv-bjorlo.md) |
+| [Joivan Wade](https://www.imdb.com/name/nm4725341/) | [Robin Hood](../characters/robin-hood.md) |
 
 ---
 
@@ -86,31 +87,30 @@ This page lists all credited actors across *The Squad* Seasons 1–8, along with
 
 | Actor | Character(s) |
 |---|---|
-| [Michael Cimino](https://www.imdb.com/name/nmTODO/) | [Prince Andromen](../characters/andromen.md) |
-| [Cameron Monaghan](https://www.imdb.com/name/nmTODO/) | [Oswald Bane](../characters/oswald-bane.md) <br> [Ozymandias (Oz Bane)](../characters/oz-bane.md) |
-| [Andrew Dismukes](https://www.imdb.com/name/nmTODO/) | [Chimp Champ](../characters/chimp-champ.md) |
-| [Nick Offerman](https://www.imdb.com/name/nmTODO/) | [Chronos](../characters/chronos.md) |
-| [Oscar Morgan](https://www.imdb.com/name/nmTODO/) | [Jay Clark](../characters/jay-clark.md) <br> [Robo-Jay Clark](../org/robotmen.md) |
-| [Danielle Rose Russell](https://www.imdb.com/name/nmTODO/) | [Layla Cooper](../characters/layla-cooper.md) <br> [Robo-Layla Cooper](../org/robotmen.md) |
-| [Candice Patton](https://www.imdb.com/name/nmTODO/) | [Prunilla Dew](../characters/prunilla-dew.md) |
-| [Melissa Fumero](https://www.imdb.com/name/nmTODO/) | [FRIEND](../characters/friend.md) <br> [Trinity](../concepts/trinity.md) |
-| [Havana Rose Liu](https://www.imdb.com/name/nmTODO/) | [Zallis-Fron](../characters/zallis-fron.md) |
-| [Rachel Matthews](https://www.imdb.com/name/nmTODO/) | [Hermes](../characters/hermes.md) |
-| [Joivan Wade](https://www.imdb.com/name/nmTODO/) | [Robin Hood](../characters/robin-hood.md) |
-| [Alisha Boe](https://www.imdb.com/name/nmTODO/) | [Hammer of Ferrux (Kay of Ferrux)](../characters/kay-of-ferrux.md) |
-| [Kevin Alejandro](https://www.imdb.com/name/nmTODO/) | [Kirk F. Kosher](../characters/kirk-f-kosher.md) |
-| [Elliot Cowan](https://www.imdb.com/name/nmTODO/) | [Art Kruthacen](../characters/art-kruthacen.md) |
-| [Matt Wood](https://www.imdb.com/name/nmTODO/) | [Stranger (Silas Lang)](../characters/silas-lang.md) |
-| [Teagan Croft](https://www.imdb.com/name/nmTODO/) | [Legion](../org/legion.md) <br> [Joan of Arc](https://en.wikipedia.org/wiki/Joan_of_Arc) |
-| [Yvette Monreal](https://www.imdb.com/name/nmTODO/) | [Liberty Bell](../characters/liberty-bell.md) |
-| [Katee Sackhoff](https://www.imdb.com/name/nmTODO/) | [Jamie Lynch](../characters/jamie-lynch.md) |
-| [Landon Liboiron](https://www.imdb.com/name/nmTODO/) | [Metahuman (John Lynn)](../characters/john-lynn.md) |
-| [Martin Starr](https://www.imdb.com/name/nmTODO/) | [Nicholas Parker](../characters/nicholas-parker.md) |
-| [Ava Allan](https://www.imdb.com/name/nmTODO/) | [Lily Stables](../characters/lily-stables.md) <br> [Robo-Lily Stables](../org/robotmen.md) |
-| [Jeff Ward](https://www.imdb.com/name/nmTODO/) | [Marc Thyme](../characters/marc-thyme.md) |
-| [Taveeta Szymanowicz](https://www.imdb.com/name/nmTODO/) | [Addy Turner](../characters/adeline-turner.md) |
-| [Sofia Black D'elia](https://www.imdb.com/name/nmTODO/) | [Rubian Usano](../characters/rubian-usano.md) |
-| [Yvette Nicole Brown](https://www.imdb.com/name/nmTODO/) | [Simone Warburton](../characters/simone-warburton.md) |
+| [Michael Cimino](https://www.imdb.com/name/nm7630848/) | [Prince Andromen](../characters/andromen.md) |
+| [Cameron Monaghan](https://www.imdb.com/name/nm1185747/) | [Oswald Bane](../characters/oswald-bane.md) <br> [Ozymandias (Oz Bane)](../characters/oz-bane.md) |
+| [Andrew Dismukes](https://www.imdb.com/name/nm8608160/) | [Chimp Champ](../characters/chimp-champ.md) |
+| [Nick Offerman](https://www.imdb.com/name/nm0644406/) | [Chronos](../characters/chronos.md) |
+| [Oscar Morgan](https://www.imdb.com/name/nm9512876/) | [Jay Clark](../characters/jay-clark.md) |
+| [Danielle Rose Russell](https://www.imdb.com/name/nm5994559/) | [Layla Cooper](../characters/layla-cooper.md) |
+| [Candice Patton](https://www.imdb.com/name/nm2765384/) | [Prunilla Dew](../characters/prunilla-dew.md) |
+| [Melissa Fumero](https://www.imdb.com/name/nm0303073/) | [FRIEND](../characters/friend.md) <br> [Trinity](../concepts/trinity.md) |
+| [Havana Rose Liu](https://www.imdb.com/name/nm10023988/) | [Nomad (Zallis-Fron)](../characters/zallis-fron.md) |
+| [Rachel Matthews](https://www.imdb.com/name/nm7847287/) | [Hermes](../characters/hermes.md) |
+| [Alisha Boe](https://www.imdb.com/name/nm2647981/) | [Hammer of Ferrux (Kay of Ferrux)](../characters/kay-of-ferrux.md) |
+| [Kevin Alejandro](https://www.imdb.com/name/nm1204760/) | [Kirk F. Kosher](../characters/kirk-f-kosher.md) |
+| [Elliot Cowan](https://www.imdb.com/name/nm1259002/) | [Art Kruthacen](../characters/art-kruthacen.md) |
+| [Matt Wood](https://www.imdb.com/name/nm5419434/) | [Stranger (Silas Lang)](../characters/silas-lang.md) |
+| [Teagan Croft](https://www.imdb.com/name/nm7509279/) | [Legion](../org/legion.md) [(Joan of Arc)](https://en.wikipedia.org/wiki/Joan_of_Arc) |
+| [Yvette Monreal](https://www.imdb.com/name/nm6060991/) | [Liberty Bell](../characters/liberty-bell.md) |
+| [Katee Sackhoff](https://www.imdb.com/name/nm0755267/) | [Jamie Lynch](../characters/jamie-lynch.md) |
+| [Landon Liboiron](https://www.imdb.com/name/nm2334994/) | [Metahuman (John Lynn)](../characters/john-lynn.md) |
+| [Martin Starr](https://www.imdb.com/name/nm0771414/) | [Nicholas Parker](../characters/nicholas-parker.md) |
+| [Ava Allan](https://www.imdb.com/name/nm3709243/) | [Lily Stables](../characters/lily-stables.md) <br> [Robo-Lily Stables](../org/robotmen.md) |
+| [Jeff Ward](https://www.imdb.com/name/nm1831496/) | [Marc Thyme](../characters/marc-thyme.md) |
+| [Taveeta Szymanowicz](https://www.imdb.com/name/nm6344636/) | [Addy Turner](../characters/adeline-turner.md) |
+| [Sofia Black D'elia](https://www.imdb.com/name/nm3733763/) | [Rubian Usano](../characters/rubian-usano.md) |
+| [Yvette Nicole Brown](https://www.imdb.com/name/nm1304328/) | [Simone Warburton](../characters/simone-warburton.md) |
 
 ---
 
