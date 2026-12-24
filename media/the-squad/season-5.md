@@ -79,7 +79,7 @@ After last season's heart-wrenching finale, the [Custodians of Canonicity](../..
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md)
 * Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
 * Andrew Dismukes as [Chimp Champ](../../characters/chimp-champ.md)
-* **and** Melissa Fumero as the voice of [FRIEND](../../characters/friend.md) / [Trinity](../../concepts/trinity.md)
+* **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
 ### In-Universe Guest Cast
 **Special Guest Star**
