@@ -60,7 +60,7 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md) [\*](#anote1)
 * **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md) / [Cassie Rainn](../../characters/cassie-rainn.md) / [Maxine Zyromak](../../characters/maxine-zyromak.md) / [Endless](../../characters/endless.md) / [Mercer Rainn](../../characters/mercer-rainn.md) / [Lady Cassandra](../../characters/lady-cassandra.md)
-* **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md)
+* **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md) / [Humanoid (Donnie Skippers)](../../characters/donnie-skippers-45.md) 
 
 **Special Appearance By**
 * Ciara Bravo as [Snowpiercer (Harlow Spector)](../../characters/harlow-spector.md)
@@ -86,18 +86,25 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * Ayo Edebiri as [Outsider (Nicole Chambers)](../../characters/nicole-chambers.md)
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
 * Jessica Henwick as [Target (Charlotte Wong)](../../characters/charlotte-wong.md)
-* Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md)
-* Kiana Madeira as [Ironclad (Allison Queen)](../../characters/allison-queen.md)
+* Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md) / [Champion (D-45)](../../characters/leon-chandler-45.md)
+* Kiana Madeira as [Ironclad (Allison Queen)](../../characters/allison-queen.md) / [Blaze (D-45)](../../characters/allison-queen-45.md)
 * Scarlett Estevez as [Star (Grace Gardner)](../../characters/grace-gardner.md)
 * Piper Curda as [Rapier (Saoirse Taylor)](../../characters/saoirse-taylor.md)
 * Hudson Williams as [Connor Givens](../../characters/connor-givens.md)
 * Matt Wood as [Stranger (Silas Lang)](../../characters/silas-lang.md)
 * Jake T. Austin as [Sir Noir (Lucas Jeffords)](../../characters/lucas-jeffords.md)
 * Emil Wakim as [Rubberband (Joseph Will)](../../characters/joseph-will.md)
-* Blu Hunt as [Tinker (Harley Jean-Lewis)](../../characters/harley-jean-lewis.md)
+* Blu Hunt as [Tinker (Harley Jean-Lewis)](../../characters/harley-jean-lewis.md) / [Tinker (D-45)](../../characters/harley-jean-lewis-45.md)
 * **with** Tatiana Maslany as [Lemurian (Charlie Kalloway)](../../characters/charlie-kalloway.md)
 * **with** America Ferrera as [Alessandra Queen](../../characters/alessandra-queen.md)
 * **and** Ming-Na Wen as [Lucy Yeung](../../characters/lucy-yeung.md)
+
+**Special Appearance By**
+* Enver Gjokaj as [Minuteman (Karter Addams)](../../characters/karter-addams-45.md)
+* Neal McDonough as [Vincent Lake](../../characters/vincent-lake.md) / [Eagle (D-45)](../../characters/vincent-lake-45.md)
+
+**Guest Starring**
+* Sophie Nélisse as [Optics (Mandy Glowinski)](../../characters/mandy-glowinski-45.md)
 
 **Co-Starring**
 * as [Max "McFlurry" McFleury](../../characters/max-mcfleury.md)
