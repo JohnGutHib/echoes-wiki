@@ -15,7 +15,7 @@
       Maude Apatow<br>
       Brianna Hildebrand<br>
       Jalen Thomas Brooks<br>
-      Joel Courtney<br>
+      Ryan Potter<br>
       Ash Santos<br>
       Matt Wood<br>
       Tim Meadows
@@ -56,7 +56,7 @@ However, with the arrival of a few new enemies, things are anything but status q
 * Maude Apatow as [Zenith Jensen](../../characters/zenith-jensen.md)
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
 * Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md)
-* Joel Courtney as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
+* Ryan Potter as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
 * Ash Santos as [Night Knight/Rhapsody (Cat Johnson)](../../characters/cat-johnson.md)
 * Matt Wood as [Silas Lang](../../characters/silas-lang.md)
 * **and** Tim Meadows as [Ed Austin](../../characters/ed-austin.md)
@@ -101,7 +101,7 @@ However, with the arrival of a few new enemies, things are anything but status q
 | | *When a stunt accident catches Silas' attention, Leon visits the film set and finds a new Enhanced-Human in hiding. Resonance tries to enlist the Demomaniac, but he has second thoughts. Jennifer fights a battle against time.* | | |
 | 9 | *Einstein-Rosen Bridge* | [Resonance (Selina Foley)](../../characters/selina-foley.md), [Doctor Obscure (Harris Crome)](../../characters/harris-crome.md), [Post-Mortem (Jonathan Law)](../../characters/jonathan-law.md), [Demomaniac (Ivan Petrov)](../../characters/ivan-petrov.md) | Attack on Coney Island |
 | | *The Soundwaves lure the Echoes to Coney Island.* | | |
-| — | **Mid-Season Break** | — | — |
+| — |  | — | — |
 | 10 | *Mother Nature Punishes* | [Mother Nature](../../characters/mother-nature.md) | Battle of New York Botanical Garden |
 | | *Mother Nature seeps through the cracks of the portal and returns to Earth. Jennifer tries to seek revenge.* | | |
 | 11 | *May 24, 2016* | [Mother Nature](../../characters/mother-nature.md) (flashback) | Battle of Coney Island (flashback) |
