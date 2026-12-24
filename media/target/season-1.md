@@ -72,7 +72,7 @@
 
 ## Episodes
 
-| Number | Title | Villain | Event |
+| Number | Title | Villain(s) | Key Events |
 | :--- | :--- | :--- | :--- |
 | 1 | *Target: Charlotte Wong* | [Donna Triad](../../org/donna-triad.md)<br>[Leah Cody](../../characters/leah-cody.md) | Attack on Donna Triad<br>Kidnapping of Connor Givens |
 | | Charlotte Wong's two lives clash when people begin disappearing off the streets of Philadelphia. | | |
