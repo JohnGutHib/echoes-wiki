@@ -59,7 +59,7 @@ After last season's heart-wrenching finale, the [Custodians of Canonicity](../..
 * Tru Valentino as [Tadbavny Dew](../../characters/tadbavny-dew.md)
 * David Castañeda as [Champion (Marvin Miller)](../../characters/marvin-miller.md)
 * Elliot Fletcher as [Snapshot (Wyatt Locke)](../../characters/wyatt-locke.md)
-* **with** Elizabeth Henstridge as [Lady Cassandra](../../characters/lady-cassandra.md) / [Mercer Rainn](../../characters/mercer-rainn.md)
+* **with** Elizabeth Henstridge as [Lady Cassandra](../../characters/lady-cassandra.md) / [Mercer Rainn](../../characters/mercer-rainn.md) / [Jasmine Blannissca](../../characters/jasmine-blannissca.md)
 * **and** Nick Zano as the voice of [Donald Skippers](../../characters/donald-skippers.md)
 
 **Also Starring**
