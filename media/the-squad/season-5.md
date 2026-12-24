@@ -68,7 +68,7 @@ After last season's heart-wrenching finale, the [Custodians of Canonicity](../..
 
 ### Recurring Cast
 **Special Guest Star**
-* Ciara Bravo as [Harlow Spector](../../characters/harlow-spector.md)
+* Ciara Bravo as [Snowpiercer (Harlow Spector)](../../characters/harlow-spector.md)
 * Martin Starr as [Nicholas Parker](../../characters/nicholas-parker.md)
 
 **Guest Starring**
