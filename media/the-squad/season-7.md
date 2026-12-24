@@ -65,12 +65,11 @@
 **Special Appearance By**
 * Ciara Bravo as [Snowpiercer (Harlow Spector)](../../characters/harlow-spector.md)
 
-**Also Starring**
-* Kristine Froseth as [Harbinger (Liv Bjørlo)](../../characters/liv-bjorlo.md) [\*](#anote1)
 
 ### Recurring Cast
 **Guest Starring**
 * Havana Rose Liu as [Nomad (Zallis-Fron)](../../characters/zallis-fron.md)
+* Kristine Froseth as [Harbinger (Liv Bjørlo)](../../characters/liv-bjorlo.md)
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md)
 * Danielle Rose Russell as [Layla Cooper](../../characters/layla-cooper.md)
 * Andrew Dismukes as [Chimp Champ](../../characters/chimp-champ.md)
@@ -88,9 +87,6 @@
 
 **Special Guest Star**
 * Nick Offerman as [Victor Gryme](../../characters/chronos.md)
-
-### Notes
-1. <span id="anote1">Froseth is only credited for respective episode appearances.</span>
 
 ---
 
