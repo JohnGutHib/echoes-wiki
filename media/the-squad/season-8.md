@@ -70,6 +70,10 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * Kristine Froseth as [Harbinger (Liv Bjørlo)](../../characters/liv-bjorlo.md)
 
 ### Recurring Cast
+**Special Appearances By**
+* Cameron Monaghan as [Ozymandias (Oz Bane)](../../characters/oz-bane.md)
+* Katee Sackhoff as [Jamie Lynch](../../characters/jamie-lynch.md)
+
 **Guest Starring**
 * Danielle Rose Russell as [Layla Cooper](../../characters/layla-cooper.md)
 * Andrew Dismukes as [Chimp Champ](../../characters/chimp-champ.md)
