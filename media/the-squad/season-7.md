@@ -57,7 +57,7 @@
 * Elliot Fletcher as [Snapshot (Wyatt Locke)](../../characters/wyatt-locke.md)
 * Nikki Rodriguez as [Glitch (Autumn Young)](../../characters/autumn-young.md)
 * Izabela Vidovic as [Rose Blannissca](../../characters/rose-blannissca.md)
-* Jonathan Daviss as [Red Bullet (Carl McKenzie)](../../characters/carl-mckenzie.md)
+* Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
 * Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
 * **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md)
 * **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md)
