@@ -78,7 +78,7 @@ Even imprisoned in a galactic prison, the [Custodians of Canonicity](../../org/c
 * Michael Cimino as [Prince Andromen](../../characters/andromen.md)
 * Landon Liboiron as [Metahuman (John Lynn)](../../characters/john-lynn.md)
 * **with** Elliot Cowan as [Art Kruthacen](../../characters/art-kruthacen.md)
-* **and** Melissa Fumero as the voice of [FRIEND](../../characters/friend.md) / [Trinity](../../concepts/trinity.md)
+* **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
 ### Notes
 1. <span id="anote1">Castañeda and Fletcher are credited as series regulars from "Pick Up the Pieces" onwards.</span>
