@@ -1,0 +1,5 @@
+The **Odyssey** is an ancient alien spacecraft acquired by [David Milk](../characters/david-milk.md) of the [Illuminati](../org/illuminati.md).
+
+When the [Echoes](../org/echoes.md) overthrew the Illuminati, the faction escaped aboard the Odyssey and hid outside Earth's atmosphere. Using [Sir Noir](../characters/lucas-jeffords.md)'s abilities, the Echoes boarded the ship and were ambushed by [Sydney Hammond](../characters/sydney-hammond.md)'s forces. As a last resort, Hammond entered random coordinates before reaching an agreement with [Nicole Chambers](../characters/nicole-chambers.md). As the group departed through Noir's shadows, [Chyler Ward](../characters/chyler-ward.md) could not make it in time and was left behind as the ship launched into deep space.
+
+The Odyssey later crash-landed on [Kittia](../locations/kittia.md), where Ward scavenged limited fuel to hop across planets. It ultimately broke down on [Dancen](../locations/dancen.md), and Ward was taken by the Illuminati to [The Hub](../locations/the-hub.md).
