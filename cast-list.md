@@ -21,9 +21,9 @@ This page lists all credited actors across *Echoes* Seasons 1–10, along with t
 | [Brianna Hildebrand](https://en.wikipedia.org/wiki/Brianna_Hildebrand) | [Techno (Jennifer Lawson)](./characters/jennifer-lawson.md) |
 | [Jalen Thomas Brooks](https://en.wikipedia.org/wiki/Jalen_Thomas_Brooks) | [Champion (Leon Chandler)](./characters/leon-chandler.md) |
 | [Ryan Potter](https://en.wikipedia.org/wiki/Ryan_Potter) | [Red Bullet (Iain Starr)](./characters/iain-starr.md) |
-| [Ash Santos](https://en.wikipedia.org/wiki/Ash_Santos) | [Night Knight & Rhapsody (Cat Johnson)](./characters/cat-johnson.md) |
-| [Tim Meadows](https://en.wikipedia.org/wiki/Tim_Meadows) | [Ed Austin](./characters/ed-austin.md) |
-| [Matt Wood](https://en.wikipedia.org/wiki/Matt_Wood) | [Silas Lang](./characters/silas-lang.md) |
+| [Ash Santos](https://en.wikipedia.org/wiki/Ash_Santos) | [Night Knight / Rhapsody (Cat Johnson)](./characters/cat-johnson.md) |
+| [Tim Meadows](https://en.wikipedia.org/wiki/Tim_Meadows) | [Ed Austin](./characters/ed-austin.md) <br> [Keith Palmer](./characters/keith-palmer.md) |
+| [Matt Wood](https://en.wikipedia.org/wiki/Matt_Wood) | [Stranger (Silas Lang)](./characters/silas-lang.md) |
 
 ---
 
@@ -36,16 +36,16 @@ This page lists all credited actors across *Echoes* Seasons 1–10, along with t
 | [Lisseth Chavez](https://en.wikipedia.org/wiki/Lisseth_Chavez) | [Carina Cruz](./characters/carina-cruz.md) |
 | [Paul Kim](https://en.wikipedia.org/wiki/Paul_Kim_(actor)) | [Doctor Obscure (Harris Crome)](./characters/harris-crome.md) |
 | [Julie Tao](https://en.wikipedia.org/wiki/Julie_Tao) | [Gwen Cameron](./characters/gwen-cameron.md) |
-| [Anthony Ramos](https://en.wikipedia.org/wiki/Anthony_Ramos) | [Jack Johnson / Deadline](./characters/jack-johnson.md) |
+| [Anthony Ramos](https://en.wikipedia.org/wiki/Anthony_Ramos) | [Deadline (Jack Johnson)](./characters/jack-johnson.md) |
 | [Sophie Nélisse](https://en.wikipedia.org/wiki/Sophie_N%C3%A9lisse) | [Knightwatcher (Glory Glowinski)](./characters/mandy-glowinski.md) |
 | [Paul Sun-Hyung Lee](https://en.wikipedia.org/wiki/Paul_Sun-Hyung_Lee) | [Michael Han](./characters/michael-han.md) |
-| [Deric Augustine](https://en.wikipedia.org/wiki/Deric_Augustine) | [Neil Langhorne](./characters/neil-langhorne.md) |
+| [Deric Augustine](https://en.wikipedia.org/wiki/Deric_Augustine) | [Torch (Neil Langhorne)](./characters/neil-langhorne.md) |
 | [Cameron Monaghan](https://en.wikipedia.org/wiki/Cameron_Monaghan) | [Oswald Bane](./characters/oswald-bane.md) |
 | [James Scully](https://en.wikipedia.org/wiki/James_Scully_(actor)) | [Post-Mortem (Jonathan Law)](./characters/jonathan-law.md) |
 | [Nikki Roumel](https://en.wikipedia.org/wiki/Nikki_Roumel) | [Resonance (Selina Foley)](./characters/selina-foley.md) |
 | [Neal McDonough](https://en.wikipedia.org/wiki/Neal_McDonough) | [Vincent Lake](./characters/vincent-lake.md) |
-| [Elliot Fletcher](https://en.wikipedia.org/wiki/Elliot_Fletcher) | [Wyatt Locke](./characters/wyatt-locke.md) |
-| [Yusuf Gatewood](https://en.wikipedia.org/wiki/Yusuf_Gatewood) | [Brian Kane](./characters/brian-kane.md) |
+| [Elliot Fletcher](https://en.wikipedia.org/wiki/Elliot_Fletcher) | [Snapshot (Wyatt Locke)](./characters/wyatt-locke.md) <br> [Cavity (Wyatt Locke)](./characters/wyatt-locke-6.md) |
+| [Yusuf Gatewood](https://en.wikipedia.org/wiki/Yusuf_Gatewood) | [Brian Kane](./characters/brian-kane.md) <br> [Eagle (Brian Kane)](./characters/brian-kane-6.md) |
 
 ---
 
