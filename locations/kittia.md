@@ -1,0 +1,5 @@
+**Kittia** is a planet in Alpha Centauri and the closest civilization to Earth.
+
+Vast in raw materials used for spacecraft fuel, Kittia drew interest from many galactic organizations, including the [Illuminati](../org/illuminati.md). When the [Sol Believers](../org/sol-believers.md) passed through, they depleted its resources and turned Kittia into a ticking bomb. After discovering the power held by Earth's Enhanced-Humans, General [Camielle](../characters/camielle.md) set course for Earth.
+
+Kittia detonated early when [Solar](../characters/solar.md) was summoned during *[Sol Quest](../media/sol-quest.md)*, sending refugees fleeing to Earth. Blaming [Nicole Chambers](../characters/nicole-chambers.md) for her home's destruction, Camielle declared war on Earth alongside the Kittain refugees. The conflict ended when [Silas Lang](../characters/silas-lang.md) assassinated Camielle; surviving refugees were later settled on Earth while deceased bodies were repurposed for the [Fifty Project](../org/fifty-project.md).
