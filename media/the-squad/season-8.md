@@ -82,7 +82,7 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
 ### In-Universe Guest Cast
-**Special Guest Stars**
+**Featuring**
 * Ayo Edebiri as [Outsider (Nicole Chambers)](../../characters/nicole-chambers.md)
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
 * Jessica Henwick as [Target (Charlotte Wong)](../../characters/charlotte-wong.md)
