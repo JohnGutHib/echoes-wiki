@@ -1,0 +1,1 @@
+The **Mouse Hole**, formerly known as **Hempstead Spot Mall**, is a former shopping mall located in [Hempstead, New York](https://en.wikipedia.org/wiki/Hempstead,_New_York) that serves as the [Stars and Stripes](../org/stars-and-stripes.md)' base of operations.
