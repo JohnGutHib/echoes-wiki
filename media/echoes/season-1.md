@@ -15,7 +15,7 @@
       Maude Apatow<br>
       Brianna Hildebrand<br>
       Jalen Thomas Brooks<br>
-      Joel Courtney<br>
+      Ryan Potter<br>
       Ash Santos<br>
       Tim Meadows
     </td>
@@ -54,7 +54,7 @@
 * Maude Apatow as [Zenith Jensen](../../characters/zenith-jensen.md)
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
 * Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md)
-* Joel Courtney as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
+* Ryan Potter as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
 * Ash Santos as [Night Knight/Rhapsody (Cat Johnson)](../../characters/cat-johnson.md)
 * **and** Tim Meadows as [Ed Austin](../../characters/ed-austin.md)
 
