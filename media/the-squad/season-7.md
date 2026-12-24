@@ -16,6 +16,8 @@
       Elliot Fletcher<br>
       Nikki Rodriguez<br>
       Izabela Vidovic<br>
+      Jonathan Daviss<br>
+      Joivan Wade<br>
       Elizabeth Henstridge<br>
       Nick Zano<br>
       Ciara Bravo
@@ -55,6 +57,7 @@
 * Elliot Fletcher as [Snapshot (Wyatt Locke)](../../characters/wyatt-locke.md)
 * Nikki Rodriguez as [Glitch (Autumn Young)](../../characters/autumn-young.md)
 * Izabela Vidovic as [Rose Blannissca](../../characters/rose-blannissca.md)
+* Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
 * Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
 * **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md)
 * **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md)
@@ -70,7 +73,6 @@
 * Havana Rose Liu as [Nomad (Zallis-Fron)](../../characters/zallis-fron.md)
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md)
 * Danielle Rose Russell as [Layla Cooper](../../characters/layla-cooper.md)
-* Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
 * Andrew Dismukes as [Chimp Champ](../../characters/chimp-champ.md)
 * Kylee Levien as [Daisy Blannissca](../../characters/daisy-blannissca.md)
 * Sara Boustany as [Joyce Livingston](../../characters/joyce-livingston.md)
