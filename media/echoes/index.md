@@ -143,7 +143,7 @@ Throughout the ten seasons, the series stars [Outsider](../../characters/outside
     </tr>
     <tr>
       <td><a href="../../characters/lucas-jeffords.md">Lucas Jeffords / Sir Noir</a></td>
-      <td>—</td>
+      <td>Jake T. Austin</td>
       <td>"<a href="./season-3.md">Noir</a>" (3.04)</td>
       <td colspan="2" align="center">—</td>
       <td colspan="2" align="center">Recurring</td>
@@ -153,7 +153,7 @@ Throughout the ten seasons, the series stars [Outsider](../../characters/outside
     </tr>
     <tr>
       <td><a href="../../characters/joseph-will.md">Joseph Will / Rubberband</a></td>
-      <td>—</td>
+      <td>Emil Wakim</td>
       <td>"<a href="./season-8.md">It's a Stretch</a>" (8.15)</td>
       <td colspan="7" align="center">—</td>
       <td colspan="2" align="center">Recurring</td>
