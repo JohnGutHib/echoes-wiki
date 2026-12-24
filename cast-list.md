@@ -1,15 +1,99 @@
-# Cast & Actors — *Target*
-
-This page lists all credited actors across *Target* Seasons 1–4, along with the characters they portray and their billing tiers.
+# Cast & Actors
 
 ## Contents
-1. [Main Cast](#main-cast)
-2. [Recurring & Guest Cast](#recurring--guest-cast)
-3. [Duplicates & Billing Notes](#duplicates--billing-notes)
+1. [Echoes](#echoes)
+2. [The Squad](#the-squad)
+3. [Minuteman](#minuteman)
+4. [Target](#target)
 
 ---
 
-## Main Cast
+## [Echoes](./media/echoes/index.md)
+
+This page lists all credited actors across *Echoes* Seasons 1–10, along with the characters they portray.
+
+### Main Cast
+
+| Actor | Character(s) |
+|---|---|
+| [Ayo Edebiri](https://en.wikipedia.org/wiki/Ayo_Edebiri) | [Outsider (Nicole Chambers)](../characters/nicole-chambers.md) |
+| [Maude Apatow](https://en.wikipedia.org/wiki/Maude_Apatow) | [Zenith Jensen](../characters/zenith-jensen.md) |
+| [Brianna Hildebrand](https://en.wikipedia.org/wiki/Brianna_Hildebrand) | [Techno (Jennifer Lawson)](../characters/jennifer-lawson.md) |
+| [Jalen Thomas Brooks](https://en.wikipedia.org/wiki/Jalen_Thomas_Brooks) | [Champion (Leon Chandler)](../characters/leon-chandler.md) |
+| [Ryan Potter](https://en.wikipedia.org/wiki/Ryan_Potter) | [Red Bullet (Iain Starr)](../characters/iain-starr.md) |
+| [Ash Santos](https://en.wikipedia.org/wiki/Ash_Santos) | [Night Knight & Rhapsody (Cat Johnson)](../characters/cat-johnson.md) |
+| [Tim Meadows](https://en.wikipedia.org/wiki/Tim_Meadows) | [Ed Austin](../characters/ed-austin.md) |
+| [Matt Wood](https://en.wikipedia.org/wiki/Matt_Wood) | [Silas Lang](../characters/silas-lang.md) |
+
+---
+
+### Recurring & Guest Cast
+
+| Actor | Character(s) |
+|---|---|
+| [Carmen Moore](https://en.wikipedia.org/wiki/Carmen_Moore) | [Mother Nature](../characters/mother-nature.md) |
+| [Milo Ventimiglia](https://en.wikipedia.org/wiki/Milo_Ventimiglia) | [Lucas Singer](../characters/lucas-singer.md) |
+| [Lisseth Chavez](https://en.wikipedia.org/wiki/Lisseth_Chavez) | [Carina Cruz](../characters/carina-cruz.md) |
+| [Paul Kim](https://en.wikipedia.org/wiki/Paul_Kim_(actor)) | [Doctor Obscure (Harris Crome)](../characters/harris-crome.md) |
+| [Julie Tao](https://en.wikipedia.org/wiki/Julie_Tao) | [Gwen Cameron](../characters/gwen-cameron.md) |
+| [Anthony Ramos](https://en.wikipedia.org/wiki/Anthony_Ramos) | [Jack Johnson / Deadline](../characters/jack-johnson.md) |
+| [Sophie Nélisse](https://en.wikipedia.org/wiki/Sophie_N%C3%A9lisse) | [Knightwatcher (Glory Glowinski)](../characters/mandy-glowinski.md) |
+| [Paul Sun-Hyung Lee](https://en.wikipedia.org/wiki/Paul_Sun-Hyung_Lee) | [Michael Han](../characters/michael-han.md) |
+| [Deric Augustine](https://en.wikipedia.org/wiki/Deric_Augustine) | [Neil Langhorne](../characters/neil-langhorne.md) |
+| [Cameron Monaghan](https://en.wikipedia.org/wiki/Cameron_Monaghan) | [Oswald Bane](../characters/oswald-bane.md) |
+| [James Scully](https://en.wikipedia.org/wiki/James_Scully_(actor)) | [Post-Mortem (Jonathan Law)](../characters/jonathan-law.md) |
+| [Nikki Roumel](https://en.wikipedia.org/wiki/Nikki_Roumel) | [Resonance (Selina Foley)](../characters/selina-foley.md) |
+| [Neal McDonough](https://en.wikipedia.org/wiki/Neal_McDonough) | [Vincent Lake](../characters/vincent-lake.md) |
+| [Elliot Fletcher](https://en.wikipedia.org/wiki/Elliot_Fletcher) | [Wyatt Locke](../characters/wyatt-locke.md) |
+| [Yusuf Gatewood](https://en.wikipedia.org/wiki/Yusuf_Gatewood) | [Brian Kane](../characters/brian-kane.md) |
+
+---
+
+## [The Squad](./media/the-squad/index.md)
+
+This page lists all credited actors across *The Squad* Seasons 1–8, along with the characters they portray.
+
+### Main Cast
+
+| Actor | Character(s) |
+|---|---|
+| [Dum](https://en.wikipedia.org/wiki/Dum) | [Dum](../characters/dum.md) |
+
+---
+
+### Recurring & Guest Cast
+
+| Actor | Character(s) |
+|---|---|
+| [Dum](https://en.wikipedia.org/wiki/Dum) | [Dum](../characters/dum.md) |
+
+---
+
+## [Minuteman](./media/minuteman/index.md)
+
+This page lists all credited actors across *Minuteman* Seasons 1–6, along with the characters they portray.
+
+### Main Cast
+
+| Actor | Character(s) |
+|---|---|
+| [Dum](https://en.wikipedia.org/wiki/Dum) | [Dum](../characters/dum.md) |
+
+---
+
+### Recurring & Guest Cast
+
+| Actor | Character(s) |
+|---|---|
+| [Dum](https://en.wikipedia.org/wiki/Dum) | [Dum](../characters/dum.md) |
+
+---
+
+## [Target](./media/target/index.md)
+
+This page lists all credited actors across *Target* Seasons 1–4, along with the characters they portray.
+
+### Main Cast
 
 | Actor | Character(s) |
 |---|---|
@@ -27,7 +111,7 @@ This page lists all credited actors across *Target* Seasons 1–4, along with th
 
 ---
 
-## Recurring & Guest Cast
+### Recurring & Guest Cast
 
 | Actor | Character(s) |
 |---|---|
