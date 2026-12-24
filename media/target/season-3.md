@@ -78,35 +78,35 @@ Mayor [Oswald Bane](../../characters/oswald-bane.md) crushes Philadelphia underf
 
 ## Episodes
 
-| Number | Title | Villain | Event |
+| $ | Title | Villain(s) | Key Events |
 | :--- | :--- | :--- | :--- |
 | 1 | *Target: You're Welcome* | [Ms. Wells](../../characters/ms-wells.md) | Bombing of Philadelphia |
-| | | The heroes are in hiding, but they aren't laying low. To track down a person of interest from inside the prison, Charlotte realizes she has to ally herself with an enemy. | |
+| |The heroes are in hiding, but they aren't laying low. To track down a person of interest from inside the prison, Charlotte realizes she has to ally herself with an enemy. | |
 | 2 | *Target: East Meets West* | [Target (Sheila Erickson)](../../characters/sheila-erickson.md) | Hope and Heroes Gala |
-| | | Saoirse asks a very important question: "What would Charlotte do?" Bane and Leah double down on the anti-vigilante campaign. Julia gets blinded by vengeance. | |
+| |Saoirse asks a very important question: "What would Charlotte do?" Bane and Leah double down on the anti-vigilante campaign. Julia gets blinded by vengeance. | |
 | 3 | *Target: Cell A53* | — | — |
-| | | Charlotte and Bane reach a mutual understanding. Connor meets with Mendoza and Thompson. | |
+| |Charlotte and Bane reach a mutual understanding. Connor meets with Mendoza and Thompson. | |
 | 4 | *Target: Governor Simpson* | [Target (Sheila Erickson)](../../characters/sheila-erickson.md) | Battle of the Main Capitol Building |
-| | | Newton uses her powerful position to seek help beyond Philadelphia. Now that she has no power, Lucy struggles in the new normal. Horowitz makes a terrible mistake. | |
+| |Newton uses her powerful position to seek help beyond Philadelphia. Now that she has no power, Lucy struggles in the new normal. Horowitz makes a terrible mistake. | |
 | 5 | *Target: No More* | [Salvatore Kim](../../characters/salvatore-kim.md) | Riot at the Philadelphia Industrial Correction Center |
-| | | Charlotte tries to protect O'Toole. Meanwhile, Bane's new interest weakens his control over his staff. | |
+| |Charlotte tries to protect O'Toole. Meanwhile, Bane's new interest weakens his control over his staff. | |
 | 6 | *Target: Ozzy and Charlie* | [Oswald Bane](../../characters/oswald-bane.md) Hallucination | — |
-| | | Shattered physically and spiritually, Charlotte rethinks her purpose and place in Philadelphia. | |
+| |Shattered physically and spiritually, Charlotte rethinks her purpose and place in Philadelphia. | |
 | 7 | *Target: Magic Number* | [Target (Sheila Erickson)](../../characters/sheila-erickson.md) | Battle of Chinatown |
-| | | Saoirse's long-awaited reunion doesn't go as planned. Mendoza and Thompson take on a new client who holds key information on Bane. Connor reminds Charlotte of what the mask means. | |
+| |Saoirse's long-awaited reunion doesn't go as planned. Mendoza and Thompson take on a new client who holds key information on Bane. Connor reminds Charlotte of what the mask means. | |
 | 8 | *Internal Conflict, Part 1* | — | — |
-| | | — | |
+| |— | |
 | 9 | *Target: Natalie Hamilton* | — | — |
-| | | Charlotte and co. try to return to their old world, only to find that nothing will ever be the same. | |
+| |Charlotte and co. try to return to their old world, only to find that nothing will ever be the same. | |
 | 10 | *Target: Number Forty-Seven* | [Fionn Alexopoulos](../../characters/fionn-alexopoulos.md)<br>[Donna Triad](../../org/donna-triad.md)<br>[Milkman](../../characters/milkman.md) | White Glove's Crusade |
-| | | As Trish Addams searches for her one last target, an unexpected force pulls her back to Philadelphia. Meanwhile, Charlotte's post-prison habits worry her family. | |
+| |As Trish Addams searches for her one last target, an unexpected force pulls her back to Philadelphia. Meanwhile, Charlotte's post-prison habits worry her family. | |
 | 11 | *Target: Hi... My Name Is* | — | — |
-| | | Charlotte and Saoirse repeat a conversation they shared years ago. Newton forms a team of her own. | |
+| |Charlotte and Saoirse repeat a conversation they shared years ago. Newton forms a team of her own. | |
 | 12 | *Target: The Greek* | [Salvatore Kim](../../characters/salvatore-kim.md)<br>[Fionn Alexopoulos](../../characters/fionn-alexopoulos.md) | Chase of Dylan Moorhead |
-| | | A newly recovered Charlotte discovers how deep Bane's influence is. Moorhead's conscience kicks in. Mason has seen enough. | |
+| |A newly recovered Charlotte discovers how deep Bane's influence is. Moorhead's conscience kicks in. Mason has seen enough. | |
 | 13 | *Target: Table for Three* | [Salvatore Kim](../../characters/salvatore-kim.md) | Ambush on Mendoza & Thompson |
-| | | All hands on deck. It's time to reclaim the city. | |
+| |All hands on deck. It's time to reclaim the city. | |
 | 14 | *Target: Scapegoat* | [Neil Langhorne](../../characters/neil-langhorne.md) | Attack on [Ken Walkley](../../characters/ken-walkley.md)<br>Murder of Andy O'Hara |
-| | | Bane's staff pick sides as he prepares for his wedding. Charlotte and co. reflect on a recent loss. Connor improvises. | |
+| |Bane's staff pick sides as he prepares for his wedding. Charlotte and co. reflect on a recent loss. Connor improvises. | |
 | 15 | *Target: Thank You* | [Oswald Bane](../../characters/oswald-bane.md)<br>[Leah Cody](../../characters/leah-cody.md) | Duel for Philadelphia |
-| | | In the season finale, Charlotte prepares to cross the line as the threats to Philadelphia become more dangerous than ever. | |
+| |In the season finale, Charlotte prepares to cross the line as the threats to Philadelphia become more dangerous than ever. | |
