@@ -17,6 +17,7 @@
       Nikki Rodriguez<br>
       Jonathan Daviss<br>
       Joivan Wade<br>
+      Alisha Boe<br>
       Elizabeth Henstridge<br>
       Nick Zano<br>
       Ciara Bravo
