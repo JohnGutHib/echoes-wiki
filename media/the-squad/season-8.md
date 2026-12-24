@@ -36,6 +36,7 @@
   </tr>
 </table>
 
+The end is near. And the Custodians are not enough to stop what's coming.
 
 ## Contents
 1. [Cast](#cast)
@@ -76,12 +77,26 @@
 * Sara Boustany as [Joyce Livingston](../../characters/joyce-livingston.md)
 * **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
+**Special Guest Stars**
+* Ayo Edebiri as [Outsider (Nicole Chambers)](../../characters/nicole-chambers.md)
+* Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
+* Jessica Henwick as [Target (Charlotte Wong)](../../characters/charlotte-wong.md)
+* Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md)
+* Kiana Madeira as [Ironclad (Allison Queen)](../../characters/allison-queen.md)
+* Scarlett Estevez as [Star (Grace Gardner)](../../characters/grace-gardner.md)
+* Piper Curda as [Rapier (Saoirse Taylor)](../../characters/saoirse-taylor.md)
+* Hudson Williams as [Connor Givens](../../characters/connor-givens.md)
+* Matt Wood as [Stranger (Silas Lang)](../../characters/silas-lang.md)
+* Jake T. Austin as [Sir Noir (Lucas Jeffords)](../../characters/lucas-jeffords.md)
+* Emil Wakim as [Rubberband (Joseph Will)](../../characters/joseph-will.md)
+* Blu Hunt as [Tinker (Harley Jean-Lewis)](../../characters/harley-jean-lewis.md)
+* **with** Tatiana Maslany as [Lemurian (Charlie Kalloway)](../../characters/charlie-kalloway.md)
+* **with** America Ferrera as [Alessandra Queen](../../characters/alessandra-queen.md)
+* **and** Ming-Na Wen as [Lucy Yeung](../../characters/lucy-yeung.md)
+
 **Co-Starring**
 * as [Max "McFlurry" McFleury](../../characters/max-mcfleury.md)
 * as [Chase Jenkins](../../characters/chase-jenkins.md)
-
-### In-Universe Guest Cast
-**Special Guest Star**
 
 ### Notes
 1. <span id="anote1">Rodriguez, Daviss, Liu and Froseth are only credited for respective episode appearances in Season 8B, while Boe is credited for respective episode appearances throughout the season.</span>
