@@ -42,11 +42,13 @@
   </tr>
   <tr>
     <td><strong>First Appearance</strong></td>
-    <td>"<a href="../media/echoes/season-1.md">Enemy Chatter</a>"</td>
+    <td>"<a href="../media/echoes/season-1.md">Enemy Chatter</a>"</td><br>
+    <td>"<a href="../media/target/season-4.md">Target: October</a>"</td>
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td>"<a href="../media/echoes/season-8.md">Memorabilia</a>"</td>
+    <td>"<a href="../media/echoes/season-8.md">Memorabilia</a>"</td><br>
+    <td>"<a href="../media/target/season-4.md">Target: October</a>"</td>
   </tr>
 </table>
 
