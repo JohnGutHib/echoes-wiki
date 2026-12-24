@@ -81,6 +81,7 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * Sara Boustany as [Joyce Livingston](../../characters/joyce-livingston.md)
 * **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
+### In-Universe Guest Cast
 **Special Guest Stars**
 * Ayo Edebiri as [Outsider (Nicole Chambers)](../../characters/nicole-chambers.md)
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
