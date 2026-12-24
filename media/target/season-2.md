@@ -82,7 +82,7 @@ Bigger problems emerge when Trish Addams is reborn as the White Glove, a vigilan
 
 ## Episodes
 
-| Number | Title | Villain | Event |
+| # | Title | Villain(s) | Key Events |
 | :--- | :--- | :--- | :--- |
 | 1 | *Target: Five Minutes of Madness* | [Jerry Garrick](../../characters/jerry-garrick.md)<br>[Salvatore Kim](../../characters/salvatore-kim.md) | Robbery of Philadelphia Trust Bank<br>Attack on [Jerry Garrick](../../characters/jerry-garrick.md)'s Apartment |
 | | Charlotte gives up the mask. Connor and Horowitz get new starts for their lives. Bane struggles to handle both the legal and illegal obligations as a mayoral candidate. | |
