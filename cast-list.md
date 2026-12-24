@@ -16,14 +16,19 @@ This page lists all credited actors across *Echoes* Seasons 1–10, along with t
 
 | Actor | Character(s) |
 |---|---|
-| [Ayo Edebiri](https://en.wikipedia.org/wiki/Ayo_Edebiri) | [Outsider (Nicole Chambers)](./characters/nicole-chambers.md) |
-| [Maude Apatow](https://en.wikipedia.org/wiki/Maude_Apatow) | [Zenith Jensen](./characters/zenith-jensen.md) |
-| [Brianna Hildebrand](https://en.wikipedia.org/wiki/Brianna_Hildebrand) | [Techno (Jennifer Lawson)](./characters/jennifer-lawson.md) |
-| [Jalen Thomas Brooks](https://en.wikipedia.org/wiki/Jalen_Thomas_Brooks) | [Champion (Leon Chandler)](./characters/leon-chandler.md) |
-| [Ryan Potter](https://en.wikipedia.org/wiki/Ryan_Potter) | [Red Bullet (Iain Starr)](./characters/iain-starr.md) |
-| [Ash Santos](https://en.wikipedia.org/wiki/Ash_Santos) | [Night Knight / Rhapsody (Cat Johnson)](./characters/cat-johnson.md) |
-| [Tim Meadows](https://en.wikipedia.org/wiki/Tim_Meadows) | [Ed Austin](./characters/ed-austin.md) <br> [Keith Palmer](./characters/keith-palmer.md) |
-| [Matt Wood](https://en.wikipedia.org/wiki/Matt_Wood) | [Stranger (Silas Lang)](./characters/silas-lang.md) |
+| [Ayo Edebiri](https://www.imdb.com/name/nm8731249/) | [Outsider (Nicole Chambers)](./characters/nicole-chambers.md) |
+| [Maude Apatow](https://www.imdb.com/name/nm2654829/) | [Zenith Jensen](./characters/zenith-jensen.md) |
+| [Brianna Hildebrand](https://www.imdb.com/name/nm6552202/) | [Techno (Jennifer Lawson)](./characters/jennifer-lawson.md) |
+| [Jalen Thomas Brooks](https://www.imdb.com/name/nm9780469/) | [Champion (Leon Chandler)](./characters/leon-chandler.md) |
+| [Ryan Potter]([https://en.wikipedia.org/wiki/Ryan_Potter](https://www.imdb.com/name/nm3994407/)) | [Red Bullet (Iain Starr)](./characters/iain-starr.md) |
+| [Ash Santos](https://www.imdb.com/name/nm6737315/) | [Night Knight / Rhapsody (Cat Johnson)](./characters/cat-johnson.md) |
+| [Tim Meadows](https://www.imdb.com/name/nm0005218/) | [Ed Austin](./characters/ed-austin.md) <br> [Keith Palmer](./characters/keith-palmer.md) |
+| [Matt Wood](https://www.imdb.com/name/nm5419434/) | [Stranger (Silas Lang)](./characters/silas-lang.md) |
+| [Melissa Benoist](https://www.imdb.com/name/nm2552034/) | [Yvonne Heron](./characters/yvonne-heron.md) |
+| [Sandra Oh](https://www.imdb.com/name/nm0644897/) | [Chyler Ward](./characters/chyler-ward.md) |
+| | [Sir Noir (Lucas Jeffords)](./characters/lucas-jeffords.md) |
+| | [Rubberband (Joseph Will)](./characters/joseph-will.md) |
+| [Blu Hunt](https://www.imdb.com/name/nm7385556/) | [Tinker (Harley Jean-Lewis)](./characters/harley-jean-lewis.md) |
 
 ---
 
@@ -31,21 +36,21 @@ This page lists all credited actors across *Echoes* Seasons 1–10, along with t
 
 | Actor | Character(s) |
 |---|---|
-| [Carmen Moore](https://en.wikipedia.org/wiki/Carmen_Moore) | [Mother Nature](./characters/mother-nature.md) |
-| [Milo Ventimiglia](https://en.wikipedia.org/wiki/Milo_Ventimiglia) | [Lucas Singer](./characters/lucas-singer.md) |
-| [Lisseth Chavez](https://en.wikipedia.org/wiki/Lisseth_Chavez) | [Carina Cruz](./characters/carina-cruz.md) |
-| [Paul Kim](https://en.wikipedia.org/wiki/Paul_Kim_(actor)) | [Doctor Obscure (Harris Crome)](./characters/harris-crome.md) |
-| [Julie Tao](https://en.wikipedia.org/wiki/Julie_Tao) | [Gwen Cameron](./characters/gwen-cameron.md) |
-| [Anthony Ramos](https://en.wikipedia.org/wiki/Anthony_Ramos) | [Deadline (Jack Johnson)](./characters/jack-johnson.md) |
-| [Sophie Nélisse](https://en.wikipedia.org/wiki/Sophie_N%C3%A9lisse) | [Knightwatcher (Glory Glowinski)](./characters/mandy-glowinski.md) |
-| [Paul Sun-Hyung Lee](https://en.wikipedia.org/wiki/Paul_Sun-Hyung_Lee) | [Michael Han](./characters/michael-han.md) |
-| [Deric Augustine](https://en.wikipedia.org/wiki/Deric_Augustine) | [Torch (Neil Langhorne)](./characters/neil-langhorne.md) |
-| [Cameron Monaghan](https://en.wikipedia.org/wiki/Cameron_Monaghan) | [Oswald Bane](./characters/oswald-bane.md) |
-| [James Scully](https://en.wikipedia.org/wiki/James_Scully_(actor)) | [Post-Mortem (Jonathan Law)](./characters/jonathan-law.md) |
-| [Nikki Roumel](https://en.wikipedia.org/wiki/Nikki_Roumel) | [Resonance (Selina Foley)](./characters/selina-foley.md) |
-| [Neal McDonough](https://en.wikipedia.org/wiki/Neal_McDonough) | [Vincent Lake](./characters/vincent-lake.md) |
-| [Elliot Fletcher](https://en.wikipedia.org/wiki/Elliot_Fletcher) | [Snapshot (Wyatt Locke)](./characters/wyatt-locke.md) <br> [Cavity (Wyatt Locke)](./characters/wyatt-locke-6.md) |
-| [Yusuf Gatewood](https://en.wikipedia.org/wiki/Yusuf_Gatewood) | [Brian Kane](./characters/brian-kane.md) <br> [Eagle (Brian Kane)](./characters/brian-kane-6.md) |
+| [Carmen Moore](https://www.imdb.com/name/nm0601003/) | [Mother Nature](./characters/mother-nature.md) |
+| [Milo Ventimiglia](https://www.imdb.com/name/nm0893257/) | [Lucas Singer](./characters/lucas-singer.md) |
+| [Lisseth Chavez](https://www.imdb.com/name/nm4438177/) | [Carina Cruz](./characters/carina-cruz.md) |
+| [Paul Kim](https://www.imdb.com/name/nm7587444/) | [Doctor Obscure (Harris Crome)](./characters/harris-crome.md) |
+| [Julie Tao](https://www.imdb.com/name/nm9276012/) | [Gwen Cameron](./characters/gwen-cameron.md) |
+| [Anthony Ramos](https://www.imdb.com/name/nm6588867/) | [Deadline (Jack Johnson)](./characters/jack-johnson.md) |
+| [Sophie Nélisse](https://www.imdb.com/name/nm4563869/) | [Knightwatcher (Glory Glowinski)](./characters/mandy-glowinski.md) |
+| [Paul Sun-Hyung Lee](https://www.imdb.com/name/nm0498004/) | [Michael Han](./characters/michael-han.md) |
+| [Deric Augustine](https://www.imdb.com/name/nm5674282/) | [Torch (Neil Langhorne)](./characters/neil-langhorne.md) |
+| [Cameron Monaghan](https://www.imdb.com/name/nm1185747/) | [Oswald Bane](./characters/oswald-bane.md) |
+| [James Scully](https://www.imdb.com/name/nm8510480/) | [Post-Mortem (Jonathan Law)](./characters/jonathan-law.md) |
+| [Nikki Roumel](https://www.imdb.com/name/nm5123332/) | [Resonance (Selina Foley)](./characters/selina-foley.md) |
+| [Neal McDonough](https://www.imdb.com/name/nm0568180/) | [Vincent Lake](./characters/vincent-lake.md) |
+| [Elliot Fletcher](https://www.imdb.com/name/nm7893886/) | [Snapshot (Wyatt Locke)](./characters/wyatt-locke.md) <br> [Cavity (Wyatt Locke)](./characters/wyatt-locke-6.md) |
+| [Yusuf Gatewood](https://www.imdb.com/name/nm0309650/) | [Brian Kane](./characters/brian-kane.md) <br> [Eagle (Brian Kane)](./characters/brian-kane-6.md) |
 
 ---
 
@@ -97,17 +102,17 @@ This page lists all credited actors across *Target* Seasons 1–4, along with th
 
 | Actor | Character(s) |
 |---|---|
-| [Jessica Henwick](https://en.wikipedia.org/wiki/Jessica_Henwick) | [Target (Charlotte Wong)](./characters/charlotte-wong.md) |
-| [Cameron Monaghan](https://en.wikipedia.org/wiki/Cameron_Monaghan) | [Oswald Bane](./characters/oswald-bane.md) |
-| [Piper Curda](https://en.wikipedia.org/wiki/Piper_Curda) | [Rapier (Saoirse Taylor)](./characters/saoirse-taylor.md) |
-| [Hudson Williams](https://en.wikipedia.org/wiki/Hudson_Williams) | [Target (Connor Givens)](./characters/connor-givens.md) |
-| [Keana Lyn Bastidas](https://en.wikipedia.org/wiki/Keana_Lyn_Bastidas) | [Hannah Horowitz](./characters/hannah-horowitz.md) |
-| [Russell Wong](https://en.wikipedia.org/wiki/Russell_Wong) | [Simon Wong](./characters/simon-wong.md) |
-| [Jessica Lucas](https://en.wikipedia.org/wiki/Jessica_Lucas) | [Han Newton](./characters/han-newton.md) |
-| [Ming-Na Wen](https://en.wikipedia.org/wiki/Ming-Na_Wen) | [Lucy Yeung](./characters/lucy-yeung.md) |
-| [Taylor Dearden](https://en.wikipedia.org/wiki/Taylor_Dearden) | [White Glove (Trish Addams)](./characters/trish-addams.md) |
-| [Meaghan Rath](https://en.wikipedia.org/wiki/Meaghan_Rath) | [Leah Cody](./characters/leah-cody.md) |
-| [Alexis Bledel](https://en.wikipedia.org/wiki/Alexis_Bledel) | [Sharon Mendoza](./characters/sharon-mendoza.md) |
+| [Jessica Henwick](https://www.imdb.com/name/nm3725055/) | [Target (Charlotte Wong)](./characters/charlotte-wong.md) |
+| [Cameron Monaghan](https://www.imdb.com/name/nm1185747/) | [Oswald Bane](./characters/oswald-bane.md) |
+| [Piper Curda](https://www.imdb.com/name/nm4552582/) | [Rapier (Saoirse Taylor)](./characters/saoirse-taylor.md) |
+| [Hudson Williams](https://www.imdb.com/name/nm12241997/) | [Target (Connor Givens)](./characters/connor-givens.md) |
+| [Keana Lyn Bastidas](https://www.imdb.com/name/nm1341875/) | [Hannah Horowitz](./characters/hannah-horowitz.md) |
+| [Russell Wong](https://www.imdb.com/name/nm0005568/) | [Simon Wong](./characters/simon-wong.md) |
+| [Jessica Lucas](https://www.imdb.com/name/nm1140300/) | [Han Newton](./characters/han-newton.md) |
+| [Ming-Na Wen](https://www.imdb.com/name/nm0001840/) | [Lucy Yeung](./characters/lucy-yeung.md) |
+| [Emily Rudd](https://www.imdb.com/name/nm6185683/) | [White Glove (Trish Addams)](./characters/trish-addams.md) |
+| [Meaghan Rath](https://www.imdb.com/name/nm1012010/) | [Leah Cody](./characters/leah-cody.md) |
+| [Alexis Bledel](https://www.imdb.com/name/nm0088127/) | [Sharon Mendoza](./characters/sharon-mendoza.md) |
 
 ---
 
@@ -115,29 +120,29 @@ This page lists all credited actors across *Target* Seasons 1–4, along with th
 
 | Actor | Character(s) |
 |---|---|
-| [Desmin Borges](https://en.wikipedia.org/wiki/Desmin_Borges) | [Alessandro Alexopoulos](./characters/alessandro-alexopoulos.md) |
-| [Jason Mantzoukas](https://en.wikipedia.org/wiki/Jason_Mantzoukas) | [Dalmatian (Fionn Alexopoulos)](./characters/fionn-alexopoulos.md) |
-| [Lisa Ann Walter](https://en.wikipedia.org/wiki/Lisa_Ann_Walter) | [Ma Bianchi](./characters/matilde-bianchi.md) |
-| [Rosa Salazar](https://en.wikipedia.org/wiki/Rosa_Salazar) | [Target / Outlaw (Sheila Erickson)](./characters/sheila-erickson.md) |
-| [Troy Gentile](https://en.wikipedia.org/wiki/Troy_Gentile) | [Jerry Garrick](./characters/jerry-garrick.md) |
-| [Tiffany Espensen](https://en.wikipedia.org/wiki/Tiffany_Espensen) | [Natalie Hamilton](./characters/natalie-hamilton.md) |
-| [Deric Augustine](https://en.wikipedia.org/wiki/Deric_Augustine) | [Neil Langhorne](./characters/neil-langhorne.md) |
-| [Patrick Ball](https://en.wikipedia.org/wiki/Patrick_Ball_(actor)) | [Andy O'Hara](./characters/andy-o-hara.md) |
-| [Jason O'Mara](https://en.wikipedia.org/wiki/Jason_O%27Mara) | [Donovan O'Toole](./characters/donovan-o-toole.md) |
-| [Giullian Yao Gioiello](https://en.wikipedia.org/wiki/Giullian_Yao_Gioiello) | [Phil Mason](./characters/phil-mason.md) |
-| [Noah Jupe](https://en.wikipedia.org/wiki/Noah_Jupe) | [Steve McLaughlin](./characters/steven-mclaughlin.md) |
-| [Joy Tanner](https://en.wikipedia.org/wiki/Joy_Tanner) | [Marge Moonshower](./characters/marge-moonshower.md) |
-| [Jessie T. Usher](https://en.wikipedia.org/wiki/Jessie_T._Usher) | [Dylan Moorhead](./characters/dylan-moorhead.md) |
-| [Liam James](https://en.wikipedia.org/wiki/Liam_James) | [Brandon Palmer](./characters/brandon-palmer.md) |
-| [LaMonica Garrett](https://en.wikipedia.org/wiki/LaMonica_Garrett) | [Oscar Price](./characters/oscar-price.md) |
-| [Miah Madden](https://en.wikipedia.org/wiki/Miah_Madden) | [June Shanahan](./characters/june-shanahan.md) |
-| [Joy Osmanski](https://en.wikipedia.org/wiki/Joy_Osmanski) | [Eleanor Taylor](./characters/eleanor-taylor.md) |
-| [Arjay Smith](https://en.wikipedia.org/wiki/Arjay_Smith) | [Brian Thompson](./characters/brian-thompson.md) |
-| [Tien Tran](https://en.wikipedia.org/wiki/Tien_Tran) | [Josiah Truong](./characters/josiah-truong.md) |
-| [Echo Kellum](https://en.wikipedia.org/wiki/Echo_Kellum) | [Ken Walkley](./characters/ken-walkley.md) |
-| [Spencer Grammer](https://en.wikipedia.org/wiki/Spencer_Grammer) | [Antonia York](./characters/antonia-york.md) |
-| [Wilson Bethel](https://en.wikipedia.org/wiki/Wilson_Bethel) | [Jonathan York](./characters/jonathan-york.md) |
-| [Ariel Donoghue](https://en.wikipedia.org/wiki/Ariel_Donoghue) | [Julia York / Bluebird](./characters/julia-york.md) |
+| [Desmin Borges](https://www.imdb.com/name/nm3210828/) | [Alessandro Alexopoulos](./characters/alessandro-alexopoulos.md) |
+| [Jason Mantzoukas](https://www.imdb.com/name/nm1727621/) | [Dalmatian (Fionn Alexopoulos)](./characters/fionn-alexopoulos.md) |
+| [Lisa Ann Walter](https://www.imdb.com/name/nm0910076/) | [Ma Bianchi](./characters/matilde-bianchi.md) |
+| [Rosa Salazar](https://www.imdb.com/name/nm4023073/) | [Target / Outlaw (Sheila Erickson)](./characters/sheila-erickson.md) |
+| [Troy Gentile](https://www.imdb.com/name/nm1795630/) | [Jerry Garrick](./characters/jerry-garrick.md) |
+| [Tiffany Espensen](https://www.imdb.com/name/nm2556904/) | [Natalie Hamilton](./characters/natalie-hamilton.md) |
+| [Deric Augustine](https://www.imdb.com/name/nm5674282/) | [Neil Langhorne](./characters/neil-langhorne.md) |
+| [Patrick Ball](https://www.imdb.com/name/nm14505263/) | [Andy O'Hara](./characters/andy-o-hara.md) |
+| [Jason O'Mara](https://www.imdb.com/name/nm0641816/) | [Donovan O'Toole](./characters/donovan-o-toole.md) |
+| [Giullian Yao Gioiello](https://www.imdb.com/name/nm5023953/) | [Phil Mason](./characters/phil-mason.md) |
+| [Noah Jupe](https://www.imdb.com/name/nm7415871/) | [Steve McLaughlin](./characters/steven-mclaughlin.md) |
+| [Joy Tanner](https://www.imdb.com/name/nm0849653/) | [Marge Moonshower](./characters/marge-moonshower.md) |
+| [Jessie T. Usher](https://www.imdb.com/name/nm1900772/) | [Dylan Moorhead](./characters/dylan-moorhead.md) |
+| [Liam James](https://www.imdb.com/name/nm0416699/) | [Brandon Palmer](./characters/brandon-palmer.md) |
+| [LaMonica Garrett](https://www.imdb.com/name/nm1206818/) | [Oscar Price](./characters/oscar-price.md) |
+| [Miah Madden](https://www.imdb.com/name/nm4783752/) | [June Shanahan](./characters/june-shanahan.md) |
+| [Joy Osmanski](https://www.imdb.com/name/nm1930228/) | [Eleanor Taylor](./characters/eleanor-taylor.md) |
+| [Arjay Smith](https://www.imdb.com/name/nm0807351/) | [Brian Thompson](./characters/brian-thompson.md) |
+| [Tien Tran](https://www.imdb.com/name/nm4617351/) | [Josiah Truong](./characters/josiah-truong.md) |
+| [Echo Kellum](https://www.imdb.com/name/nm4523855/) | [Ken Walkley](./characters/ken-walkley.md) |
+| [Spencer Grammer](https://www.imdb.com/name/nm0334561/) | [Antonia York](./characters/antonia-york.md) |
+| [Wilson Bethel](https://www.imdb.com/name/nm1569067/) | [Jonathan York](./characters/jonathan-york.md) |
+| [Ariel Donoghue](https://www.imdb.com/name/nm6319571/) | [Julia York / Bluebird](./characters/julia-york.md) |
 
 ---
 
