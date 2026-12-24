@@ -1,4 +1,4 @@
-# *The Squad* — Season 6
+# *The Squad* — Season 7
 
 <table align="right" width="300" cellspacing="0" cellpadding="6">
   <tr>
@@ -38,7 +38,6 @@
   </tr>
 </table>
 
-With [Legion](../../org/legion.md)'s defeat, the [Custodians of Canonicity](../../org/custodians-of-canonicity.md) become the multiverse's last line of defense. Unbeknownst to them all, a greater [threat](../../characters/chronos.md) has been unleashed—one embedded in history itself.
 
 ## Contents
 1. [Cast](#cast)
