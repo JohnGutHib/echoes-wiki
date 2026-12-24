@@ -2,7 +2,7 @@
 
 <table align="right" width="300" cellspacing="0" cellpadding="6">
   <tr>
-    <th colspan="2" align="center"><em>The Squad</em> — Season 6</th>
+    <th colspan="2" align="center"><em>The Squad</em> — Season 7</th>
   </tr>
   <tr>
     <td><strong>Series</strong></td>
@@ -11,7 +11,6 @@
   <tr>
     <td><strong>Cast</strong></td>
     <td>
-      Anthony Ramos<br>
       Ryan Potter<br>
       David Castañeda<br>
       Elliot Fletcher<br>
@@ -51,7 +50,6 @@
 
 ### Main Cast
 **Starring**
-* Anthony Ramos as [Deadline (Jack Johnson)](../../characters/jack-johnson.md)
 * Ryan Potter as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
 * David Castañeda as [Champion (Marvin Miller)](../../characters/marvin-miller.md)
 * Elliot Fletcher as [Snapshot (Wyatt Locke)](../../characters/wyatt-locke.md)
