@@ -69,7 +69,6 @@ With [Legion](../../org/legion.md)'s defeat, the [Custodians of Canonicity](../.
 
 **Also Starring**
 * Kristine Froseth as [Harbinger (Liv Bjørlo)](../../characters/liv-bjorlo.md) [\*](#anote1)
-* Sara Boustany as [Joyce Livingston](../../characters/joyce-livingston.md)
 
 ### Recurring Cast
 **Guest Starring**
@@ -80,6 +79,7 @@ With [Legion](../../org/legion.md)'s defeat, the [Custodians of Canonicity](../.
 * Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
 * Andrew Dismukes as [Chimp Champ](../../characters/chimp-champ.md)
 * Kylee Levien as [Daisy Blannissca](../../characters/daisy-blannissca.md)
+* Sara Boustany as [Joyce Livingston](../../characters/joyce-livingston.md)
 * **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
 **Co-Starring**
