@@ -12,7 +12,7 @@
     <td><strong>Cast</strong></td>
     <td>
       Anthony Ramos<br>
-      Joel Courtney<br>
+      Ryan Potter<br>
       Antonia Gentry<br>
       Morgan Kohan<br>
       Julie Tao<br>
@@ -50,7 +50,7 @@
 ### Main Cast
 **Starring**
 * Anthony Ramos as [Deadline (Jack Johnson)](../../characters/jack-johnson.md)
-* Joel Courtney as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
+* Ryan Potter as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
 * Antonia Gentry as [Facsimile (Ava Lohail)](../../characters/ava-lohail.md)
 * Morgan Kohan as [Volt Master (Nina Christensen)](../../characters/nina-christensen.md)
 * Julie Tao as [Gwen Cameron](../../characters/gwen-cameron.md)
@@ -67,12 +67,12 @@
 
 ### In-Universe Guest Cast
 **Special Guest Star**
-* Ayo Edebiri as [Nicole Chambers](../../characters/nicole-chambers.md) (S1)
-* Kayla Maisonet as [Cat Johnson](../../characters/cat-johnson.md) (S1)
+* Ayo Edebiri as [Nicole Chambers](../../characters/nicole-chambers.md)
+* Kayla Maisonet as [Cat Johnson](../../characters/cat-johnson.md)
 
 **Guest Starring**
-* Enver Gjokaj as [Minuteman (Karter Addams)](../../characters/karter-addams.md) (S1)
-* Milo Ventimiglia as [Lucas Singer](../../characters/lucas-singer.md) (S1)
+* Enver Gjokaj as [Minuteman (Karter Addams)](../../characters/karter-addams.md)
+* Milo Ventimiglia as [Lucas Singer](../../characters/lucas-singer.md)
 
 ---
 
