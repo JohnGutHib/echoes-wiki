@@ -87,7 +87,7 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
 * Jessica Henwick as [Target (Charlotte Wong)](../../characters/charlotte-wong.md)
 * Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md) / [Champion (D-45)](../../characters/leon-chandler-45.md)
-* Kiana Madeira as [Ironclad (Allison Queen)](../../characters/allison-queen.md) / [Blaze (D-45)](../../characters/allison-queen-45.md)
+* Kiana Madeira as [Ironclad (Allison Queen)](../../characters/allison-queen.md) / [Red Blaze (D-45)](../../characters/allison-queen-45.md)
 * Scarlett Estevez as [Star (Grace Gardner)](../../characters/grace-gardner.md)
 * Piper Curda as [Rapier (Saoirse Taylor)](../../characters/saoirse-taylor.md)
 * Hudson Williams as [Connor Givens](../../characters/connor-givens.md)
