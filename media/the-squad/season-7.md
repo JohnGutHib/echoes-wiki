@@ -106,7 +106,7 @@
 | | A thief steals Da Vinci's notebook from the Custodians. Specs and Hood help fight each other's demons. Meanwhile, Rose get a breakthrough. | | | |
 | 6 | **We've Been Bamboozled** | [Tinker (Harley Jean-Lewis)](../../characters/harley-jean-lewis.md) |  | [Pecado City](../../locations/pecado-city.md) 1997 (D-4) |
 | | When someone tries to sell a Jump Drive in the City of Crime, Autumn goes undercover. Specs musters up her courage to right a wrong. | | | |
-| 7 | **The Mighty Harbinger** | [Hannah the Hunter](../../characters/hannah-the-hunter.md) |  | [Cloverdale, Surrey](https://en.wikipedia.org/wiki/Cloverdale,_Surrey) 2022 (D-4) |
+| 7 | **The Mighty Harbinger** | [Hannah the Hunter](../../characters/hannah-the-hunter.md) |  | [Cloverdale](https://en.wikipedia.org/wiki/Cloverdale,_Surrey) 2022 (D-4) |
 | | Liv returns when a parasite takes control of Cloverdale. | | | |
 | — |  | — | — | — |
 | 8 | **[Martyr, Part 2](../media/martyr.md)** |  |  |  |
