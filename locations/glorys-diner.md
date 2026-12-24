@@ -1,0 +1,1 @@
+**Glory's Diner** is a restaurant located a block from the [68th Precinct](#68th-precinct), owned by the Glowinski family. The [Echoes](../org/echoes.md) were frequent patrons of the diner and used its basement as their temporary base of operations after the Precinct was destroyed.
