@@ -82,7 +82,7 @@ With [Legion](../../org/legion.md)'s defeat, the [Custodians of Canonicity](../.
 * Danielle Rose Russell as [Layla Cooper](../../characters/layla-cooper.md)
 * Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
 * **with** Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
-* **and** Melissa Fumero as the voice of [FRIEND](../../characters/friend.md) / [Trinity](../../concepts/trinity.md)
+* **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
 ### In-Universe Guest Cast
 **Special Guest Star**
