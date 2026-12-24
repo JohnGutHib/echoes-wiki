@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td>"<a href="../media/the-squad/season-7.md">Synchronized</a>"</td>
+    <td></td>
   </tr>
 </table>
 
