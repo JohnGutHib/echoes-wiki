@@ -85,32 +85,32 @@ Bigger problems emerge when Trish Addams is reborn as the White Glove, a vigilan
 | Number | Title | Villain | Event |
 | :--- | :--- | :--- | :--- |
 | 1 | *Target: Five Minutes of Madness* | [Jerry Garrick](../../characters/jerry-garrick.md)<br>[Salvatore Kim](../../characters/salvatore-kim.md) | Robbery of Philadelphia Trust Bank<br>Attack on [Jerry Garrick](../../characters/jerry-garrick.md)'s Apartment |
-| \multicolumn{4}{l}{Charlotte gives up the mask. Connor and Horowitz get new starts for their lives. Bane struggles to handle both the legal and illegal obligations as a mayoral candidate.} |
+| | Charlotte gives up the mask. Connor and Horowitz get new starts for their lives. Bane struggles to handle both the legal and illegal obligations as a mayoral candidate. | |
 | 2 | *Target: .50 Caliber* | [White Glove](../../characters/trish-addams.md) | Attack on the [4th Precinct](../../locations/4th-precinct.md) |
-| \multicolumn{4}{l}{Charlotte fights to protect her new client from both the law and Philadelphia's newest vigilante. Newton discovers players on the move. Trish asks Horowitz for help.} |
+| | Charlotte fights to protect her new client from both the law and Philadelphia's newest vigilante. Newton discovers players on the move. Trish asks Horowitz for help. | |
 | 3 | *Target: Bluebird* | [White Glove](../../characters/trish-addams.md)<br>[Bluebird (Julia York)](../../characters/julia-york.md) | Ambush on the White Glove |
-| \multicolumn{4}{l}{A familiar face returns to Philadelphia and turns Charlotte's world upside down. Saoirse asks Charlotte to forget their promise. Bane's "business associates" threaten his campaign.} |
+| | A familiar face returns to Philadelphia and turns Charlotte's world upside down. Saoirse asks Charlotte to forget their promise. Bane's "business associates" threaten his campaign. | |
 | 4 | *Target: Boo* | [White Glove](../../characters/trish-addams.md)<br>[Alessandro Alexopoulos](../../characters/alessandro-alexopoulos.md) | Escape from the [Philadelphia Navy Yard](../../locations/philadelphia-navy-yard.md)<br>Murder of [Jerry Garrick](../../characters/jerry-garrick.md) |
-| \multicolumn{4}{l}{Trapped face-to-face with the White Glove, Target wrestles with the morality of vigilante justice. Meanwhile, Lucy orders a raid on the Letterman Mob.} |
+| | Trapped face-to-face with the White Glove, Target wrestles with the morality of vigilante justice. Meanwhile, Lucy orders a raid on the Letterman Mob. | |
 | 5 | *Target: Twister* | [Alessandro Alexopoulos](../../characters/alessandro-alexopoulos.md) | Rescue of Saoirse Taylor |
-| \multicolumn{4}{l}{Charlotte uncovers shocking facts about the White Glove. Saoirse faces the consequences of Lucy's actions. Connor's emotions begin to affect his powers.} |
+| | Charlotte uncovers shocking facts about the White Glove. Saoirse faces the consequences of Lucy's actions. Connor's emotions begin to affect his powers. | |
 | 6 | *Target: Duel for Two* | [White Glove](../../characters/trish-addams.md) | Attack on [Papadopoulos Greek Restaurant](../../locations/papadopoulos-greek-restaurant.md) |
-| \multicolumn{4}{l}{When a trigger-happy vigilante terrorizes the streets of Philadelphia, the city needs a savior. Bane asks Moorhead for an important piece in his puzzle.} |
+| | When a trigger-happy vigilante terrorizes the streets of Philadelphia, the city needs a savior. Bane asks Moorhead for an important piece in his puzzle. | |
 | 7 | *Target: Mayor [BLANK]* | [Alessandro Alexopoulos](../../characters/alessandro-alexopoulos.md)<br>[Ma Bianchi](../../characters/matilde-bianchi.md)<br>[Donovan O'Toole](../../characters/donovan-o-toole.md)<br>[Oscar Price](../../characters/oscar-price.md)<br>[Josiah Truong](../../characters/josiah-truong.md) | Battle of [City Hall](https://en.wikipedia.org/wiki/Philadelphia_City_Hall) |
-| \multicolumn{4}{l}{On Election Night, tensions rise as all the players in Philadelphia make their final move.} |
+| | On Election Night, tensions rise as all the players in Philadelphia make their final move. | |
 | 8 | *Sol Quest, Part 2* | — | — |
-| \multicolumn{4}{l}{—} |
+| | — | |
 | 9 | *Target: Let Justice Be Served* | — | *The People v. Trish Addams* |
-| \multicolumn{4}{l}{Mendoza and Thompson question the future of their firm as Charlotte takes on a shocking client. In his first order of business, Bane tightens his grip on the city. Meanwhile, Connor faces the pain of withdrawal and seeks help from the wrong places.} |
+| | Mendoza and Thompson question the future of their firm as Charlotte takes on a shocking client. In his first order of business, Bane tightens his grip on the city. Meanwhile, Connor faces the pain of withdrawal and seeks help from the wrong places. | |
 | 10 | *Target: Though the Heavens Fall* | — | *The People v. Trish Addams* |
-| \multicolumn{4}{l}{When the scales begin to tip towards the White Glove, Newton reflects on her role as the District Attorney. Horowitz takes the stand.} |
+| | When the scales begin to tip towards the White Glove, Newton reflects on her role as the District Attorney. Horowitz takes the stand. | |
 | 11 | *Target: Doctor's Note* | [Connor Givens](../../characters/connor-givens.md) | Skirmish at [Daffodil Gardens](../../locations/daffodil-gardens.md) |
-| \multicolumn{4}{l}{There are two roads in front of Connor Givens. Bane strengthens his control after the trial.} |
+| | There are two roads in front of Connor Givens. Bane strengthens his control after the trial. | |
 | 12 | *Target: Bingo* | [Officer Salvatore Kim](../../characters/salvatore-kim.md) | Escape from St. Nicholas Hospital |
-| \multicolumn{4}{l}{Target is in hiding, but she is not done fighting, and she is not alone. In light of recent events, Lucy and Simon rekindle their romance.} |
+| | Target is in hiding, but she is not done fighting, and she is not alone. In light of recent events, Lucy and Simon rekindle their romance. | |
 | 13 | *Target: Known Associates* | [Officer Salvatore Kim](../../characters/salvatore-kim.md) | Arrest of Target's Known Associates |
-| \multicolumn{4}{l}{The Threat Containment Unit continues its search on all known associates of Target. While Charlotte has no control over what comes next, Bane's need for control begins to worry his staff.} |
+| | The Threat Containment Unit continues its search on all known associates of Target. While Charlotte has no control over what comes next, Bane's need for control begins to worry his staff. | |
 | 14 | *Target: Unpunished* | [Officer Salvatore Kim](../../characters/salvatore-kim.md) | Liberation of Threat Containment Unit Detainees |
-| \multicolumn{4}{l}{Connor prepares himself for a long and weary fight ahead. Charlotte's dual identity puts her in a tough position in prison.} |
+| | Connor prepares himself for a long and weary fight ahead. Charlotte's dual identity puts her in a tough position in prison. | |
 | 15 | *Target: Seven Minutes in Heaven* | [White Glove](../../characters/trish-addams.md) | Duel of [Holmesburg Prison](https://en.wikipedia.org/wiki/Holmesburg_Prison)<br>Assault on [Mike Collins](../../characters/michael-collins.md) |
-| \multicolumn{4}{l}{Charlotte Wong and Oswald Bane's darker halves fight to be unleashed.} |
+| | Charlotte Wong and Oswald Bane's darker halves fight to be unleashed. | |
