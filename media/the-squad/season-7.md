@@ -127,4 +127,4 @@
 | 15 | **Sisterhood of the Time-Traveling Pants** | [Jasmine Blannissca](../../characters/jasmine-blannissca.md) <br> [Rose Blannissca](../../characters/rose-blannissca.md) |  | [Ether](../../locations/ether.md) 1967 (D-0) |
 | | Jasmine removes the façade and reveals an ugly truth. All dots are starting to connect. | | | |
 | 16 | **Whoosh** | [Jasmine Blannissca](../../characters/jasmine-blannissca.md) <br> [Rose Blannissca](../../characters/rose-blannissca.md) |  | [Ether](../../locations/ether.md) 1967 (D-0) |
-| | Skip and Wyatt get all hands on deck to save Specs from her family. | | | |
+| | The Custodians reminds Rose who her true family is. | | | |
