@@ -68,7 +68,7 @@ On the heels of their encounter with the [Robotmen](../../org/robotmen.md), thei
 * David Castañeda as [Champion (Marvin Miller)](../../characters/marvin-miller.md) / [Marvin Miller (D-777)](../../characters/marvin-miller-777.md)
 * Havana Rose Liu as [Zallis-Fron](../../characters/zallis-fron.md)
 * Elliot Fletcher as [Snapshot (Wyatt Locke)](../../characters/wyatt-locke.md) / [Cavity (Wyatt Locke)](../../characters/wyatt-locke-6.md) / [Snapshot (D-777)](../../characters/wyatt-locke-777.md)
-* **and** Melissa Fumero as the voice of [FRIEND](../../characters/friend.md) / [Trinity](../../concepts/trinity.md)
+* **and** Melissa Fumero as the voice of [Trinity](../../concepts/trinity.md)
 
 ### In-Universe Guest Cast
 **Special Guest Stars**
