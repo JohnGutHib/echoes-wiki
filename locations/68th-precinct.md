@@ -1,0 +1,5 @@
+The **68th Precinct** is an abandoned [NYPD](https://en.wikipedia.org/wiki/New_York_City_Police_Department) precinct located in [Sunset Park](https://en.wikipedia.org/wiki/Sunset_Park,_Brooklyn), [New York City](https://en.wikipedia.org/wiki/New_York_City).
+
+When the [Echoes](../org/echoes.md) formed, they renovated the interior of the condemned precinct and used the building as their base of operations. It was later legally acquired by the [Department of Defense](https://en.wikipedia.org/wiki/United_States_Department_of_Defense) in the Echoes' absence and monitored by DOD operatives. The Precinct was destroyed during the reopening of the New York Rift and the subsequent battle between [Lazarus](../characters/lazarus.md) and [Outsider](../characters/outsider.md).
+
+In 2024, [Alessandra Queen](../characters/alessandra-queen.md) secretly purchased the Precinct and refurbished it into the **Austin Building**, honoring [Ed Austin](../characters/ed-austin.md)'s sacrifice and allowing the Echoes to return home after five years.
