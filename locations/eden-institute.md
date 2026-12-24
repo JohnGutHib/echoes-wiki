@@ -1,0 +1,1 @@
+The **Eden Institute** is a private research institute owned by Enhanced-Human Dr. [Vincent Lake](../characters/vincent-lake.md), who hoped to use it to alleviate public views on Enhanced-Humans that had become commonplace since the 1970s.
