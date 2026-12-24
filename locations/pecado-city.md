@@ -1,0 +1,1 @@
+**Pecado City** is an Asian city notorious for its high crime rate and status as a haven for criminals across the planet. It was the location where [Gwen Cameron](../characters/gwen-cameron.md) was murdered.
