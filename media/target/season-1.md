@@ -75,28 +75,28 @@
 | Number | Title | Villain | Event |
 | :--- | :--- | :--- | :--- |
 | 1 | *Target: Charlotte Wong* | [Donna Triad](../../org/donna-triad.md)<br>[Leah Cody](../../characters/leah-cody.md) | Attack on Donna Triad<br>Kidnapping of Connor Givens |
-| \multicolumn{4}{l}{Charlotte Wong's two lives clash when people begin disappearing off the streets of Philadelphia.} |
+| | Charlotte Wong's two lives clash when people begin disappearing off the streets of Philadelphia. | | |
 | 2 | *Target: Connor Givens* | [Neil Langhorne](../../characters/neil-langhorne.md) | Rescue of Connor Givens |
-| \multicolumn{4}{l}{Charlotte makes a fatal mistake while tracking down a victim and finds an unlikely ally.} |
+| | Charlotte makes a fatal mistake while tracking down a victim and finds an unlikely ally. | | |
 | 3 | *Target: Neil Langhorne* | [Neil Langhorne](../../characters/neil-langhorne.md) | Kidnapping of Neil Langhorne |
-| \multicolumn{4}{l}{Despite Charlotte's objections, Connor gets involved in the hunt for the Lady in the White Suit. The DA's office finds traces of a rising kingpin that may tie into the Horowitz case.} |
+| | Despite Charlotte's objections, Connor gets involved in the hunt for the Lady in the White Suit. The DA's office finds traces of a rising kingpin that may tie into the Horowitz case. | | |
 | 4 | *Target: Family* | [Dopey](../../characters/dylan-moorhead.md) | — |
-| \multicolumn{4}{l}{Charlotte returns home with a difficult conversation with her parents and best friend. Connor's deposition is interrupted by a powerful figure.} |
+| | Charlotte returns home with a difficult conversation with her parents and best friend. Connor's deposition is interrupted by a powerful figure. | | |
 | 5 | *Target: N-GL* | [Neil Langhorne](../../characters/neil-langhorne.md) | Attack on Jonathan York |
-| \multicolumn{4}{l}{Knowing their next target, Charlotte races to save a family from N-GL. Meanwhile, Saoirse returns to N-GL with a target on her back. Lucy pays Newton a visit.} |
+| | Knowing their next target, Charlotte races to save a family from N-GL. Meanwhile, Saoirse returns to N-GL with a target on her back. Lucy pays Newton a visit. | | |
 | 6 | *Target: The Lady in the White Suit* | [Leah Cody](../../characters/leah-cody.md) | Battle of the [Uptown Theater](https://en.wikipedia.org/wiki/Uptown_Theater_(Philadelphia)) |
-| \multicolumn{4}{l}{Using the Yorks as bait, Charlotte draws N-GL into a trap, only to have a certain someone ruin her plans. Horowitz begins to give up on her case.} |
+| | Using the Yorks as bait, Charlotte draws N-GL into a trap, only to have a certain someone ruin her plans. Horowitz begins to give up on her case. | | |
 | 7 | *Target: The Other Side* | [Leah Cody](../../characters/leah-cody.md)<br>[Oswald Bane](../../characters/oswald-bane.md) | Arrest of Leah Cody |
-| \multicolumn{4}{l}{Just when Charlotte has the Lady in the White Suit right where she wants her, Lucy's involvement complicates the situation.} |
+| | Just when Charlotte has the Lady in the White Suit right where she wants her, Lucy's involvement complicates the situation. | | |
 | 8 | *Target: Middleman* | [Oswald Bane](../../characters/oswald-bane.md) | *The People v. Leah Cody* |
-| \multicolumn{4}{l}{*The People v. Leah Cody*. Bane has to make a decision: power or love.} |
+| | *The People v. Leah Cody*. Bane has to make a decision: power or love. | | |
 | 9 | *Target: Average Joe* | [Oswald Bane](../../characters/oswald-bane.md) | — |
-| \multicolumn{4}{l}{While Charlotte, Saoirse, and Horowitz's mission becomes clearer, Bane's world spins further out of control in his battle for Philadelphia. Connor gets sidelined.} |
+| | While Charlotte, Saoirse, and Horowitz's mission becomes clearer, Bane's world spins further out of control in his battle for Philadelphia. Connor gets sidelined. | | |
 | 10 | *Target: Long Time Ago* | [Ms. Wells](../../characters/ms-wells.md)<br>[Dylan Moorhead](../../characters/dylan-moorhead.md) | Duel on Pier 10 |
-| \multicolumn{4}{l}{An important figure from Target's past returns seeking her help in stopping a new enemy with ties to Bane's own past. Connor follows Dopey and makes a shocking discovery.} |
+| | An important figure from Target's past returns seeking her help in stopping a new enemy with ties to Bane's own past. Connor follows Dopey and makes a shocking discovery. | | |
 | 11 | *Target: Ducasse Tower* | [Philadelphia Police Department](https://en.wikipedia.org/wiki/Philadelphia_Police_Department) | Bombing of Ducasse Tower |
-| \multicolumn{4}{l}{Charlotte finds herself trapped, both literally and metaphorically. Meanwhile, an idea begins to manifest in Bane's head. Connor brings his findings to the DA's office.} |
+| | Charlotte finds herself trapped, both literally and metaphorically. Meanwhile, an idea begins to manifest in Bane's head. Connor brings his findings to the DA's office. | | |
 | 12 | *Target: Upstairs/Downstairs* | [Trish Addams](../../characters/trish-addams.md) | Murder of [Jonathan York](../../characters/jonathan-york.md) |
-| \multicolumn{4}{l}{Charlotte and Saoirse's relationship is put to the ultimate test while Bane takes a step closer to his goal. Connor sends Bane a threat.} |
+| | Charlotte and Saoirse's relationship is put to the ultimate test while Bane takes a step closer to his goal. Connor sends Bane a threat. | | |
 | 13 | *Target: I Approve This Message* | [Oswald Bane](../../characters/oswald-bane.md)<br>[Leah Cody](../../characters/leah-cody.md)<br>[Trish Addams](../../characters/trish-addams.md) | Infiltration into [NextGen Laboratories](../../org/nextgen-laboratories.md) |
-| \multicolumn{4}{l}{Battered and torn, Target sends a message to Bane. Connor falls off the deep end.} |
+| | Battered and torn, Target sends a message to Bane. Connor falls off the deep end. | | |
