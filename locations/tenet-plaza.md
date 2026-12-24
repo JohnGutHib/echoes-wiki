@@ -1,0 +1,1 @@
+**30 Hudson Yards**, better known as **Tenet Plaza**, is the [New York City](https://en.wikipedia.org/wiki/New_York_City) office of [Tenet Ltd.](../org/tenet-ltd.md) and the base of operations of the [Championship](../org/championship.md).
