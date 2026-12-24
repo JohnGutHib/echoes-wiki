@@ -98,6 +98,7 @@
 | | *Zenith faces an Enhanced-Human with the ability to control probability. Nicole gets a breakthrough in her conspiracy investigation. Leon deals with the repercussions of the team's return to vigilantism.* | | |
 | 9 | *Honored Guests* | [Gwen Cameron](../../characters/gwen-cameron.md), [Lucas Singer](../../characters/lucas-singer.md) | Skirmish at LS Enterprises |
 | | *The Echoes go undercover at the LS Enterprises Christmas party. Jack helps Starr take down an assassin and gets the chance to learn from each other.* | | |
+| — |  | — | — |
 | 10 | *Enemy Chatter* | [Madcap (Joshua Gamble)](../../characters/joshua-gamble.md) | Battle at the Demon Souls Distribution Center |
 | | *Ed shuts down Nicole's investigation after he has been threatened. With no one else to turn to, Nicole asks Jennifer to go with her. Silas confronts the Echoes after discovering their identities.* | | |
 | 11 | *Fish in a Barrel* | [Rhapsody (Cat Johnson)](../../characters/cat-johnson.md) | Siege of the Precinct |
