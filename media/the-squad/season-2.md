@@ -98,7 +98,7 @@ Season 2 continues *The Squad*'s adventures as they traverse the outer reaches o
 | | To learn more about himself, Skip returns to 1970 and talks to the Lady in Red. | | | |
 | 9 | **Wasteland** | [Robotmen](../../org/robotmen.md) | Battle of Charlottesville | [Charlottesville](https://en.wikipedia.org/wiki/Charlottesville,_Virginia) 1992 (D-723) |
 | | The Custodians return to the wasteland dimension and find it infested with androids. | | | |
-| — |  | — | — |
+| — |  | — | — | — |
 | 10 | **Siege of the Block** | [Kirk F. Kosher](../../characters/kirk-f-kosher.md), Robo-Agents | Siege of the Block | [Block](../../locations/block.md), [River of Time](../../locations/river-of-time.md) |
 | | The Custodians return to the Block after their victory. But when FRIEND detects androids in their homebase, Ava and Volt will have to get their friends out of danger without raising any suspicion. | | | |
 | 11 | **Escape from the Block** | [Kirk F. Kosher](../../characters/kirk-f-kosher.md), Robo-Agents | Siege of the Block | [Block](../../locations/block.md), [River of Time](../../locations/river-of-time.md) |
