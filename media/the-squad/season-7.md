@@ -28,11 +28,11 @@
   </tr>
   <tr>
     <td><strong>Previous</strong></td>
-    <td><a href="./season-5.md">Season 5</a></td>
+    <td><a href="./season-6.md">Season 6</a></td>
   </tr>
   <tr>
     <td><strong>Next</strong></td>
-    <td><a href="./season-7.md">Season 7</a></td>
+    <td><a href="./season-8.md">Season 8</a></td>
   </tr>
 </table>
 
