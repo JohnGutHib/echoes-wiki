@@ -83,7 +83,7 @@ Throughout the ten seasons, the series stars [Outsider](../../characters/outside
     </tr>
     <tr>
       <td><a href="../../characters/iain-starr.md">Iain Starr / Red Bullet</a></td>
-      <td>Joel Courtney</td>
+      <td>Ryan Potter</td>
       <td>"<a href="./season-1.md">Pilot</a>" (1.01)</td>
       <td colspan="3" align="center"><strong>Main</strong></td>
       <td colspan="2" align="center">Guest</td>
