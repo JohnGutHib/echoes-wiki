@@ -1,4 +1,4 @@
-<img width="568" height="70" alt="image" src="https://github.com/user-attachments/assets/638b66c7-765d-491c-a64f-ab2f5301abbb" /># *Echoes* — Season 3
+# *Echoes* — Season 3
 
 <table align="right" width="300" cellspacing="0" cellpadding="6">
   <tr>
