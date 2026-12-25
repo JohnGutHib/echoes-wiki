@@ -57,7 +57,7 @@ The end is near. And the Custodians are not enough to stop what's coming.
 * Joivan Wade as [Robin Hood](../../characters/robin-hood.md)
 * Alisha Boe as [Hammer of Ferrux (Kay of Ferrux)](../../characters/kay-of-ferrux.md) [\*](#anote1)
 * **with** Elizabeth Henstridge as [Jasmine Blannissca](../../characters/jasmine-blannissca.md) / [Cassie Rainn](../../characters/cassie-rainn.md) / [Maxine Zyromak](../../characters/maxine-zyromak.md) / [Endless](../../characters/endless.md) / [Mercer Rainn](../../characters/mercer-rainn.md) / [Lady Cassandra](../../characters/lady-cassandra.md)
-* **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md) / [Humanoid (Donnie Skippers)](../../characters/donnie-skippers-45.md) 
+* **and** Nick Zano as [Donald Skippers](../../characters/donald-skippers.md) / [Musketeer (Donnie Skippers)](../../characters/donnie-skippers-45.md) 
 
 **Special Appearance By**
 * Ciara Bravo as [Snowpiercer (Harlow Spector)](../../characters/harlow-spector.md)
