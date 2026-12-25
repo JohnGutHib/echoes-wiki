@@ -118,7 +118,7 @@ The end is near. And the Custodians are not enough to stop what's coming.
 |---|---|---|---|---|
 | 1 | **The Perks of Abusing Time Travel** | [Jasmine Blannissca](../../characters/jasmine-blannissca.md) |  | [Paris](https://en.wikipedia.org/wiki/Paris) 2023 (D-4) |
 | | Autumn and Wyatt help the time-displaced Joan of Arc. Hood tries to play matchmaker. Jasmine discovers something beyond her control. | | | |
-| 2 | **Dragon Slayer** | [Rhys Epstein III](../../characters/rhys-epstein-iii.md) |  | [Timeless Hotel](../../locations/timeless-hotel.md), [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas) 1922 (D-811) |
+| 2 | **Dragon Slayer** | [Rhys Epstein III](../../characters/rhys-epstein-iii.md) |  | [Timeless Hotel](../../locations/timeless-hotel.md), [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1922 (D-811) |
 | | Zallis fights a dragon in the roaring 20s. Specs seeks forgiveness. Carl takes on a mantle as Starr takes a leave of absence and gets an unannounced visit. Marvin and Kay try to tell the team about their recent decision, but no one seems to be listening properly. | | | |
 | 3 | **Livin' in the Future** | [Homo Sapien (Leonard Day)](../../characters/leonard-day.md) |  | [New York City](https://en.wikipedia.org/wiki/New_York_City) 2123 (D-4) |
 | | Carl and Zallis continue with Liv’s field training. When Wyatt's bundle of insecurities puts them at great risk, Specs steps in. | | | |
