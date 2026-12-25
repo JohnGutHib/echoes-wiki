@@ -57,7 +57,7 @@ However, with the arrival of a few new enemies, things are anything but status q
 * Brianna Hildebrand as [Techno (Jennifer Lawson)](../../characters/jennifer-lawson.md)
 * Jalen Thomas Brooks as [Champion (Leon Chandler)](../../characters/leon-chandler.md)
 * Ryan Potter as [Red Bullet (Iain Starr)](../../characters/iain-starr.md)
-* Ash Santos as [Night Knight/Rhapsody (Cat Johnson)](../../characters/cat-johnson.md)
+* Ash Santos as [Night Knight (Cat Johnson)](../../characters/cat-johnson.md)
 * Matt Wood as [Silas Lang](../../characters/silas-lang.md)
 * **and** Tim Meadows as [Ed Austin](../../characters/ed-austin.md)
 
