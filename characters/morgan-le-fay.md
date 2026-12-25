@@ -55,13 +55,10 @@
 ## Contents
 1. [Biography](#biography)
    - [Early Life](#early-life)
-   - [Subheading](#subheading)
-   - [*Series Name*](#series-name)
-     - [Season 1: Arc Title](#season-1-arc-title)
-     - [Season 2: Arc Title](#season-2-arc-title)
+   - [Good vs. Evil](#good-vs-evil)
+   - [The Wicked Witch](#the-wicked-witch)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
-   - [Equipment](#equipment)
 
 ---
 
