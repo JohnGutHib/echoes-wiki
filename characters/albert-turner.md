@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td></td>
+    <td>"<a href="../media/the-squad/season-1.md">Boom</a>"</td>
   </tr>
 </table>
 
