@@ -114,7 +114,7 @@
 | 9 | **[Martyr, Part 7](../media/martyr.md)** |  |  |  |
 | |  | | | |
 | — |  | — | — | — |
-| 10 | **Scoop of the Century** | [Simone the Scientist](../../characters/simone-the-scientist.md) |  | [Chicago](https://en.wikipedia.org/wiki/Chicago) 1978 (D-4) <br> [Temps](../../locations/temps.md) 1967 (D-0) |
+| 10 | **Scoop of the Century** | [Simone the Scientist](../../characters/simone-the-scientist.md) | Attack on Vladimir Shostakov | [Chicago](https://en.wikipedia.org/wiki/Chicago) 1978 (D-4) <br> [Temps](../../locations/temps.md) 1967 (D-0) |
 | | On Valentine's Day, Silas makes a surprise visit. Rose, Starr, Daisy and Hood take a trip through a reality crack. | | | |
 | 11 | **Scar Tissue** | [Simone the Scientist](../../characters/simone-the-scientist.md) |  | [Mars](https://en.wikipedia.org/wiki/Mars) 1978 (D-4) <br> [Temps](../../locations/temps.md) 1967 (D-0) |
 | | As they attempt to escape from a mad scientist, Silas and Specs bond over their trauma and return better people. Rose and Starr takes a breather. | | | |
