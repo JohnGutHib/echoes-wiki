@@ -72,7 +72,7 @@
   </tr>
 </table>
 
-> *"I would rather be a good person than a great king.<br>You already are a good person."*  
+> *"I would rather be a good person than a great king."<br>"You already are a good person."*  
 > — Volt Master and [Ava Lohail](./ava-lohail.md), *[The Magnificent Ten, and a Few More](../media/the-squad/season-5.md)*
 
 **Nina Christensen**, codenamed **Volt Master** and nicknamed **Volt**, is the daughter of [Thor](./thor.md) and the eventual King of Asgard. Though she began her journey as a brilliant electrical engineer, she ultimately embraced her divine heritage to lead the [Council of Deities](../org/council-of-deities.md).
@@ -113,6 +113,6 @@ Her life took a dark turn when she was framed for the murder of a [colleague](./
 * **Legionnaire Uniform**: As a member of the [Human Advancement Legion](../org/human-advancement-legion.md), Christensen wore a blue and silver uniform, which also consists of various holsters for her weapons. This uniform was later logged into evidence during Christensen's arrest.
 * **Shock Blasters**: An invention of her own, Christensen usually wields a dual piston that can discharge a variable voltage and current, ranging from slight discomfort to electrocution.
 * **[Spike](../concepts/spike.md)**: Christensen developed the Spike that taps into the [Robotmen](../org/robotmen.md)'s network and sends a command that would overload their power cells, destroying them at once.
-* **[Ferrux](../locations/ferrux.md) Fabricated Suit**: To express their gratitude, the [Ferrums](../org/ferrux.md) fabricated an advanced suit that incorporates the Shock Blasters into the design, allowing Christensen to draw much more ergonomically.
+* **[Ferrux](../locations/ferrux.md) Fabricated Suit**: To express their gratitude, the [Ferrums](../locations/ferrux.md) fabricated an advanced suit that incorporates the Shock Blasters into the design, allowing Christensen to draw much more ergonomically.
 * **Asgardian Armor**: Upon arriving on [Asgard](../locations/asgard.md), Christensen was given her [father's](./thor.md) armor to fight against [Legion](./legion.md).
 * **[Járngreipr](../concepts/jarngreipr.md), [Megingjörð](../concepts/megingjord.md), [Mjölnir](../concepts/mjolnir.md)**: Christensen acquired the Járngreipr, Thor's iron gloves; and the Megingjörð, Thor's belt of strength, from [Heinrich Himmler](./heinrich-himmler.md) and from the [University of Michigan](https://en.wikipedia.org/wiki/University_of_Michigan) fraternity, Theta Nu. While Mjölnir was destroyed during the [Galactic War](../concepts/galactic-war.md) decades ago, Christensen was able to reforge the weapon on [Svartálfheim](../locations/svartalfheim.md) with the help of [Liv Bjørlo](./liv-bjorlo.md).
