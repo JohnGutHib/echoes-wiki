@@ -41,8 +41,8 @@
   </tr>
 </table>
 
-> *"Check out the power surge.<br>Aye-aye captain."*  
-> — Director [Kosher](./kirk-f-kosher.md) and Jay Clark, *Impossible*
+> *"Check out the power surge."<br>"Aye-aye captain."*  
+> — Director [Kosher](./kirk-f-kosher.md) and Jay Clark, *[Impossible](../media/the-squad/season-1.md)*
 
 **Jay Clark** was an agent of the [Cosmic Anomaly Division](../org/cosmic-anomaly-division.md).
 
@@ -56,5 +56,7 @@
 ## Biography
 
 ### Early Life
+Like her other colleagues, Jay Clark was found at the epicentre of a time anomaly too complex to be corrected. Clark was then recruited by Director [Kirk F. Kosher](./kirk-f-kosher.md) to join the [Cosmic Anomaly Division](../org/cosmic-anomaly-division.md) and soon befriended [Lily Stables](./lily-stables.md).
 
 ### *The Squad*
+Clark and Stables first met the [Custodians of Canonicity](../org/custodians-of-canonicity.md), known as Squad 13 at the time, when they rescued the squad from a zombie-infested universe. Clark was ultimately murdered and replaced by an [android replica](../org/robotmen.md).
