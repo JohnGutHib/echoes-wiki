@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td></td>
+    <td>"<a href="../media/the-squad/season-7.md">A Day in the Life</a>" (simulation)</td>
   </tr>
 </table>
 
@@ -75,7 +75,7 @@ Created as her most advanced android, [Jamie Lynch](./jamie-lynch.md) planted Ko
 ### *The Squad*
 
 #### Season 1: Supervision
-For the next century, he rose through the ranks of the Division and took the role of director after [Victor Griffin](./victor-griffin.md)'s disappearance, gaining full access to Division files and resources. Kosher was ultimately destroyed alongside the rest of the [Block](../locations/block.md) when the [Custodians](../org/custodians-of-canonicity.md) stormed the headquarters.
+For the next century, he rose through the ranks of the Division and took the role of director after the [Time Master](./chronos.md)'s disappearance, gaining full access to Division files and resources. Kosher was ultimately destroyed alongside the rest of the [Block](../locations/block.md) when the [Custodians](../org/custodians-of-canonicity.md) stormed the headquarters.
 
 #### Season 2: World Without Pain
 
