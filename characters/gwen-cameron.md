@@ -61,7 +61,10 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td>"<a href="../media/echoes/season-2.md">What's Past Is Prologue</a>"</td>
+    <td>
+      "<a href="../media/echoes/season-2.md">What's Past Is Prologue</a>"<br>
+      "<a href="../media/the-squad/season-8.md">Back to the Pilot</a>"
+    </td>
   </tr>
 </table>
 
