@@ -28,7 +28,6 @@
     <td><strong>Affiliation</strong></td>
     <td>
       <a href="../org/cosmic-anomaly-division.md">Cosmic Anomaly Division</a> (Unknown–<a href="../media/the-squad/season-2.md">S2</a>)<br>
-      <a href="../org/eden-institute.md">Eden Institute</a> (<a href="../media/the-squad/season-8.md">S8</a>)
     </td>
   </tr>
   <tr>
