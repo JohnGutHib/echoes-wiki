@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td></td>
+    <td>""<br><a href="../media/the-squad/season-8.md">Back to the Pilot</a></td>
   </tr>
 </table>
 
