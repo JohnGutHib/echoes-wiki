@@ -84,5 +84,5 @@ McKenzie was later assigned to monitor [Dimension-4](../locations/dimension-4.md
   * **Flight**: The jetpack on the exo-suit allows McKenzie to levitate in the air and fly at exceptional speeds.
 
 ### Equipment
-* **Division Field Uniform**: In *[Recruitment Run](../media/the-squad/season-6.md)*, McKenzie began wearing a black and blue protective uniform as an agent of the rebuilt [Cosmic Anomaly Division](../org/cosmic-anomaly-division.md).
-* **Bullet Exo-Suit**: In *[The Perks of Abusing Time Travel](../media/the-squad/season-8.md)*, [Iain Starr](./iain-starr.md) decided to take a brief leave of absence back to New York City, and the exo-suit was passed on to McKenzie, who proceeded to wear the suit as the new Red Bullet.
+* **Division Field Uniform**: In *Recruitment Run*, McKenzie began wearing a black and blue protective uniform as an agent of the rebuilt [Cosmic Anomaly Division](../org/cosmic-anomaly-division.md).
+* **Bullet Exo-Suit**: In *The Perks of Abusing Time Travel*, [Iain Starr](./iain-starr.md) decided to take a brief leave of absence back to New York City, and the exo-suit was passed on to McKenzie, who proceeded to wear the suit as the new Red Bullet.
