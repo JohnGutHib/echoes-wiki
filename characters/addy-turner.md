@@ -46,6 +46,9 @@
   </tr>
 </table>
 
+> *"Just because something’s not happening to you, doesn't mean it’s not happening."*  
+> — Addy Turner to [Albert Turner](./albert-turner.md), *[Hedgehog Day](../media/the-squad/season-1.md)*
+
 **Adeline "Addy" Turner** is the younger sister of [Albert Turner](./albert-turner.md).
 
 ## Contents
