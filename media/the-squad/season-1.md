@@ -61,7 +61,7 @@
 **Guest Starring**
 * Kevin Alejandro as [Kirk F. Kosher](../../characters/kirk-f-kosher.md)
 * Jonathan Daviss as [Carl McKenzie](../../characters/carl-mckenzie.md)
-* Taveeta Szymanowicz as [Addy Turner](../../characters/adeline-turner.md)
+* Taveeta Szymanowicz as [Addy Turner](../../characters/addy-turner.md)
 * Ava Allan as [Lily Stables](../../characters/lily-stables.md)
 * Oscar Morgan as [Jay Clark](../../characters/jay-clark.md)
 
@@ -94,7 +94,7 @@
 | | Time travelling aliens try to sabotage the Nuclear Non-Proliferation Pact of 1977. When Jack fails to make a decision, Ava and Volt are kidnapped. In the meantime, Starr and Rainn try to keep the timeline on track. | | | |
 | 7 | **The Light They Need** | [Smokescreen (Alvin Hetcher)](../../characters/smokescreen.md) | Attack on Karter Addams; Capture of Smokescreen | [Seattle](https://en.wikipedia.org/wiki/Seattle) 2016 (D-4) |
 | | Starr meets his childhood hero who's supposed to be dead since the late 1980s. Gwen worries that she's seeing a glimpse of her future. | | | |
-| 8 | **Great Minds Think Alike** | [Addy Turner](../../characters/adeline-turner.md) | Duel of Los Angeles | [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1947 (D-4) |
+| 8 | **Great Minds Think Alike** | [Addy Turner](../../characters/addy-turner.md) | Duel of Los Angeles | [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1947 (D-4) |
 | | Tracing a message to 1947, Volt meets an aspiring inventor and gives her some pointers. Albert runs into someone he once called family. | | | |
 | 9 | **Impossible** | Colonel [Ruth Martin](../../characters/ruth-martin.md) | World War III | [Vancouver](https://en.wikipedia.org/wiki/Vancouver) 2166 (D-4) |
 | | With minimum operational capacity, Rainn brings the squad back to the Block and demands backup. Kosher refuses to put more personnel into a suicide mission, but Carl thinks otherwise. | | | |
@@ -102,7 +102,7 @@
 | | A stowaway lurks on the ship. With Albert being the only one unaffected, he will have to step up and save the team, while keeping a secret from all the rest. | | | |
 | 11 | **Joyride** | [Dragon (Adrian Claude)](../../characters/dragon.md) | Skirmish at the Legion Headquarters; Chase in Osaka | [Copenhagen](https://en.wikipedia.org/wiki/Copenhagen) 2075 (D-3); [Osaka](https://en.wikipedia.org/wiki/Osaka) 1994 (D-811) |
 | | Volt brings the squad back to her cyberpunk universe to hide from Rewind's lieutenants. Jack, Starr and Gwen go on a joyride to run from their responsibilities. | | | |
-| 12 | **The Handbook** | [Rewind](../../characters/albert-turner.md) | Rescue of [Addy Turner](../../characters/adeline-turner.md) | [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1947 (D-4) |
+| 12 | **The Handbook** | [Rewind](../../characters/albert-turner.md) | Rescue of [Addy Turner](../../characters/addy-turner.md) | [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1947 (D-4) |
 | | Albert fights his destiny. Rainn is afraid of breaking the rules of time, but Starr reminds her of the consequences if they fail. | | | |
 | 13 | **Ambush at 5 O'Clock** | [Rewind](../../characters/albert-turner.md) | Ambush on the Custodians | [Honolulu](../../locations/anomaly-island.md) 2017 (D-4) |
 | | When Rewind kills one of their own, Jack defies all orders and ambushes him at his own castle. | | | |
