@@ -41,8 +41,8 @@
   </tr>
 </table>
 
-> *"Clark, what are you doing...<br>Sorry you had to find out this way."*  
-> — Lily Stables and ["Jay Clark"](../org/robotmen.md), *[Sol](../media/the-squad/season-2.md)*
+> *"Clark, what are you doing..."<br>"Sorry you had to find out this way."*  
+> — Lily Stables and [Jay Clark](../org/robotmen.md), *[Sol](../media/the-squad/season-2.md)*
 
 **Lily Stables** was an agent of the [Cosmic Anomaly Division](../org/cosmic-anomaly-division.md).
 
@@ -56,5 +56,7 @@
 ## Biography
 
 ### Early Life
+Like her other colleagues, Lily Stables was found at the epicentre of a time anomaly too complex to be corrected. Stables was then recruited by Director [Kirk F. Kosher](./kirk-f-kosher.md) to join the [Cosmic Anomaly Division](../org/cosmic-anomaly-division.md) and soon befriended [Jay Clark](./jay-clark.md).
 
 ### *The Squad*
+Stables and Clark first met the [Custodians of Canonicity](../org/custodians-of-canonicity.md), known as Squad 13 at the time, when they rescued the squad from a zombie-infested universe. Stables and Clark continued to support the team. However, Stables was ultimately murdered by a [android replica](../org/robotmen.md) of Clark.
