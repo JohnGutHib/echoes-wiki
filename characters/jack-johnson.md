@@ -31,7 +31,7 @@
   <tr>
     <td><strong>Occupation</strong></td>
     <td>
-      <a href="../org/cosmic-anomaly-division.md">Division</a> Operative (<a href="../media/echoes/season-3.md">E3</a>–<a href="../media/the-squad/season-1.md">S1</a>)<br>
+      <a href="../org/cosmic-anomaly-division.md">Division</a> Operative (<a href="../media/echoes/season-3.md">S3</a>–<a href="../media/the-squad/season-1.md">S1</a>)<br>
       <a href="../org/cosmic-anomaly-division.md">Division</a> Commander (<a href="../media/the-squad/season-2.md">S2</a>)<br>
       State Assemblyman (<a href="../media/the-squad/season-3.md">S3</a>)<br>
       <a href="../org/cosmic-anomaly-division.md">Division</a> Chief of Operations (<a href="../media/the-squad/season-5.md">S5</a>–<a href="../media/the-squad/season-6.md">S6</a>)
@@ -41,7 +41,7 @@
     <td><strong>Affiliation</strong></td>
     <td>
       Valentine High School (2000s)<br>
-      <a href="../org/cosmic-anomaly-division.md">Cosmic Anomaly Division</a> (<a href="../media/echoes/season-3.md">E3</a>–<a href="../media/the-squad/season-2.md">S2</a>, <a href="../media/the-squad/season-5.md">S5</a>–<a href="../media/the-squad/season-6.md">S6</a>)<br>
+      <a href="../org/cosmic-anomaly-division.md">Cosmic Anomaly Division</a> (<a href="../media/echoes/season-3.md">S3</a>–<a href="../media/the-squad/season-2.md">S2</a>, <a href="../media/the-squad/season-5.md">S5</a>–<a href="../media/the-squad/season-6.md">S6</a>)<br>
       <a href="https://en.wikipedia.org/wiki/New_York_State_Assembly">New York State Assembly</a> (<a href="../media/the-squad/season-3.md">S3</a>)<br>
       <a href="../org/custodians-of-canonicity.md">Custodians of Canonicity</a> (<a href="../media/the-squad/season-1.md">S1</a>–<a href="../media/the-squad/season-6.md">S6</a>)
     </td>
