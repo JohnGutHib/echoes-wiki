@@ -68,7 +68,7 @@
   </tr>
 </table>
 
-> *"I have lived most my life surrounded by my targets, I will be grateful to die among friends."*  
+> *"I have lived most my life surrounded by enemies, I will be grateful to die among friends."*  
 > — Gwen Cameron to the [Custodians](../org/custodians-of-canonicity.md), *[Ambush at 5 O'Clock](../media/the-squad/season-1.md)*
 
 **Gwendolyn "Gwen" Cameron**, born **Gwendolyn Hai-Ning Woo**, was a former high-level assassin for the [Illuminati](../org/illuminati.md) and a member of the [Custodians of Canonicity](../org/custodians-of-canonicity.md).
@@ -77,8 +77,8 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Betraying the Illuminati](#season-1-betraying-the-illuminati)
+     - [Season 2: Scars](#season-2-scars)
    - [*The Squad*](#the-squad)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
@@ -93,10 +93,10 @@ Born in Taiwan and raised in Beverly Hills, Gwen's life was shattered in 1970 wh
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Betraying the Illuminati
 Her path crossed with the [Echoes](../org/echoes.md) when she was deployed to attack the team during a corporate Christmas party. In her subsequent clashes with the group, the [Red Bullet](./iain-starr.md) and [Jack Johnson](./jack-johnson.md) repeatedly attempted to appeal to her underlying conscience, urging her to turn against [Singer](./lucas-singer.md). During the climactic final battle, when Singer commanded Cameron to execute the Red Bullet, she chose to rebel, crushing her communication earpiece and severing her ties to her handler. Before vanishing into the shadows, Cameron thanked the two heroes for showing her a different path.
 
-#### Season 2: What's Past is Prologue
+#### Season 2: Scars
 In [season 2](../media/echoes/season-2.md), Gwen operated independently as a contract killer for various underground criminal syndicates. However, after witnessing Gwen in a prophetic vision detailing the destruction of Earth, [Starr](./iain-starr.md) tracked her down. He aided her in confronting the psychological scars left behind by her decades of forced service to the [Illuminati](../org/illuminati.md).
 
 Forming a tight-knit trio, Gwen, Starr, and Jack embarked on a mission to locate the [Dehydration Serum](../concepts/dehydration-serum.md)—the weapon that had historically defeated [Mother Nature](./mother-nature.md). Following their victory over Mother Nature, Gwen chose to continue her work as a mercenary, balancing her lethal profession with an ongoing personal journey toward redemption.
