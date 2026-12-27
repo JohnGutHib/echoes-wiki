@@ -31,15 +31,13 @@
   <tr>
     <td><strong>First Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-1.md">Legacy</a>" (unseen in flashback)<br>
-      "<a href="../media/echoes/season-2.md">Mother Nature Punishes</a>"
+      "<a href="../media/echoes/season-1.md">Legacy</a>" (unseen in flashback) / "<a href="../media/echoes/season-2.md">Mother Nature Punishes</a>"
     </td>
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-2.md">What's Past Is Prologue</a>"<br>
-      "<a href="../media/echoes/season-5.md">New York, I Love You</a>" (anomaly)
+      "<a href="../media/echoes/season-2.md">What's Past Is Prologue</a>" / "<a href="../media/echoes/season-5.md">New York, I Love You</a>" (anomaly)
     </td>
   </tr>
 </table>
