@@ -1,6 +1,6 @@
-*For his [Dimension-6](../locations/dimension-6.md) variant, see **[Cavity](./wyatt-locke-6.md)**.*
-
 # Snapshot
+
+*For his [Dimension-6](../locations/dimension-6.md) variant, see **[Cavity](./wyatt-locke-6.md)**.*
 
 <table align="right" width="300" cellspacing="0" cellpadding="6">
   <tr>
