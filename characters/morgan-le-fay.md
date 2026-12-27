@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td><strong>Citizenship</strong></td>
-    <td>[Svartálfheim](../locations/Svartálfheim.md)</td>
+    <td><a href="../locations/Svartálfheim.md">Svartálfheim</a></td>
   </tr>
   <tr>
     <td><strong>Gender</strong></td>
