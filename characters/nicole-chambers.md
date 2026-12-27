@@ -73,8 +73,8 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Answering the Call](#season-1-answering-the-call)
+     - [Season 2: Weight of Responsibilities](#season-2-weight-of-responsibilities)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -88,14 +88,14 @@ When Chambers was 15, she and her family were involved in a devastating car acci
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Answering the Call
 In 2014, Chambers tracked the [Demon Souls](../org/demon-souls.md) to the city docks, successfully gathering photographic evidence of their smuggling operation for the power-enhancing drug [Icarus](../concepts/icarus.md). However, she was spotted and captured by the formidable [Titan](./amadeus-hamilton.md). Though she was quickly rescued by the [Champion](./leon-chandler.md) and [Techno](./jennifer-lawson.md), the ensuing crossfire detonated nearby explosives. The blast vaporized the Icarus shipment, inadvertently granting superhuman abilities to both Chambers and the Titan. Realizing that the now near-invincible Titan would come to silence her, Chambers aligned herself with the [Echoes](../org/echoes.md) to dismantle the Demon Souls.
 
 Despite her newfound, extraordinary abilities, Chambers initially resisted the call to become a traditional superhero. She did, however, agree to train under [Vincent Lake](./vincent-lake.md) to master her powers, during which she helped uncover a massive conspiracy between [LS Enterprises](../org/ls-enterprises.md) and the Demon Souls. Throughout the first half of the season, Chambers wrestled with intense self-doubt, feeling utterly unqualified for heroism. After discovering that [Lucas Singer](./lucas-singer.md) was conspiring with a legion of [ninjas](../org/illuminati.md), she relayed the intel to the team but chose to retreat to safety rather than fight, leaving the Echoes deeply disappointed.
 
 Her turning point came after reflecting on the childhood car accident; determined never to freeze in the face of danger again, Chambers chose to fight. She made a dramatic entrance at the LS Enterprises lobby—crashing through the entrance by throwing a car and sporting a makeshift scarf mask—to officially join the Echoes in battle. Now identified as a major threat by her enemies, Chambers' [friends](./ed-austin.md) and [family](./karlie-chambers.md) became targets. Supported by her teammates, particularly Lawson, Chambers finally overcame her past to embrace her destiny, cementing her status as New York's greatest hero: The Outsider.
 
-#### Season 2: What's Past is Prologue
+#### Season 2: Weight of Responsibilities
 Six months after the battle, the Outsider was thrust into the leadership role of the Echoes. While [Chandler](./leon-chandler.md) and [Lawson](./jennifer-lawson.md) traveled to [Bermuda](../locations/bermuda.md) to seal a newly identified portal, Chambers remained in New York City, where her personal life began to unravel. Struggling with the weight of her responsibilities, she isolated herself from her friends and family outside of the team, focusing all of her attention on the [Soundwaves](../org/soundwaves.md).
 
 Upon the team's reunion, Chandler revealed the true events of their previous conflict with [Mother Nature](./mother-nature.md), as well as a premonition of the future he had seen while in Bermuda. Learning of her own impending death, a distraught Chambers attempted to alter the timeline; however, her interventions inadvertently accelerated the arrival of the prophesied armageddon. Resigned to her fate, Chambers sought out her sister to reconcile. Her [sister](./karlie-chambers.md), who had already deduced Chambers's secret identity, encouraged her to keep fighting, reminding her that she had never been someone to give up. Re-motivated, Chambers donned her suit and confronted Mother Nature head-on, ultimately defeating the entity by dehydrating her.
