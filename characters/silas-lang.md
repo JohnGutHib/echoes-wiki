@@ -65,12 +65,15 @@
   </tr>
   <tr>
     <td><strong>First Appearance</strong></td>
-    <td>"<a href="../media/echoes/season-1.md">Shadow and the Light</a>"</td>
+    <td>
+      "<a href="../media/echoes/season-1.md">Shadow and the Light</a>" <br>
+      "<a href="../media/the-squad/season-3.md">Restoration</a>"
+    </td>
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-10.md">Happy Ending</a>"<br>
+      "<a href="../media/echoes/season-10.md">Happy Ending</a>" <br>
       "<a href="../media/the-squad/season-8.md">Parting Is Such Sweet Sorrow</a>"
     </td>
   </tr>
@@ -85,8 +88,8 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Avenging His Father](#season-1-avenging-his-father)
+     - [Season 2: Lack of Purpose](#season-2-lack-of-purpose)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -100,7 +103,7 @@ Silas Lang was born into immense wealth as the son of [Cathal Lang](./cathal-lan
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Avenging His Father
 Among those frequently exasperated by Lang's antics was [Leon Chandler](./leon-chandler.md), whose secret identity as the Champion was ultimately deduced by Lang during the [Echoes](../org/echoes.md)' infiltration of the company's annual gala. Upon discovering [Lucas Singer](./lucas-singer.md)'s direct involvement in the city's burgeoning criminal conspiracy, Lang chose to align himself with the vigilantes. He actively worked alongside the Echoes to unearth incriminating evidence against his own employer. By organizing a press conference and revealing Singer's plots, Lang successfully avenged his distant, yet deeply loving father.
 
 #### Season 2: What's Past is Prologue
