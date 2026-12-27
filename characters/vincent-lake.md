@@ -39,7 +39,7 @@
       <a href="https://en.wikipedia.org/wiki/Boston_City_Hospital">Boston City Hospital</a> (<a href="../media/minuteman/season-1">1938-1941</a>) <br>
       <a href="https://en.wikipedia.org/wiki/United_States_Army">United States Army</a> (<a href="https://en.wikipedia.org/wiki/World_War_II">1941</a>-<a href="../media/minuteman/season-2">1945</a>) <br>
       <a href="../org/EDGE.md">EDGE</a> (<a href="https://en.wikipedia.org/wiki/World_War_II">1941</a>-<a href="../media/minuteman/season-2">1945</a>; <a href="https://en.wikipedia.org/wiki/Korean_War">1950</a>-<a href="../media/minuteman/season-3">1953</a>) <br>
-      *  <a href="../org/challengers.md">Challengers</a>  (<a href="https://en.wikipedia.org/wiki/World_War_II">1941</a>-<a href="../media/minuteman/season-2">1945</a>; <a href="https://en.wikipedia.org/wiki/Korean_War">1950</a>-<a href="../media/minuteman/season-3">1953</a>)
+      *  <a href="../org/challengers.md">Challengers</a>  (<a href="https://en.wikipedia.org/wiki/World_War_II">1941</a>-<a href="../media/minuteman/season-2">1945</a>; <a href="https://en.wikipedia.org/wiki/Korean_War">1950</a>-<a href="../media/minuteman/season-3">1953</a>) <br>
       <a href="https://en.wikipedia.org/wiki/United_States_Congress">United States Congress</a> (1945-1950; 1953-<a href="../media/minuteman/season-4">1969</a>) <br>
       <a href="../locations/eden-institute.md">Eden Institute</a> (<a href="../media/minuteman/season-5">1973</a>-Present)
     </td>
