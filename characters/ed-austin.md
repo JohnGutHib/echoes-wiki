@@ -70,7 +70,7 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Singer's Quest](#season-1-singer's-quest)
+     - [Season 1: Singer's Quest](#season-1-singers-quest)
      - [Season 2: A Seedling](#season-2-a-seedling)
 
 ---
