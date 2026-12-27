@@ -90,7 +90,7 @@
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
      - [Season 1: Light in the Dark](#season-1-light-in-the-dark)
-     - [Season 2: Fractured Optimism](#season-2-fractured-optimism)
+     - [Season 2: Fear of Loss](#season-2-fear-of-loss)
    - [*The Squad*](#the-squad)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
@@ -112,7 +112,7 @@ In 2014, Lawson and Chandler visited Starr after investigative reporter [Nicole 
 
 Starr's dramatic return to vigilantism thrust both him and his family back into a dangerous spotlight. He soon crossed paths with [Jack Johnson](./jack-johnson.md), a violent vigilante and the brother of Night Knight. Despite their conflicting ideologies, the two intercepted a vial of [Icarus](../concepts/icarus.md) and brought it to [EDGE](../org/edge.md) for analysis, uncovering why the substance was so vital to [Lucas Singer](./lucas-singer.md). During this uneasy alliance, Starr and Johnson found common ground and learned from one another: Starr absorbed Johnson's hard-edged skepticism, while Johnson was reminded of the true, selfless core of heroism. These shared insights ultimately allowed the duo to reach out to [Gwen Cameron](./gwen-cameron.md), convincing her to turn her back on the [Illuminati](../org/illuminati.md) and become the crucial leverage needed to bring the villainous organization down.
 
-#### Season 2: Fractured Optimism
+#### Season 2: Fear of Loss
 Six months later, guilted over the destruction caused by their previous battle, Starr and [Cat](./cat-johnson.md) volunteered to help fellow New Yorkers rebuild the Grand Central area. Amid a sudden rise in [Enhanced-Humans](../concepts/enhanced-human.md), Starr crossed paths with [Volt Master](./nina-christensen.md), a displaced criminal wielding electrical weaponry, and promised to help her find a way back home.
 
 Upon learning of the [Echoes](../org/echoes.md)' impending demise, a disillusioned Starr left New York to track down [Cameron](./gwen-cameron.md), who was featured in [Lawson](./jennifer-lawson.md) and [Chandler](./leon-chandler.md)'s apocalyptic premonition. The encounter caused Starr's unwavering optimism to fracture, prompting him to return to his childhood home to reconnect with his roots. Re-energized by encouraging words from his parents, Starr refused to surrender to fate; he recruited Cameron and [Jack](./jack-johnson.md) to help locate the [Dehydration Serum](../concepts/dehydration-serum.md). Alongside Officer [Locke](./wyatt-locke.md), the group successfully devised a strategy to dehydrate [Mother Nature](./mother-nature.md) and banish her back to the [abyss](../locations/river-of-time.md). During the final confrontation, Starr was partially transformed into one of Mother Nature's Seedlings before being rescued by the Echoes, while Jack tragically sacrificed his life to force the entity into the abyss. Following their costly victory, the team was suddenly enveloped by a mysterious shadow and transported to an unknown location.
