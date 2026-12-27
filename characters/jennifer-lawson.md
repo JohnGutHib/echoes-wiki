@@ -73,7 +73,7 @@
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
      - [Season 1: Common Denominator](#season-1-common-denominator)
-     - [Season 2: Unrequited Feelings](#season-2-unrequited-feelings)
+     - [Season 2: Fear of Love](#season-2-fear-of-love)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -96,7 +96,7 @@ As Chambers struggled with her sudden transformation, Lawson became one of her f
 
 However, the trauma of Saccs' death at Coney Island continued to haunt Lawson. Terrified that history would repeat itself and fearing that she was the common denominator for the tragedies that befell those close to her, Lawson began pushing Chambers away. Recognizing the trauma-induced isolation, Chambers confronted Lawson on her behavior, forcing her to realize that keeping people at a distance wasn't protection, and demanding to be treated as an equal partner rather than a future casualty. Moved by Chambers' resolve, Lawson shattered her defensive walls. Empowered by their renewed friendship, Lawson stood firmly alongside Chambers to take down the [Illuminati](../org/illuminati.md).
 
-#### Season 2: Unrequited Feelings
+#### Season 2: Fear of Love
 Six months later, Lawson and [Chandler](./leon-chandler.md) traveled to [Bermuda](../locations/bermuda.md) after detecting unusual activity mirroring the Siege of Grand Central. There, they allied with Inspector [Carina Cruz](./carina-cruz.md) and the prophet [Darcy Woolridge](./darcy-woolridge.md), who granted them a grim glimpse into a devastating future. Though shaken by fears that history would repeat itself, the duo remained steadfast in their mission to destroy the portal.
 
 Upon returning to New York, Lawson and Chandler initially withheld their findings from the team. However, they were forced to reveal the truth after [Chambers](./nicole-chambers.md) grew suspicious of Lawson's escalating thirst for revenge. When Lawson and Chambers' desperate attempts to alter the timeline failed, they resolved to accept their fate, during which time Lawson developed romantic feelings for Chambers. Though Lawson only confided in Chandler, her feelings were ultimately exposed to Chambers; while unreciprocated, Chambers promised they would remain friends. Suppressing her emotions, Lawson redirected her focus toward stopping [Mother Nature](./mother-nature.md). Following the [Echoes](../org/echoes.md)' victory, the team was suddenly enveloped by a mysterious shadow and transported to an unknown location.
