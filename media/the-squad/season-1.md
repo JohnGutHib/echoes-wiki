@@ -92,7 +92,7 @@
 | | After all hell broke loose, the Division detains the squad and Rainn states her case. | | | |
 | 6 | **Shapeshifting Aliens from the Past** | [Rhys Epstein III](../../characters/rhys-epstein-iii.md), [Vladimir Shostakov](../../characters/vladimir-shostakov.md) | Infiltration of [Capitol Hill](https://en.wikipedia.org/wiki/Capitol_Hill); Escape from [Institute 22](https://en.wikipedia.org/wiki/Institute_22) | [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.) 1977 (D-4) |
 | | Time travelling aliens try to sabotage the Nuclear Non-Proliferation Pact of 1977. When Jack fails to make a decision, Ava and Volt are kidnapped. In the meantime, Starr and Rainn try to keep the timeline on track. | | | |
-| 7 | **The Light They Need** | [Smokescreen (Alvin Hetcher)](../../characters/smokescreen.md) | Attack on Karter Addams; Capture of Smokescreen | [Seattle](https://en.wikipedia.org/wiki/Seattle) 2016 (D-4) |
+| 7 | **The Light They Need** | [Smokescreen (Alvin Hetcher)](../../characters/alvin-hetcher.md) | Attack on Karter Addams; Capture of Smokescreen | [Seattle](https://en.wikipedia.org/wiki/Seattle) 2016 (D-4) |
 | | Starr meets his childhood hero who's supposed to be dead since the late 1980s. Gwen worries that she's seeing a glimpse of her future. | | | |
 | 8 | **Great Minds Think Alike** | [Addy Turner](../../characters/addy-turner.md) | Duel of Los Angeles | [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1947 (D-4) |
 | | Tracing a message to 1947, Volt meets an aspiring inventor and gives her some pointers. Albert runs into someone he once called family. | | | |
