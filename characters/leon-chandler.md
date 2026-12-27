@@ -68,7 +68,7 @@
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
      - [Season 1: Facing the Past](#season-1-facing-the-past)
-     - [Season 2: Heart of the Echoes](#season-2-heart-of-the-echoes)
+     - [Season 2: Fear of History](#season-2-fear-of-history)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -91,7 +91,7 @@ Recognizing the danger Chambers faced, Chandler reassembled the Echoes to protec
 
 Chandler's control began to unravel when he was framed for murder by [Lucas Singer](./lucas-singer.md). In a desperate bid to clear his name, Chandler made the decision to reveal his secret identity as the Champion to Captain [Michael Han](./michael-han.md), earning the lawman's trust and forcing Chandler to confront his deep-seated trauma. Channeling the grief of his lost teammates into newfound motivation, Chandler committed to upholding their original vow, ultimately standing alongside Chambers to dismantle the [Illuminati](../org/illuminati.md).
 
-#### Season 2: Heart of the Echoes
+#### Season 2: Fear of History
 Six months later, Chandler and [Lawson](./jennifer-lawson.md) traveled to [Bermuda](../locations/bermuda.md) after detecting unusual activity mirroring the Siege of Grand Central. There, they allied with Inspector [Carina Cruz](./carina-cruz.md) and the prophet [Darcy Woolridge](./darcy-woolridge.md), who granted them a grim glimpse into a devastating future. Though shaken by fears that history would repeat itself, the duo remained steadfast in their mission to destroy the portal.
 
 Upon returning to New York, Chandler and Lawson initially withheld their findings from the team. However, they were forced to reveal the truth after [Chambers](./nicole-chambers.md) grew suspicious of Lawson's escalating thirst for revenge, costing Chandler her trust. In the days leading up to the battle with [Mother Nature](./mother-nature.md), Chandler focused on keeping [Lang](./silas-lang.md) safe as the new recruit attempted to step up ahead of the Echoes' prophesied demise. Chandler also served as a vital emotional anchor for the team, becoming a confidant to Lawson regarding her unrequited feelings for Chambers, and to [Starr](./iain-starr.md) as he struggled to maintain his trademark optimism. Ultimately, Chandler successfully rallied the fractured faction back together to defeat Mother Nature, earning back Chambers' trust in the process. Following the [Echoes](../org/echoes.md)' victory, the team was suddenly enveloped by a mysterious shadow and transported to an unknown location.
