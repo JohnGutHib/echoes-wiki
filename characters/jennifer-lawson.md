@@ -62,8 +62,8 @@
   </tr>
 </table>
 
-> *"Why do I seek love?*  
-> *Because it's all any of us want."*  
+> *"Why do I seek love?"*  
+> *"Because it's all any of us want."*  
 > — [Forrest Adams](./forrest-adams.md) and Jennifer Lawson, *[Slippery Slope](../media/echoes/season-9.md)*
 
 **Jennifer Lawson** is the technopathic founding member of the [Echoes](../org/echoes.md) known as **Techno**.
@@ -72,8 +72,8 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Common Denominator](#season-1-common-denominator)
+     - [Season 2: Unrequited Feelings](#season-2-unrequited-feelings)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -89,14 +89,14 @@ After uniting to rescue civilians from an exploding hospital, the quintet—alon
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Common Denominator
 In 2014, Lawson and Chandler raided a warehouse harboring illegal firearms. During the chaotic crossfire, Lawson accidentally deployed one of her BIRD drones into a crate containing the volatile drug [Icarus](../concepts/icarus.md). The resulting explosion exposed investigative reporter [Nicole Chambers](./nicole-chambers.md) to the substance, transforming her into an [Enhanced-Human](../concepts/enhanced-human.md).
 
 As Chambers struggled with her sudden transformation, Lawson became one of her few trusted allies, validating her findings and helping her uncover a massive conspiracy between [LS Enterprises](../org/ls-enterprises.md) and the [Demon Souls](../org/demon-souls.md). The two grew incredibly close as Lawson shared her own vulnerabilities, opening up about her past isolation and how her deep bond with Lincoln Saccs had finally given her a sense of acceptance.
 
 However, the trauma of Saccs' death at Coney Island continued to haunt Lawson. Terrified that history would repeat itself and fearing that she was the common denominator for the tragedies that befell those close to her, Lawson began pushing Chambers away. Recognizing the trauma-induced isolation, Chambers confronted Lawson on her behavior, forcing her to realize that keeping people at a distance wasn't protection, and demanding to be treated as an equal partner rather than a future casualty. Moved by Chambers' resolve, Lawson shattered her defensive walls. Empowered by their renewed friendship, Lawson stood firmly alongside Chambers to take down the [Illuminati](../org/illuminati.md).
 
-#### Season 2: What's Past is Prologue
+#### Season 2: Unrequited Feelings
 Six months later, Lawson and [Chandler](./leon-chandler.md) traveled to [Bermuda](../locations/bermuda.md) after detecting unusual activity mirroring the Siege of Grand Central. There, they allied with Inspector [Carina Cruz](./carina-cruz.md) and the prophet [Darcy Woolridge](./darcy-woolridge.md), who granted them a grim glimpse into a devastating future. Though shaken by fears that history would repeat itself, the duo remained steadfast in their mission to destroy the portal.
 
 Upon returning to New York, Lawson and Chandler initially withheld their findings from the team. However, they were forced to reveal the truth after [Chambers](./nicole-chambers.md) grew suspicious of Lawson's escalating thirst for revenge. When Lawson and Chambers' desperate attempts to alter the timeline failed, they resolved to accept their fate, during which time Lawson developed romantic feelings for Chambers. Though Lawson only confided in Chandler, her feelings were ultimately exposed to Chambers; while unreciprocated, Chambers promised they would remain friends. Suppressing her emotions, Lawson redirected her focus toward stopping [Mother Nature](./mother-nature.md). Following the [Echoes](../org/echoes.md)' victory, the team was suddenly enveloped by a mysterious shadow and transported to an unknown location.
