@@ -51,7 +51,7 @@
 </table>
 
 > *"Here's the thing: I'm a criminal and a liar and I hurt people and I rob them. What did you expect me to do? Not be what I am? I saw an opportunity to turn things to my advantage and I did."*  
-> — Resonance to [Volt Master](./nina-christensen.md), *Wires*
+> — Resonance to [Volt Master](./nina-christensen.md), *[Wires](../media/echoes/season-2.md)*
 
 **Selina Foley**, self-nicknamed **Resonance**, is a world-class thief from [New York City](https://en.wikipedia.org/wiki/New_York_City) and one of the [Champion](./leon-chandler.md)'s greatest foes.
 
