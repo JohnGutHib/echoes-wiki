@@ -75,7 +75,7 @@
     <td>
       "<a href="../media/echoes/season-10.md">Happy Ending</a>"<br>
       "<a href="../media/the-squad/season-8.md">Parting Is Such Sweet Sorrow</a>"<br>
-      "<a href="../media/target/season-4.md">Target Acquired</a>"
+      "<a href="../media/target/season-4.md">Target: December</a>"
     </td>
   </tr>
 </table>
