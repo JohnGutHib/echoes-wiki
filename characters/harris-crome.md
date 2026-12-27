@@ -30,7 +30,7 @@
     <td><strong>Affiliation</strong></td>
     <td>
       <a href="https://en.wikipedia.org/wiki/New_York_City_Police_Department">New York City Police Department</a> (Before <a href="../media/echoes/season-1.md">S1</a>–<a href="../media/echoes/season-1.md">S1</a>)<br>
-      &nbsp;&nbsp;• <a href="https://en.wikipedia.org/wiki/New_York_City_Police_Department_Detective_Bureau">NYPD CSU Unit</a> (Before <a href="../media/echoes/season-1.md">S1</a>–<a href="../media/echoes/season-1.md">S1</a>)<br>
+      *  <a href="https://en.wikipedia.org/wiki/New_York_City_Police_Department_Detective_Bureau">NYPD CSU Unit</a> (Before <a href="../media/echoes/season-1.md">S1</a>–<a href="../media/echoes/season-1.md">S1</a>)<br>
       <a href="../org/soundwaves.md">Soundwaves</a> (<a href="../media/echoes/season-2.md">S2</a>)
     </td>
   </tr>
