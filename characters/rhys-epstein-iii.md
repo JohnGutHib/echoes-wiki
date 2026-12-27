@@ -40,7 +40,7 @@
   </tr>
   <tr>
     <td><strong>Status</strong></td>
-    <td>Alive</td>
+    <td>Alive (as of 1922)</td>
   </tr>
   <tr>
     <td><strong>First Appearance</strong></td>
