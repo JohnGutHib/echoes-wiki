@@ -100,7 +100,7 @@
 | | With minimum operational capacity, Rainn brings the squad back to the Block and demands backup. Kosher refuses to put more personnel into a suicide mission, but Carl thinks otherwise. | | | |
 | 10 | **Stowaway** | [Nomad of the Cosmos](../../characters/zallis-fron.md) | Infiltration of the Trinity | [Trinity](../../locations/trinity.md), [River of Time](../../locations/river-of-time.md) |
 | | A stowaway lurks on the ship. With Albert being the only one unaffected, he will have to step up and save the team, while keeping a secret from all the rest. | | | |
-| 11 | **Joyride** | [Dragon (Adrian Claude)](../../characters/dragon.md) | Skirmish at the Legion Headquarters; Chase in Osaka | [Copenhagen](https://en.wikipedia.org/wiki/Copenhagen) 2075 (D-3); [Osaka](https://en.wikipedia.org/wiki/Osaka) 1994 (D-811) |
+| 11 | **Joyride** | [Dragon (Adrian Claude)](../../characters/adrian-claude.md) | Skirmish at the Legion Headquarters; Chase in Osaka | [Copenhagen](https://en.wikipedia.org/wiki/Copenhagen) 2075 (D-3); [Osaka](https://en.wikipedia.org/wiki/Osaka) 1994 (D-811) |
 | | Volt brings the squad back to her cyberpunk universe to hide from Rewind's lieutenants. Jack, Starr and Gwen go on a joyride to run from their responsibilities. | | | |
 | 12 | **The Handbook** | [Rewind](../../characters/albert-turner.md) | Rescue of [Addy Turner](../../characters/addy-turner.md) | [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles) 1947 (D-4) |
 | | Albert fights his destiny. Rainn is afraid of breaking the rules of time, but Starr reminds her of the consequences if they fail. | | | |
