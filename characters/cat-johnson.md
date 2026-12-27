@@ -60,8 +60,7 @@
   <tr>
     <td><strong>First Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-1.md">Pilot</a>" (as Rhapsody)<br>
-      "<a href="../media/echoes/season-1.md">Fish in a Barrel</a>"
+      "<a href="../media/echoes/season-1.md">Pilot</a>" (as Rhapsody) / "<a href="../media/echoes/season-1.md">Fish in a Barrel</a>"
     </td>
   </tr>
   <tr>
