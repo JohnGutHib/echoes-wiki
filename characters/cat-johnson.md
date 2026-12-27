@@ -67,7 +67,7 @@
   <tr>
     <td><strong>Last Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-10.md">Happy Ending</a>"<br>
+      "<a href="../media/echoes/season-9.md">Liberation</a>"<br>
     </td>
   </tr>
 </table>
