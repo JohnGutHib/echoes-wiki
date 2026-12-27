@@ -64,7 +64,7 @@
   <tr>
     <td><strong>Last Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-10.md">Old Souls</a>"
+      "<a href="../media/echoes/season-10.md">Old Souls</a>" <br>
       "<a href="../media/the-squad/season-8.md">Parting Is Such Sweet Sorrow</a>"
     </td>
   </tr>
