@@ -68,8 +68,8 @@
    - [Joining the NYPD](#joining-the-nypd)
    - [Working with the Echoes](#working-with-the-echoes)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Bridge of Two Worlds](#season-1-bridge-of-two-worlds)
+     - [Season 2: Objective Judgement](#season-2-objective-judgement)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Equipment](#equipment)
 
@@ -85,15 +85,15 @@ When the Olympian officially joined the [Echoes](../org/echoes.md), Jensen initi
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Bridge of Two Worlds
 By 2014, Jensen had been promoted to sergeant. She was approached by the [Champion](./leon-chandler.md) and [Techno](./jennifer-lawson.md) following their volatile encounter with the [Demon Souls](../org/demon-souls.md). After the vigilantes brought the threat of [Icarus](../concepts/icarus.md) to her attention, Jensen escalated the matter to her [commanding officer](./michael-han.md).
 
 Serving as the vital bridge between the NYPD and the superhero team, Jensen helped both organizations uncover a deep-seated conspiracy between [LS Enterprises](../org/ls-enterprises.md) and the Demon Souls. During this time, her rigid sense of morality began to blur after witnessing [Madame Chance](./renee-rainer.md), a known criminal, utilizing her powers for the greater good. Upon learning the Champion's true identity, Captain Han, Officer [Locke](./wyatt-locke.md), and Jensen formed an uneasy alliance with the heroes to dismantle the [Illuminati](../org/illuminati.md). Ultimately, Jensen's mediation fostered crucial trust between the factions, helping bring justice back to New York City.
 
-#### Season 2: What's Past is Prologue
+#### Season 2: Objective Judgement
 Six months later, Jensen became the NYPD's lead expert on [Enhanced-Human](../concepts/enhanced-human.md) affairs, working to ease public anxiety regarding the "outbreak." Having shot and killed the sister of [Selina Foley](./selina-foley.md), Jensen became the target of the villainous Resonance and her [Soundwaves](../org/soundwaves.md). During this time, Jensen also recruited [Silas Lang](./silas-lang.md) to work with the [Echoes](../org/echoes.md), having befriended him at a hot dog eating contest and recognizing that he was struggling to find a sense of purpose. After defeating Resonance, Jensen began to see beyond the black and white of morality.
 
-In the dark future witnessed by [Chandler](./leon-chandler.md), Jensen and [Glowinski](./mandy-glowinski.md) were the only two individuals not seen executed by [Mother Nature](./mother-nature.md). This grim premonition fueled Jensen's growing doubts about the team's objective judgment and strategic plan, which were ultimately validated by their defeat. Following the loss, [Johnson](./cat-johnson.md) approached Jensen and Glowinski, extracting a solemn promise from the two survivors to carry on her work after her death. In the victory against Mother Nature, Jensen and the Echoes were surrounded by the mysterious shadow and transported elsewhere.
+In the dark future witnessed by [Chandler](./leon-chandler.md), Jensen and [Glowinski](./mandy-glowinski.md) were the only two individuals not seen executed by [Mother Nature](./mother-nature.md). This grim premonition fueled Jensen's growing doubts about the team's objective judgement and strategic plan, which were ultimately validated by their defeat. Following the loss, [Johnson](./cat-johnson.md) approached Jensen and Glowinski, extracting a solemn promise from the two survivors to carry on her work after her death. In the victory against Mother Nature, Jensen and the Echoes were surrounded by the mysterious shadow and transported elsewhere.
 
 ---
 
