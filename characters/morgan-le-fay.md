@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td><strong>Citizenship</strong></td>
-    <td><a href="../locations/Svartálfheim.md">Svartálfheim</a></td>
+    <td><a href="../locations/svartalfheim.md">Svartálfheim</a></td>
   </tr>
   <tr>
     <td><strong>Gender</strong></td>
@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td><strong>Dimension</strong></td>
-    <td><a href="../locations/Svartálfheim.md">Svartálfheim</a></td>
+    <td><a href="../locations/svartalfheim.md">Svartálfheim</a></td>
   </tr>
   <tr>
     <td><strong>Died</strong></td>
