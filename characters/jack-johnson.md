@@ -72,6 +72,7 @@
   <tr>
     <td><strong>Last Appearance</strong></td>
     <td>
+      "<a href="../media/the-squad/season-8.md">Back to the Pilot</a>"
     </td>
   </tr>
 </table>
@@ -85,8 +86,8 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Hero or Vigilante](#season-1-hero-or-vigilante)
+     - [Season 2: Death is But a Construct](#season-2-death-is-but-a-construct)
      - [Season 3: The Recruits](#season-3-the-recruits)
    - [*The Squad*](#the-squad)
      - [Season 1: Welcome Back, Jack!](#season-1-welcome-back-jack)
@@ -105,10 +106,10 @@ Later on, Cat accidentally put Alejandro to sleep, an incident that revealed her
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Hero or Vigilante
 Johnson's early career as a gunslinger was defined by a harsh clash of ideals with [Iain Starr](./iain-starr.md). Initially branded a terrorist by the NYPD, Johnson cleared the air after revealing to Red Bullet that he was actually conducting an independent investigation into [Oswald Bane](./oswald-bane.md) and his illicit connections with [Lucas Singer](./lucas-singer.md). This revelation led Johnson and Starr to join forces, an alliance that culminated in them confronting and ultimately reforming the [Illuminati](../org/illuminati.md) assassin, [Gwen Cameron](./gwen-cameron.md). Upon discovering that Cat had been liberated from [Swirl](./leah-cody.md)'s mind control, Johnson left New York City to launch a global crusade against crime.
 
-#### Season 2: What's Past is Prologue
+#### Season 2: Death is But a Construct
 Nearly a year later, Johnson had earned the formidable moniker "Deadline"—a testament to his uncanny ability to survive situations where death seemed an absolute certainty. Following a daring rescue by the Red Bullet, Johnson returned to New York City alongside Gwen. Operating as a trio, they hunted for a Dehydration Serum to weaponize against [Mother Nature](./mother-nature.md). In the season's climactic final battle, Johnson made what appeared to be the ultimate sacrifice, detonating an explosive to seal the [Fountain](../locations/fountain.md) and save the world from Mother Nature's wrath.
 
 #### Season 3: The Recruits
