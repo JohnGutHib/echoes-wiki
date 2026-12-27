@@ -39,7 +39,7 @@
     <td><strong>Affiliation</strong></td>
     <td>
       <a href="https://en.wikipedia.org/wiki/New_York_City_Police_Department">New York City Police Department</a> (Before <a href="../media/echoes/season-1.md">E1</a>–<a href="../media/echoes/season-4.md">E4</a>)<br>
-      &nbsp;&nbsp;• <a href="https://en.wikipedia.org/wiki/New_York_City_Police_Department_Detective_Bureau">NYPD CSU Unit</a> (Before <a href="../media/echoes/season-1.md">E1</a>–<a href="../media/echoes/season-4.md">E4</a>)<br>
+      *  <a href="https://en.wikipedia.org/wiki/New_York_City_Police_Department_Detective_Bureau">NYPD CSU Unit</a> (Before <a href="../media/echoes/season-1.md">E1</a>–<a href="../media/echoes/season-4.md">E4</a>)<br>
       <a href="../org/bullet-investigations.md">Bullet Investigations</a> (<a href="../media/the-squad/season-3.md">S3</a>)<br>
       <a href="../org/custodians-of-canonicity.md">Custodians of Canonicity</a> (<a href="../media/the-squad/season-4.md">S4</a>–<a href="../media/the-squad/season-8.md">S8B</a>)<br>
       <a href="../org/cosmic-anomaly-division.md">Cosmic Anomaly Division</a> (<a href="../media/the-squad/season-6.md">S6</a>–<a href="../media/the-squad/season-8.md">S8A</a>)<br>
@@ -63,11 +63,14 @@
   </tr>
   <tr>
     <td><strong>Last Appearance</strong></td>
-    <td>"<a href="../media/the-squad/season-8.md">Parting Is Such Sweet Sorrow</a>"</td>
+    <td>
+      "<a href="../media/echoes/season-10.md">Old Souls</a>"
+      "<a href="../media/the-squad/season-8.md">Parting Is Such Sweet Sorrow</a>"
+    </td>
   </tr>
 </table>
 
-> *"Changing the past doesn't necessarily change the present. You can't risk everything that we have left for a* perhaps."*<br>"Sounds to me like you're scared."<br>"I never said I'm not. Doesn't mean I'm wrong."*  
+> *"Changing the past doesn't necessarily change the present. You can't risk everything that we have left for a perhaps."<br>"Sounds to me like you're scared."<br>"I never said I'm not. Doesn't mean I'm wrong."*  
 > — Wyatt Locke and [Harlow Spector](./harlow-spector.md), *[6 Years, 3 Months, 13 Days](../media/the-squad/season-8.md)*
 
 **Wyatt Benjamin Locke** is a former [New York City Police Department](https://en.wikipedia.org/wiki/New_York_City_Police_Department) CSU officer who secretly worked alongside the vigilante [Red Bullet](./iain-starr.md). Locke later became a member of the [Custodians of Canonicity](../org/custodians-of-canonicity.md) under the codename **Snapshot**.
@@ -76,8 +79,7 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1 and 2: Return of the Echoes](#season-1-and-2-return-of-the-echoes)
      - [Season 4: Flesh and Blood](#season-4-flesh-and-blood)
    - [Gaining Powers](#gaining-powers)
    - [*The Squad*](#the-squad)
@@ -94,10 +96,9 @@ While attending university, Wyatt Locke met [Iain Starr](./iain-starr.md) in a f
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1 and 2: Return of the Echoes
 Following his return to vigilantism, the [Red Bullet](./iain-starr.md) crossed paths with Locke, who was collecting forensic evidence at the [Double](./avery-moore.md) [Tap](./jason-moore.md) crime scene. Locke repeatedly aided the [Echoes](../org/echoes.md) in their [Illuminati](../org/illuminati.md) investigation, which eventually earned him a severe berating from [Captain Han](./michael-han.md) for leaking confidential police data. However, after [Sergeant Jensen](./zenith-jensen.md) successfully convinced Han to focus on the greater threat, the three officers formed a unified alliance with the Echoes within the NYPD, directly leading to [Lucas Singer](./lucas-singer.md)'s ultimate defeat.
 
-#### Season 2: What's Past is Prologue
 Afterwards, Locke provided vital tactical and forensic support to the Echoes during their campaign to dismantle [Resonance](./selina-foley.md). He worked closely on the ground with the Red Bullet, [Deadline](./jack-johnson.md), and [Gwen Cameron](./gwen-cameron.md) to protect the city during [Mother Nature](./mother-nature.md)'s devastating assault on Manhattan.
 
 #### Season 4: Flesh and Blood
