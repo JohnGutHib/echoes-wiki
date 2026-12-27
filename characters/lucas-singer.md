@@ -41,7 +41,7 @@
     <td>
       <a href="../org/illuminati.md">Illuminati</a> (1955–<a href="../media/echoes/season-1.md">S1</a>)<br>
       <a href="../org/ls-enterprises.md">LS Enterprises</a> (2010–<a href="../media/echoes/season-1.md">S1</a>)<br>
-      &nbsp;&nbsp;• <a href="../org/singer-limited.md">Singer Limited</a> (2010–<a href="../media/echoes/season-1.md">S1</a>)
+      *  <a href="../org/singer-limited.md">Singer Limited</a> (2010–<a href="../media/echoes/season-1.md">S1</a>)
     </td>
   </tr>
   <tr>
@@ -86,7 +86,7 @@
    - [Joining the Illuminati](#joining-the-illuminati)
    - [*Echoes*](#echoes)
      - [The Final Piece](#the-final-piece)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
+     - [Season 1: Remnants of the Past](#season-1-remnants-of-the-past)
    - [Legacy](#legacy)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
@@ -111,7 +111,7 @@ In 1970, Singer successfully recovered a vial of the Icarus Serum from an abando
 #### The Final Piece
 Following the defeat of [Mother Nature](./mother-nature.md), the Illuminati discovered traces of Temporalium in the water supply. Their subsequent experiments proved that the latent energy within the [Fountain](../locations/fountain.md) could mutate regular humans into [Enhanced-Humans](../concepts/enhanced-human.md). Seeing this as his ultimate opportunity to resurrect his family, Singer posed as a wealthy investor and launched a hostile takeover of [LS Enterprises](../org/ls-enterprises.md)—the primary municipal contractor tasked with the reconstruction of Coney Island. To secure his operation on the ground, Singer forged an alliance with the [Demon Souls](../org/demon-souls.md) gang, trading a portion of the refined [Icarus](../concepts/icarus.md) drug for their muscle and enforcement.
 
-#### Season 1: Heroes of NYC
+#### Season 1: Remnants of the Past
 In 2014, Singer became the primary target of a joint investigation by the newly reformed [Echoes](../org/echoes.md) and the [Metropolitan People's Tribune](../org/metropolitan-peoples-tribune.md). Operating under the belief that the ends justified any means, Singer confronted the Echoes head-on, consistently staying one step ahead of them throughout [season 1](../media/echoes/season-1.md). However, his momentum halted when publisher [Ed Austin](./ed-austin.md) exposed Singer's dark past on the front page of the news, leading to his swift arrest by the NYPD.
 
 Following a daring rescue operation by the Illuminati, a desperate Singer initiated a siege of Grand Central Station to force his plans through. In the chaotic final battle, Singer attempted to sprint through a temporal portal toward his family, failing to realize they were merely static remnants of history. As [Techno](./jennifer-lawson.md) remotely deactivated the gateway from afar, Singer's frantic sprint led him nowhere but to his own demise.
