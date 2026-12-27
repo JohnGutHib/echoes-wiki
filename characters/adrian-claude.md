@@ -50,7 +50,7 @@
   </tr>
 </table>
 
-> "I always told you, you'll be ready the day you'll knock me down."
+> "I always told you, you'll be ready the day you knock me down."
 >
 > — Adrian Claude to [Nina Christensen](./nina-christensen.md) (*[Joyride](../media/the-squad/season-1.md)*)
 
