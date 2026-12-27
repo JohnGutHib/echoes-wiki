@@ -88,7 +88,7 @@
 | | Nicole tries to save a friend and accidentally stumbles upon a conspiracy. Meanwhile, Zenith and Jennifer investigate Demon Souls. | | |
 | 4 | **Change** | [Jack Johnson](../../characters/jack-johnson.md) | Duel at Oswald Bane's Apartment |
 | | Nicole visits the Echoes' mentor. Starr's lead brings him to a gunslinging vigilante. | | |
-| 5 | **Two Bullets** | [Rhapsody](../../characters/cat-johnson.md), [Double Tap](../../characters/avery-moore.md) ([Jason Moore](../../characters/jason-moore.md)) | Capture of Double Tap |
+| 5 | **Two Bullets** | [Rhapsody](../../characters/cat-johnson.md), [Double](../../characters/avery-moore.md) [Tap](../../characters/jason-moore.md) | Capture of Double Tap |
 | | Starr is surprised to find that the vigilante is more connected than he thought. Meanwhile, Zenith sees potential in Nicole. | | |
 | 6 | **The Song of Death** | [Rhapsody](../../characters/cat-johnson.md) | Ambush on Rhapsody |
 | | The Echoes stake out Rhapsody. Nicole tries to write a story on Icarus, but Ed fears for their safety. | | |
