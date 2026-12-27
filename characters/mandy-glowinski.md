@@ -63,8 +63,8 @@ Agent **Mandy "Glory" Glowinski** is an ex-[CSIS](https://en.wikipedia.org/wiki/
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Return of the Echoes](#season-1-return-of-the-echoes)
+     - [Season 2: A Promise](#season-2-a-promise)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Equipment](#equipment)
 
@@ -75,14 +75,14 @@ Agent **Mandy "Glory" Glowinski** is an ex-[CSIS](https://en.wikipedia.org/wiki/
 ### Early Life
 From the 1990s to the early 2000s, Mandy Glowinski served as a field agent for the [CSIS](https://en.wikipedia.org/wiki/Canadian_Security_Intelligence_Service), frequently working in joint operations alongside the [CIA](https://en.wikipedia.org/wiki/CIA). Following the conclusion of her final intelligence operation, Glowinski sought a less stressful lifestyle, relocating to New York City to open a local diner.
 
-In 2009, Glowinski successfully deduced the secret identities of the [Echoes](../org/echoes.md). Following one of their failed missions, she intervened to rescue the team, even temporarily tying them up to ensure their cooperation. Fortunately, she harbored no malice and instead volunteered her tactical expertise to their cause. Recognizing that their amateurism was the root cause of their tactical failures, the [Champion](./champion.md) agreed to accept Glowinski as the team's field manager, with the team soon frequenting her diner. Following the devastating Battle of Coney Island, Glowinski steadfastly continued her role as the primary field manager for both the Champion and [Techno](./jennifer-lawson.md).
+In 2009, Glowinski successfully deduced the secret identities of the [Echoes](../org/echoes.md). Following one of their failed missions, she intervened to rescue the team, even temporarily tying them up to ensure their cooperation. Fortunately, she harbored no malice and instead volunteered her tactical expertise to their cause. Recognizing that their amateurism was the root cause of their tactical failures, the [Champion](./leon-chandler.md) agreed to accept Glowinski as the team's field manager, with the team soon frequenting her diner. Following the devastating Battle of Coney Island, Glowinski steadfastly continued her role as the primary field manager for both the Champion and [Techno](./jennifer-lawson.md).
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Return of the Echoes
 In 2014, Glowinski provided vital tactical support to the Echoes during their campaign to dismantle the [Illuminati](../org/illuminati.md). During this period, she also became a fierce advocate for [Night Knight](./cat-johnson.md), heavily supporting her rehabilitation and ultimate return to heroism. Through this shared trauma and recovery, Glowinski cemented her status as Night Knight's closest confidante and best friend.
 
-#### Season 2: What's Past is Prologue
+#### Season 2: A Promise
 Six months later, [Post-Mortem](./jonathan-law.md) kidnapped Glowinski and rigged her to a pressure-sensitive explosive in a bid to lure the [Echoes](../org/echoes.md) into a trap. Fortunately, the Echoes intervened in time, executing a successful rescue.
 
 Later, when the Echoes learned of their impending demise at the hands of [Mother Nature](./mother-nature.md), Glowinski and [Jensen](./zenith-jensen.md) were approached by [Cat Johnson](./cat-johnson.md), who sought their help to ensure [Oswald Bane](./oswald-bane.md) was permanently put behind bars. While Glowinski agreed to the terms, Jensen resisted, refusing to let Johnson accept death without a fight. Ultimately, the two never had to fulfill their promises, as the Echoes ultimately defied their grim fate.
