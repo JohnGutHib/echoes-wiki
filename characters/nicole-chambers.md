@@ -74,7 +74,7 @@
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
      - [Season 1: Answering the Call](#season-1-answering-the-call)
-     - [Season 2: Weight of Responsibilities](#season-2-weight-of-responsibilities)
+     - [Season 2: Fear of Responsibilities](#season-2-fear-of-responsibilities)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -95,7 +95,7 @@ Despite her newfound, extraordinary abilities, Chambers initially resisted the c
 
 Her turning point came after reflecting on the childhood car accident; determined never to freeze in the face of danger again, Chambers chose to fight. She made a dramatic entrance at the LS Enterprises lobby—crashing through the entrance by throwing a car and sporting a makeshift scarf mask—to officially join the Echoes in battle. Now identified as a major threat by her enemies, Chambers' [friends](./ed-austin.md) and [family](./karlie-chambers.md) became targets. Supported by her teammates, particularly Lawson, Chambers finally overcame her past to embrace her destiny, cementing her status as New York's greatest hero: The Outsider.
 
-#### Season 2: Weight of Responsibilities
+#### Season 2: Fear of Responsibilities
 Six months after the battle, the Outsider was thrust into the leadership role of the Echoes. While [Chandler](./leon-chandler.md) and [Lawson](./jennifer-lawson.md) traveled to [Bermuda](../locations/bermuda.md) to seal a newly identified portal, Chambers remained in New York City, where her personal life began to unravel. Struggling with the weight of her responsibilities, she isolated herself from her friends and family outside of the team, focusing all of her attention on the [Soundwaves](../org/soundwaves.md).
 
 Upon the team's reunion, Chandler revealed the true events of their previous conflict with [Mother Nature](./mother-nature.md), as well as a premonition of the future he had seen while in Bermuda. Learning of her own impending death, a distraught Chambers attempted to alter the timeline; however, her interventions inadvertently accelerated the arrival of the prophesied armageddon. Resigned to her fate, Chambers sought out her sister to reconcile. Her [sister](./karlie-chambers.md), who had already deduced Chambers's secret identity, encouraged her to keep fighting, reminding her that she had never been someone to give up. Re-motivated, Chambers donned her suit and confronted Mother Nature head-on, ultimately defeating the entity by dehydrating her.
