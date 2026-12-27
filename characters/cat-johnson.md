@@ -1,4 +1,4 @@
-# Cat Johnson
+# Night Knight
 
 <table align="right" width="300" cellspacing="0" cellpadding="6">
   <tr>
@@ -81,8 +81,8 @@
 1. [Biography](#biography)
    - [Early Life](#early-life)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
-     - [Season 2: What's Past is Prologue](#season-2-whats-past-is-prologue)
+     - [Season 1: Rhapsody Unmasked](#season-1-rhapsody-unmasked)
+     - [Season 2: Fear of Death](#season-2-fear-of-death)
 2. [Powers and Equipment](#powers-and-equipment)
    - [Powers](#powers)
    - [Equipment](#equipment)
@@ -100,12 +100,12 @@ In reality, Johnson survived the battle but was left in a coma. Discovered by th
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Rhapsody Unmasked
 Rhapsody served as the Echoes' most formidable adversary, easily overpowering most of her former teammates in combat. However, her reign of terror came to an end when she ambushed and captured the team at the [Precinct](../locations/precinct.md). During the confrontation, [Nicole Chambers](./nicole-chambers.md) managed to knock Rhapsody unconscious and unmask her, shockingly revealing her true identity as the long-lost Cat Johnson.
 
 Free from the mind control, Johnson spent the remainder of the season grappling with immense guilt and psychological trauma, even contemplating suicide as penance for the atrocities she committed while brainwashed. Fortunately, [Glory Glowinski](./mandy-glowinski.md) and her brother Jack stepped in to save her. Helping her process her grief and self-hatred, they channeled her frustration away from herself and toward the monsters who manipulated her. Finding a renewed sense of purpose, Johnson helped corner Swirl and Bane, ultimately resulting in Swirl's arrest and forcing Bane to retreat into the shadows.
 
-#### Season 2: What's Past is Prologue
+#### Season 2: Fear of Death
 Six months later, guilted over the destruction caused by their previous battle, Johnson and [Starr](./iain-starr.md) volunteered to help fellow New Yorkers rebuild the Grand Central area. Amid a sudden rise in [Enhanced-Humans](../concepts/enhanced-human.md), Johnson confronted the villainous [Bane](./oswald-bane.md), only to discover that he was not responsible for the phenomenon despite his ongoing criminal operations. The encounter served as a harsh reminder that Johnson's past trauma still lingered deep in her subconscious.
 
 Johnson spent the next year facing her past head-on, though she was frustrated to realize that Bane remained legally untouchable due to a lack of concrete evidence. Aware of the [Echoes](../org/echoes.md)' impending doom, Johnson approached [Jensen](./zenith-jensen.md) and [Glowinski](./mandy-glowinski.md), extracting a promise from the two to continue her mission and eventually bring Bane down. In the final battle with [Mother Nature](./mother-nature.md), Johnson successfully overcame her deep-seated trauma, facing the entity head-on without freezing in fear. Following their hard-fought victory, the team was suddenly enveloped by a mysterious shadow and transported to an unknown location.
