@@ -132,7 +132,7 @@ In 1938, Lake chased a lead on a mad scientist to Seattle, where [Minuteman](./k
 ### Powers
 * **[Enhanced-Human](../concepts/enhanced-human.md) Physiology**: In 1938, Dr. [Hank Kamen](./hank-kamen.md) had [Minuteman](./karter-addams.md) in his captivity and extracted [Temporalium](../concepts/icarus.md) for his immortality. In hopes of freeing the Minuteman, Lake destroyed the Icarus Machine and was knocked unconscious. After regaining consciousness, Lake began hearing voices and soon realized that they came from the people around him.
   * **Telepathy**: Lake possessed an incredibly high level of telepathic power, enabling him to read and communicate with the minds of numerous people at once.
-    * **Mental Manipulation**: Lake's powers gave him the ability to control the minds of others, having been able to control the entire city of [Seattle](https://en.wikipedia.org/wiki/Seattle) under the influence of [Legion].
+    * **Mental Manipulation**: Lake's powers gave him the ability to control the minds of others, having been able to control the entire city of [Seattle](https://en.wikipedia.org/wiki/Seattle) under the influence of [Legion](./legion.md).
     * **Mnemokinesis**: After the incident at [Pont-Audemer](https://en.wikipedia.org/wiki/Pont-Audemer), Lake was able to wipe the memories of its residents on the [Challengers](../org/challengers.md)' wrong-doings.
 
 ### Equipment
