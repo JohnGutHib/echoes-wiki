@@ -6,7 +6,7 @@
   </tr>
   <tr>
     <td><strong>Alias</strong></td>
-    <td>Swirl<br>Lady in the White Suit</td>
+    <td>Swirl</td>
   </tr>
   <tr>
     <td><strong>Species</strong></td>
@@ -34,11 +34,11 @@
       <a href="../org/demon-souls.md">Demon Souls</a> (Before <a href="../media/echoes/season-1.md">S1</a>–<a href="../media/echoes/season-1.md">S1</a>)<br>
       <a href="../org/nextgen-laboratories.md">NextGen Laboratories</a> (<a href="../media/target/season-1.md">S1</a>)<br>
       Bane Criminal Empire (<a href="../media/target/season-2.md">S2</a>–<a href="../media/target/season-3.md">S3</a>)<br>
-      &nbsp;&nbsp;• <a href="../org/letterman-mob.md">Letterman Mob</a><br>
-      &nbsp;&nbsp;• <a href="../org/bianchi-crime-family.md">Bianchi Crime Family</a><br>
-      &nbsp;&nbsp;• <a href="../org/easy-job-vending.md">Easy Job Vending</a><br>
-      &nbsp;&nbsp;• <a href="../org/rebuild-renew-reborn-construction.md">Rebuild, Renew, Reborn Construction</a><br>
-      &nbsp;&nbsp;• <a href="../org/happy-boi-noodle-house.md">Happy Boi Noodle House</a>
+      *  <a href="../org/letterman-mob.md">Letterman Mob</a><br>
+      *  <a href="../org/bianchi-crime-family.md">Bianchi Crime Family</a><br>
+      *  <a href="../org/easy-job-vending.md">Easy Job Vending</a><br>
+      *  <a href="../org/rebuild-renew-reborn-construction.md">Rebuild, Renew, Reborn Construction</a><br>
+      *  <a href="../org/happy-boi-noodle-house.md">Happy Boi Noodle House</a>
     </td>
   </tr>
   <tr>
