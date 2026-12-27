@@ -6,11 +6,11 @@
   </tr>
   <tr>
     <td><strong>Alias</strong></td>
-    <td>Alias 1<br>Alias 2</td>
+    <td>Alias 1</td>
   </tr>
   <tr>
     <td><strong>Species</strong></td>
-    <td><a href="../concepts/enhanced-humans.md">Human</a></td>
+    <td><a href="../concepts/enhanced-humans.md">Enhanced-Human</a></td>
   </tr>
   <tr>
     <td><strong>Citizenship</strong></td>
@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td><strong>Death</strong></td>
-    <td>YYYY</td>
+    <td>YYYY<br><a href="https://en.wikipedia.org/wiki/City">City</a>, <a href="https://en.wikipedia.org/wiki/State">State</a></td>
   </tr>
   <tr>
     <td><strong>Occupation</strong></td>
@@ -38,15 +38,13 @@
   <tr>
     <td><strong>Affiliation</strong></td>
     <td>
-      <a href="../org/organization-name.md">Organization Name</a> (YYYY–YYYY)<br>
-      <a href="../org/other-org.md">Other Org</a> (<a href="../media/series/season-1.md">S1</a>–Present)
+      <a href="../org/organization-name.md">Organization Name</a> (<a href="../media/series/season-1.md">S1</a>–Present)
     </td>
   </tr>
   <tr>
     <td><strong>Family</strong></td>
     <td>
-      <a href="./relative-one.md">Relative One</a> (relationship)<br>
-      <a href="./relative-two.md">Relative Two</a> (relationship)
+      <a href="./relative-one.md">Relative One</a> (relationship)
     </td>
   </tr>
   <tr>
@@ -69,7 +67,7 @@
 
 > "Quote text here."
 >
-> — [Speaker Name](./speaker-name.md) to Character Name (*[Episode Title](../media/series/season-1.md)*)
+> — [Speaker Name](./speaker-name.md) (*[Episode Title](../media/series/season-1.md)*)
 
 **First Last** is a brief one-to-two sentence summary describing who the character is, their role, and any major alias (e.g., **Alias**).
 
