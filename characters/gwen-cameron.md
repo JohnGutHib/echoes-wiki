@@ -6,7 +6,7 @@
   </tr>
   <tr>
     <td><strong>Alias</strong></td>
-    <td>Gwendolyn "Gwen" Cameron</td>
+    <td>Gwen Cameron</td>
   </tr>
   <tr>
     <td><strong>Species</strong></td>
