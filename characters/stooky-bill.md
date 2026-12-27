@@ -30,7 +30,7 @@
   </tr>
   <tr>
     <td><strong>Status</strong></td>
-    <td>Active</td>
+    <td>Active (as of the 31st century)</td>
   </tr>
   <tr>
     <td><strong>First Appearance</strong></td>
