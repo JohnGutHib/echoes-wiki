@@ -85,7 +85,7 @@
    - [Early Life](#early-life)
    - [Entering a Life of Crime](#entering-a-life-of-crime)
    - [*Echoes*](#echoes)
-     - [Season 1: Heroes of NYC](#season-1-heroes-of-nyc)
+     - [Season 1: Return of the Echoes](#season-1-return-of-the-echoes)
      - [Season 2: In Plain Sight](#season-2-in-plain-sight)
      - [Season 4: Unstoppable Force](#season-4-unstoppable-force)
    - [A New Life](#a-new-life)
@@ -115,7 +115,7 @@ In 2009, a criminal named [Swirl](./leah-cody.md) discovered a severely injured,
 
 ### *Echoes*
 
-#### Season 1: Heroes of NYC
+#### Season 1: Return of the Echoes
 Bane served as one of the primary antagonists for the vigilante group known as the [Echoes](../org/echoes.md), combating them on both legal and illicit fronts. Legally, he intimidated the press by threatening to sue the [Metropolitan People's Tribune](../org/metropolitan-peoples-tribune.md); criminally, he deployed [Rhapsody](./cat-johnson.md) to neutralize the team and engaged in a bitter, persistent rivalry with the vigilante [Red Bullet](./iain-starr.md).
 
 Following Singer's high-profile arrest, Bane negotiated with his Illuminati superiors, offering to return the remaining Icarus supply in exchange for protection. This arrangement culminated in Bane orchestrating a daring jailbreak for Singer and participating in the siege of Grand Central Station. When the conflict turned against them, Bane successfully erased all evidence of his involvement and slipped away, seamlessly resuming his public facade as a legitimate defense attorney.
@@ -124,7 +124,7 @@ Following Singer's high-profile arrest, Bane negotiated with his Illuminati supe
 In [season 2](../media/echoes/season-2.md), a memory-restored Night Knight confronted Bane, threatening to expose his criminal empire. Unfazed by the empty threat due to her lack of concrete evidence, Bane continued his illicit operations in plain sight and reinforced his personal security by hiring [Neil Langhorne](./neil-langhorne.md) as his bodyguard.
 
 #### Season 4: Unstoppable Force
-Bane temporarily relocated to appear in *Spring Break* and *Your Savior Is Here*, where he was retained by [Tenet Ltd.](../org/tenet-ltd.md) to represent the [Championship](../org/championship.md) in a cease-and-desist lawsuit. However, the Echoes disrupted the trial by tracking down the criminal [Madcap](./joshua-gamble.md) and recording a video confession. Although the footage was legally inadmissible, the public fallout tarnished Bane's reputation, resulting in the temporary suspension of his legal license pending a federal investigation.
+Bane appeared in *Spring Break* and *Your Savior Is Here*, where he was retained by [Tenet Ltd.](../org/tenet-ltd.md) to represent the [Championship](../org/championship.md) in a cease-and-desist lawsuit. However, the Echoes disrupted the trial by tracking down the criminal [Madcap](./joshua-gamble.md) and recording a video confession. Although the footage was legally inadmissible, the public fallout tarnished Bane's reputation, resulting in the temporary suspension of his legal license pending a federal investigation.
 
 ### A New Life
 Over the following year, Bane became the target of a joint task force comprising the [FBI](https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation), [DEA](https://en.wikipedia.org/wiki/Drug_Enforcement_Administration), and the [National Bureau of Mysteries](../org/national-bureau-of-mysteries.md), which ultimately led to his capture by the [Red Bullet](./iain-starr.md). Though he managed to evade formal criminal charges, his reputation in New York was permanently ruined, forcing him to retreat to Philadelphia.
