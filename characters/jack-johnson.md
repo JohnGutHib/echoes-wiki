@@ -72,7 +72,7 @@
   <tr>
     <td><strong>Last Appearance</strong></td>
     <td>
-      "<a href="../media/echoes/season-10.md">As Fast as a Speeding Bullet</a>" (as <a href="./echo.md">Echo</a>) <br>
+      "<a href="../media/echoes/season-10.md">As Fast as a Speeding Bullet</a>" (<a href="./echo.md">Echo</a>) <br>
       "<a href="../media/the-squad/season-8.md">Back to the Pilot</a>"
     </td>
   </tr>
