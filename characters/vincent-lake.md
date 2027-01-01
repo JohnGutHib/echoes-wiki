@@ -67,9 +67,9 @@
   </tr>
 </table>
 
-> "You're a human being and you're doing your best. [Karter](./karter-addams.md) gave people something to believe in, but you... you give them something to aspire to. The world may be against you, but I believe someone out there is willing to stand with you."
+> "You're a human being and you're doing your best. [Karter](./karter-addams.md) gave people something to aspire to, but you... you give them something to believe in. The world may be against you, but I believe someone out there is willing to stand with you."
 >
-> — Vincent Lake to the [Echoes](./echoes.md) (*[No Time to Lie](../media/echoes/season-9.md)*)
+> — Vincent Lake to the [Star](./grace-gardner.md) (*[](../media/minuteman/season-6.md)*)
 
 President **Vincent Wilson Lake** is a retired superhero known as the **Eagle** and the former headmaster of [Eden Institute](../locations/eden-institute.md).
 
